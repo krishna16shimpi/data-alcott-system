@@ -1,0 +1,27 @@
+{
+  "severity_weights": {
+    "anomaly_score": 0.30,
+    "asset_criticality": 0.20,
+    "privilege_level": 0.15,
+    "ioc_match": 0.20,
+    "historical_pattern": 0.15
+  },
+  "severity_bands": {
+    "Critical": 85,
+    "High": 70,
+    "Medium": 50,
+    "Low": 0
+  },
+  "sla_minutes": {
+    "Critical": 15,
+    "High": 60,
+    "Medium": 240,
+    "Low": 1440
+  },
+  "correlation_window_minutes": 15,
+  "anomaly_threshold": 0.65,
+  "hybrid_weights": {
+    "xgboost": 0.60,
+    "isolation_forest": 0.40
+  }
+}

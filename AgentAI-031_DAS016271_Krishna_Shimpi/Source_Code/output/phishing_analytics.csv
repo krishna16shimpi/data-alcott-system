@@ -1,0 +1,9 @@
+dept,send_count,clicked_count,reported_count,total_users,repeat_clickers,click_rate,reported_rate,repeat_clicker_pct,phishing_risk_score
+Finance,390,118,15,39,35,0.3026,0.0385,0.8974,61.92
+HR,280,67,12,28,19,0.2393,0.0429,0.6786,54.25
+Sales,300,71,11,30,20,0.2367,0.0367,0.6667,54.07
+Executive,350,54,12,35,16,0.1543,0.0343,0.4571,45.83
+Legal,480,65,28,48,17,0.1354,0.0583,0.3542,42.1
+Marketing,360,44,14,36,12,0.1222,0.0389,0.3333,41.61
+Engineering,370,54,54,37,13,0.1459,0.1459,0.3514,39.95
+IT Ops,470,27,64,47,3,0.0574,0.1362,0.0638,30.06

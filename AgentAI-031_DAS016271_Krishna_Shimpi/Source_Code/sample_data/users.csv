@@ -1,0 +1,301 @@
+user_id,name,dept,role,privilege_level,mfa_enabled,last_login
+USR-0001,Carol Davis,HR,HR Specialist,Standard,False,2026-12-01T14:00:00Z
+USR-0002,Alice Kim,Finance,Finance Specialist,Standard,True,2026-12-07T16:00:00Z
+USR-0003,Olivia Smith,Legal,Legal Specialist,Service,True,2026-12-03T21:00:00Z
+USR-0004,Jack Taylor,IT Ops,IT Ops Administrator,Admin,True,2026-11-29T01:00:00Z
+USR-0005,Carol Garcia,Engineering,Engineering Specialist,Standard,True,2026-11-30T04:00:00Z
+USR-0006,Frank Davis,Executive,Executive Specialist,Power,True,2026-12-08T10:00:00Z
+USR-0007,Carol Kim,Marketing,Marketing Specialist,Standard,True,2026-11-30T15:00:00Z
+USR-0008,Carol Miller,Legal,Legal Specialist,Standard,True,2026-11-30T06:00:00Z
+USR-0009,Maya Miller,IT Ops,IT Ops Administrator,Admin,True,2026-12-05T00:00:00Z
+USR-0010,Olivia Miller,HR,HR Specialist,Service,True,2026-12-01T09:00:00Z
+USR-0011,Grace Chen,Marketing,Marketing Specialist,Power,True,2026-12-08T20:00:00Z
+USR-0012,Carol Wilson,Marketing,Marketing Administrator,Admin,True,2026-12-08T00:00:00Z
+USR-0013,Kate Kim,Sales,Sales Specialist,Service,True,2026-12-07T11:00:00Z
+USR-0014,Frank Johnson,Marketing,Marketing Administrator,Admin,True,2026-11-30T09:00:00Z
+USR-0015,Grace Miller,Marketing,Marketing Specialist,Power,True,2026-12-01T15:00:00Z
+USR-0016,Paul Miller,Engineering,Engineering Specialist,Power,True,2026-12-01T13:00:00Z
+USR-0017,Noah Brown,Sales,Sales Administrator,Admin,True,2026-12-07T21:00:00Z
+USR-0018,Henry Smith,IT Ops,IT Ops Specialist,Power,True,2026-12-07T23:00:00Z
+USR-0019,Olivia Taylor,Finance,Finance Specialist,Standard,True,2026-11-29T04:00:00Z
+USR-0020,Jack Miller,Executive,Executive Specialist,Power,True,2026-12-05T00:00:00Z
+USR-0021,Iris Johnson,Sales,Sales Specialist,Standard,False,2026-12-04T21:00:00Z
+USR-0022,Maya Patel,Engineering,Engineering Specialist,Standard,True,2026-12-06T23:00:00Z
+USR-0023,Alice Anderson,HR,HR Specialist,Standard,True,2026-12-07T08:00:00Z
+USR-0024,Jack Taylor,Executive,Executive Specialist,Standard,True,2026-12-06T12:00:00Z
+USR-0025,Henry Miller,HR,HR Specialist,Standard,True,2026-12-06T04:00:00Z
+USR-0026,Alice Johnson,Engineering,Engineering Specialist,Standard,True,2026-12-04T07:00:00Z
+USR-0027,Olivia Patel,Engineering,Engineering Specialist,Standard,True,2026-11-29T09:00:00Z
+USR-0028,Elena Taylor,Finance,Finance Specialist,Standard,True,2026-12-06T10:00:00Z
+USR-0029,Frank Anderson,Legal,Legal Specialist,Service,False,2026-11-29T23:00:00Z
+USR-0030,David Miller,IT Ops,IT Ops Specialist,Standard,True,2026-12-08T05:00:00Z
+USR-0031,Grace Miller,Sales,Sales Specialist,Power,True,2026-12-07T23:00:00Z
+USR-0032,Bob Taylor,IT Ops,IT Ops Specialist,Power,True,2026-12-07T07:00:00Z
+USR-0033,Noah Chen,HR,HR Specialist,Power,True,2026-12-03T03:00:00Z
+USR-0034,Alice Kim,Legal,Legal Specialist,Power,True,2026-12-04T22:00:00Z
+USR-0035,Liam Patel,IT Ops,IT Ops Specialist,Standard,False,2026-11-29T13:00:00Z
+USR-0036,Kate Chen,Sales,Sales Specialist,Power,True,2026-12-06T07:00:00Z
+USR-0037,Carol Taylor,Engineering,Engineering Specialist,Standard,True,2026-12-04T11:00:00Z
+USR-0038,Liam Kim,IT Ops,IT Ops Specialist,Power,True,2026-11-30T05:00:00Z
+USR-0039,Bob Taylor,HR,HR Specialist,Standard,False,2026-12-06T12:00:00Z
+USR-0040,Henry Miller,Engineering,Engineering Specialist,Standard,True,2026-12-01T05:00:00Z
+USR-0041,Frank Patel,Sales,Sales Specialist,Standard,True,2026-12-03T14:00:00Z
+USR-0042,Carol Patel,Finance,Finance Specialist,Standard,False,2026-11-29T11:00:00Z
+USR-0043,Noah Smith,HR,HR Specialist,Standard,True,2026-12-03T10:00:00Z
+USR-0044,Olivia Davis,Sales,Sales Administrator,Admin,True,2026-12-07T18:00:00Z
+USR-0045,Kate Kim,Engineering,Engineering Specialist,Standard,True,2026-12-04T07:00:00Z
+USR-0046,Frank Johnson,Legal,Legal Specialist,Power,True,2026-11-29T02:00:00Z
+USR-0047,Iris Smith,Legal,Legal Administrator,Admin,True,2026-12-07T10:00:00Z
+USR-0048,Alice Brown,Marketing,Marketing Specialist,Power,True,2026-12-05T13:00:00Z
+USR-0049,Iris Johnson,Executive,Executive Specialist,Standard,False,2026-12-01T01:00:00Z
+USR-0050,Elena Garcia,HR,HR Specialist,Standard,False,2026-12-02T14:00:00Z
+USR-0051,Grace Patel,Marketing,Marketing Specialist,Standard,True,2026-12-08T08:00:00Z
+USR-0052,Kate Garcia,Legal,Legal Specialist,Standard,False,2026-12-02T15:00:00Z
+USR-0053,Kate Davis,Sales,Sales Specialist,Standard,True,2026-12-01T17:00:00Z
+USR-0054,Iris Kim,Engineering,Engineering Specialist,Service,True,2026-12-04T06:00:00Z
+USR-0055,Paul Johnson,Engineering,Engineering Specialist,Power,True,2026-12-02T04:00:00Z
+USR-0056,Henry Miller,HR,HR Specialist,Power,False,2026-11-30T01:00:00Z
+USR-0057,Liam Chen,Legal,Legal Specialist,Standard,False,2026-12-02T09:00:00Z
+USR-0058,Carol Wilson,Executive,Executive Specialist,Power,True,2026-12-01T14:00:00Z
+USR-0059,David Davis,IT Ops,IT Ops Specialist,Service,True,2026-12-03T21:00:00Z
+USR-0060,Elena Patel,Sales,Sales Specialist,Standard,True,2026-12-05T13:00:00Z
+USR-0061,Liam Davis,Legal,Legal Specialist,Standard,True,2026-12-08T01:00:00Z
+USR-0062,Carol Brown,HR,HR Specialist,Standard,True,2026-12-08T18:00:00Z
+USR-0063,Carol Patel,Marketing,Marketing Specialist,Standard,True,2026-11-30T09:00:00Z
+USR-0064,Elena Wilson,Legal,Legal Specialist,Standard,True,2026-12-06T05:00:00Z
+USR-0065,Iris Wilson,Marketing,Marketing Specialist,Standard,True,2026-11-29T21:00:00Z
+USR-0066,Elena Davis,Legal,Legal Specialist,Standard,True,2026-11-29T11:00:00Z
+USR-0067,Henry Wilson,Engineering,Engineering Specialist,Service,True,2026-12-05T18:00:00Z
+USR-0068,Paul Davis,IT Ops,IT Ops Specialist,Power,True,2026-12-08T17:00:00Z
+USR-0069,Frank Garcia,HR,HR Administrator,Admin,True,2026-12-04T12:00:00Z
+USR-0070,Noah Chen,Legal,Legal Specialist,Standard,True,2026-12-03T12:00:00Z
+USR-0071,Frank Taylor,Legal,Legal Administrator,Admin,False,2026-12-06T12:00:00Z
+USR-0072,David Brown,Marketing,Marketing Specialist,Power,True,2026-11-29T05:00:00Z
+USR-0073,Jack Davis,Engineering,Engineering Specialist,Standard,True,2026-12-04T04:00:00Z
+USR-0074,Frank Chen,Executive,Executive Specialist,Standard,True,2026-12-06T01:00:00Z
+USR-0075,Jack Kim,HR,HR Specialist,Power,True,2026-12-06T18:00:00Z
+USR-0076,Carol Taylor,HR,HR Specialist,Standard,False,2026-12-08T21:00:00Z
+USR-0077,Bob Chen,Finance,Finance Specialist,Power,True,2026-12-07T13:00:00Z
+USR-0078,Alice Johnson,Sales,Sales Specialist,Standard,True,2026-11-29T00:00:00Z
+USR-0079,Kate Smith,Sales,Sales Administrator,Admin,False,2026-12-02T18:00:00Z
+USR-0080,Henry Taylor,Marketing,Marketing Specialist,Power,True,2026-12-07T14:00:00Z
+USR-0081,Jack Kim,Finance,Finance Specialist,Standard,False,2026-12-02T08:00:00Z
+USR-0082,Elena Wilson,Finance,Finance Specialist,Standard,True,2026-12-04T17:00:00Z
+USR-0083,Alice Miller,Legal,Legal Specialist,Service,False,2026-12-02T11:00:00Z
+USR-0084,Frank Garcia,Engineering,Engineering Specialist,Power,False,2026-12-08T00:00:00Z
+USR-0085,Frank Wilson,HR,HR Specialist,Standard,True,2026-12-04T08:00:00Z
+USR-0086,Olivia Brown,Legal,Legal Specialist,Power,True,2026-12-05T10:00:00Z
+USR-0087,Liam Brown,Marketing,Marketing Specialist,Standard,True,2026-12-04T19:00:00Z
+USR-0088,Jack Taylor,Finance,Finance Administrator,Admin,True,2026-12-04T01:00:00Z
+USR-0089,Elena Smith,Marketing,Marketing Specialist,Standard,True,2026-12-08T00:00:00Z
+USR-0090,Noah Brown,IT Ops,IT Ops Specialist,Standard,True,2026-12-08T10:00:00Z
+USR-0091,Frank Kim,Engineering,Engineering Specialist,Standard,False,2026-12-08T14:00:00Z
+USR-0092,Iris Miller,Engineering,Engineering Specialist,Power,True,2026-12-07T11:00:00Z
+USR-0093,Iris Wilson,Sales,Sales Specialist,Standard,True,2026-11-30T19:00:00Z
+USR-0094,Iris Brown,IT Ops,IT Ops Administrator,Admin,True,2026-12-06T09:00:00Z
+USR-0095,Kate Kim,Executive,Executive Specialist,Power,True,2026-12-04T07:00:00Z
+USR-0096,Frank Kim,Executive,Executive Specialist,Standard,True,2026-12-01T11:00:00Z
+USR-0097,Liam Anderson,Finance,Finance Specialist,Power,True,2026-12-07T05:00:00Z
+USR-0098,Olivia Chen,Legal,Legal Specialist,Standard,True,2026-12-07T14:00:00Z
+USR-0099,Henry Kim,Finance,Finance Specialist,Service,False,2026-11-30T05:00:00Z
+USR-0100,Elena Wilson,IT Ops,IT Ops Administrator,Admin,True,2026-12-06T18:00:00Z
+USR-0101,Frank Wilson,Engineering,Engineering Specialist,Standard,False,2026-12-03T07:00:00Z
+USR-0102,Frank Johnson,Sales,Sales Specialist,Standard,True,2026-12-08T16:00:00Z
+USR-0103,Bob Brown,IT Ops,IT Ops Specialist,Power,True,2026-12-06T08:00:00Z
+USR-0104,Carol Miller,HR,HR Specialist,Standard,True,2026-12-03T08:00:00Z
+USR-0105,Noah Smith,Finance,Finance Specialist,Standard,True,2026-12-05T19:00:00Z
+USR-0106,Maya Davis,HR,HR Specialist,Standard,False,2026-12-08T22:00:00Z
+USR-0107,Noah Johnson,Legal,Legal Administrator,Admin,True,2026-12-07T05:00:00Z
+USR-0108,Henry Davis,Legal,Legal Specialist,Standard,True,2026-11-29T15:00:00Z
+USR-0109,Olivia Patel,Sales,Sales Specialist,Standard,True,2026-12-07T00:00:00Z
+USR-0110,Bob Patel,Sales,Sales Specialist,Standard,True,2026-12-06T21:00:00Z
+USR-0111,David Smith,Executive,Executive Specialist,Power,True,2026-11-30T09:00:00Z
+USR-0112,Grace Kim,IT Ops,IT Ops Specialist,Power,True,2026-12-05T09:00:00Z
+USR-0113,Maya Patel,Legal,Legal Administrator,Admin,True,2026-11-30T02:00:00Z
+USR-0114,David Taylor,Engineering,Engineering Specialist,Standard,True,2026-12-07T19:00:00Z
+USR-0115,Carol Anderson,Marketing,Marketing Specialist,Power,True,2026-12-01T10:00:00Z
+USR-0116,Henry Anderson,Sales,Sales Specialist,Standard,True,2026-12-08T12:00:00Z
+USR-0117,Maya Anderson,Engineering,Engineering Specialist,Power,True,2026-12-03T05:00:00Z
+USR-0118,Paul Chen,HR,HR Specialist,Standard,False,2026-12-03T23:00:00Z
+USR-0119,Kate Garcia,Legal,Legal Specialist,Standard,True,2026-12-04T23:00:00Z
+USR-0120,Alice Davis,Finance,Finance Specialist,Standard,False,2026-12-07T00:00:00Z
+USR-0121,Maya Davis,IT Ops,IT Ops Specialist,Power,True,2026-12-05T09:00:00Z
+USR-0122,Maya Garcia,Sales,Sales Administrator,Admin,True,2026-11-29T17:00:00Z
+USR-0123,Elena Davis,HR,HR Specialist,Standard,True,2026-12-04T11:00:00Z
+USR-0124,Bob Chen,HR,HR Specialist,Standard,True,2026-12-03T10:00:00Z
+USR-0125,Paul Chen,IT Ops,IT Ops Specialist,Standard,True,2026-12-08T00:00:00Z
+USR-0126,Iris Garcia,Legal,Legal Specialist,Standard,True,2026-12-06T19:00:00Z
+USR-0127,Bob Wilson,IT Ops,IT Ops Specialist,Service,True,2026-11-30T17:00:00Z
+USR-0128,Bob Anderson,Marketing,Marketing Administrator,Admin,True,2026-12-08T10:00:00Z
+USR-0129,Olivia Wilson,Marketing,Marketing Specialist,Standard,True,2026-12-03T04:00:00Z
+USR-0130,Carol Taylor,Marketing,Marketing Specialist,Standard,True,2026-12-03T08:00:00Z
+USR-0131,Jack Brown,Finance,Finance Specialist,Standard,True,2026-12-04T00:00:00Z
+USR-0132,Noah Miller,Marketing,Marketing Specialist,Power,True,2026-12-05T15:00:00Z
+USR-0133,Carol Johnson,Engineering,Engineering Specialist,Standard,True,2026-12-06T06:00:00Z
+USR-0134,Maya Taylor,Finance,Finance Specialist,Service,False,2026-12-03T14:00:00Z
+USR-0135,Jack Chen,Legal,Legal Specialist,Standard,False,2026-12-07T02:00:00Z
+USR-0136,David Miller,Engineering,Engineering Specialist,Power,True,2026-12-07T22:00:00Z
+USR-0137,Olivia Chen,Executive,Executive Specialist,Power,True,2026-11-29T04:00:00Z
+USR-0138,David Taylor,Finance,Finance Specialist,Standard,False,2026-12-04T19:00:00Z
+USR-0139,Bob Smith,Engineering,Engineering Specialist,Standard,False,2026-12-06T03:00:00Z
+USR-0140,Jack Patel,Marketing,Marketing Specialist,Standard,True,2026-12-03T18:00:00Z
+USR-0141,Carol Smith,Executive,Executive Specialist,Power,True,2026-12-02T07:00:00Z
+USR-0142,Henry Patel,IT Ops,IT Ops Administrator,Admin,True,2026-12-04T08:00:00Z
+USR-0143,Iris Anderson,IT Ops,IT Ops Specialist,Power,True,2026-12-07T01:00:00Z
+USR-0144,David Smith,Finance,Finance Specialist,Power,False,2026-12-04T22:00:00Z
+USR-0145,Frank Johnson,IT Ops,IT Ops Specialist,Service,True,2026-12-02T11:00:00Z
+USR-0146,Frank Anderson,Finance,Finance Specialist,Standard,True,2026-12-04T15:00:00Z
+USR-0147,Iris Garcia,Sales,Sales Specialist,Standard,True,2026-11-29T09:00:00Z
+USR-0148,Maya Taylor,IT Ops,IT Ops Specialist,Standard,False,2026-11-29T23:00:00Z
+USR-0149,Olivia Patel,Marketing,Marketing Specialist,Standard,False,2026-12-07T18:00:00Z
+USR-0150,Liam Chen,Executive,Executive Administrator,Admin,True,2026-12-03T15:00:00Z
+USR-0151,Elena Garcia,Legal,Legal Specialist,Standard,False,2026-12-04T12:00:00Z
+USR-0152,David Patel,Legal,Legal Specialist,Standard,False,2026-12-07T01:00:00Z
+USR-0153,Carol Anderson,Executive,Executive Specialist,Power,True,2026-11-30T07:00:00Z
+USR-0154,Olivia Brown,IT Ops,IT Ops Specialist,Service,True,2026-11-30T13:00:00Z
+USR-0155,David Anderson,HR,HR Specialist,Standard,False,2026-12-03T12:00:00Z
+USR-0156,Noah Chen,Sales,Sales Specialist,Standard,True,2026-12-01T22:00:00Z
+USR-0157,Liam Smith,HR,HR Specialist,Standard,True,2026-12-05T08:00:00Z
+USR-0158,Noah Davis,IT Ops,IT Ops Specialist,Power,False,2026-12-01T04:00:00Z
+USR-0159,Elena Anderson,Engineering,Engineering Specialist,Standard,True,2026-12-08T14:00:00Z
+USR-0160,Noah Anderson,Legal,Legal Specialist,Standard,False,2026-12-06T18:00:00Z
+USR-0161,Olivia Smith,Engineering,Engineering Specialist,Standard,True,2026-12-06T14:00:00Z
+USR-0162,Elena Miller,Finance,Finance Specialist,Standard,False,2026-12-07T00:00:00Z
+USR-0163,Noah Davis,Executive,Executive Specialist,Standard,False,2026-12-02T17:00:00Z
+USR-0164,Bob Patel,Executive,Executive Administrator,Admin,True,2026-11-30T08:00:00Z
+USR-0165,Noah Chen,Sales,Sales Specialist,Standard,False,2026-12-06T17:00:00Z
+USR-0166,Jack Garcia,HR,HR Specialist,Standard,True,2026-12-01T06:00:00Z
+USR-0167,Maya Kim,Finance,Finance Specialist,Standard,True,2026-12-02T10:00:00Z
+USR-0168,Maya Kim,Legal,Legal Specialist,Standard,False,2026-12-01T18:00:00Z
+USR-0169,Alice Miller,Legal,Legal Specialist,Standard,True,2026-12-07T21:00:00Z
+USR-0170,Iris Johnson,Marketing,Marketing Specialist,Service,True,2026-12-04T14:00:00Z
+USR-0171,David Kim,Marketing,Marketing Specialist,Standard,True,2026-12-04T18:00:00Z
+USR-0172,Alice Johnson,Executive,Executive Specialist,Standard,False,2026-12-02T14:00:00Z
+USR-0173,Maya Brown,Sales,Sales Specialist,Standard,True,2026-11-30T00:00:00Z
+USR-0174,Henry Davis,Executive,Executive Specialist,Power,True,2026-12-02T12:00:00Z
+USR-0175,Grace Davis,Finance,Finance Specialist,Standard,True,2026-11-30T10:00:00Z
+USR-0176,Jack Johnson,Legal,Legal Specialist,Service,True,2026-12-02T06:00:00Z
+USR-0177,Henry Johnson,Executive,Executive Specialist,Power,True,2026-11-30T20:00:00Z
+USR-0178,Grace Kim,IT Ops,IT Ops Administrator,Admin,True,2026-12-06T19:00:00Z
+USR-0179,Liam Garcia,HR,HR Specialist,Power,True,2026-12-02T17:00:00Z
+USR-0180,Elena Kim,IT Ops,IT Ops Specialist,Service,True,2026-12-07T20:00:00Z
+USR-0181,Liam Brown,Sales,Sales Specialist,Standard,False,2026-12-06T01:00:00Z
+USR-0182,Maya Johnson,Finance,Finance Specialist,Standard,True,2026-12-01T21:00:00Z
+USR-0183,Grace Patel,Legal,Legal Specialist,Standard,True,2026-12-07T11:00:00Z
+USR-0184,Grace Johnson,Executive,Executive Specialist,Power,True,2026-12-03T11:00:00Z
+USR-0185,David Johnson,Finance,Finance Specialist,Power,True,2026-12-01T04:00:00Z
+USR-0186,Carol Kim,Sales,Sales Specialist,Standard,True,2026-11-30T18:00:00Z
+USR-0187,Olivia Brown,Finance,Finance Specialist,Standard,True,2026-12-04T07:00:00Z
+USR-0188,Alice Johnson,Finance,Finance Specialist,Standard,True,2026-12-05T19:00:00Z
+USR-0189,Iris Brown,Executive,Executive Specialist,Power,True,2026-12-05T22:00:00Z
+USR-0190,Alice Taylor,Engineering,Engineering Specialist,Standard,True,2026-11-29T16:00:00Z
+USR-0191,Noah Taylor,IT Ops,IT Ops Administrator,Admin,True,2026-11-29T00:00:00Z
+USR-0192,Liam Smith,IT Ops,IT Ops Administrator,Admin,True,2026-12-01T01:00:00Z
+USR-0193,Henry Miller,IT Ops,IT Ops Administrator,Admin,True,2026-12-04T04:00:00Z
+USR-0194,Liam Kim,Legal,Legal Specialist,Power,True,2026-12-03T11:00:00Z
+USR-0195,Kate Taylor,Finance,Finance Specialist,Power,False,2026-12-01T01:00:00Z
+USR-0196,Liam Garcia,Engineering,Engineering Specialist,Standard,True,2026-11-30T02:00:00Z
+USR-0197,Paul Miller,Legal,Legal Administrator,Admin,True,2026-12-02T22:00:00Z
+USR-0198,Liam Smith,IT Ops,IT Ops Specialist,Standard,True,2026-12-06T00:00:00Z
+USR-0199,Alice Wilson,Executive,Executive Specialist,Power,True,2026-11-29T12:00:00Z
+USR-0200,Paul Garcia,Executive,Executive Specialist,Standard,False,2026-12-07T01:00:00Z
+USR-0201,Paul Brown,Marketing,Marketing Specialist,Standard,True,2026-11-29T20:00:00Z
+USR-0202,Iris Garcia,Sales,Sales Specialist,Standard,False,2026-12-06T14:00:00Z
+USR-0203,Maya Brown,Engineering,Engineering Specialist,Standard,True,2026-12-04T16:00:00Z
+USR-0204,Noah Kim,IT Ops,IT Ops Specialist,Power,True,2026-12-01T06:00:00Z
+USR-0205,Olivia Smith,Executive,Executive Specialist,Power,False,2026-12-08T21:00:00Z
+USR-0206,Maya Patel,Finance,Finance Specialist,Standard,False,2026-12-06T21:00:00Z
+USR-0207,David Kim,Finance,Finance Specialist,Power,True,2026-12-05T00:00:00Z
+USR-0208,Liam Taylor,Finance,Finance Specialist,Standard,True,2026-12-07T00:00:00Z
+USR-0209,Carol Chen,IT Ops,IT Ops Administrator,Admin,False,2026-12-02T13:00:00Z
+USR-0210,Paul Wilson,Executive,Executive Administrator,Admin,True,2026-12-04T22:00:00Z
+USR-0211,Carol Kim,Engineering,Engineering Specialist,Standard,True,2026-12-01T10:00:00Z
+USR-0212,David Brown,Finance,Finance Specialist,Standard,True,2026-12-07T02:00:00Z
+USR-0213,Jack Garcia,Finance,Finance Specialist,Power,True,2026-11-29T22:00:00Z
+USR-0214,Iris Chen,Engineering,Engineering Specialist,Standard,False,2026-12-06T10:00:00Z
+USR-0215,Elena Smith,Marketing,Marketing Specialist,Power,True,2026-12-06T17:00:00Z
+USR-0216,Carol Kim,Engineering,Engineering Specialist,Standard,False,2026-12-07T08:00:00Z
+USR-0217,Bob Kim,Sales,Sales Specialist,Power,True,2026-11-29T19:00:00Z
+USR-0218,Bob Davis,IT Ops,IT Ops Specialist,Service,True,2026-12-08T10:00:00Z
+USR-0219,Carol Anderson,IT Ops,IT Ops Specialist,Standard,False,2026-12-01T09:00:00Z
+USR-0220,Carol Miller,Engineering,Engineering Specialist,Standard,False,2026-12-01T16:00:00Z
+USR-0221,Jack Garcia,Marketing,Marketing Specialist,Power,True,2026-12-01T12:00:00Z
+USR-0222,Kate Miller,Sales,Sales Specialist,Standard,True,2026-12-07T18:00:00Z
+USR-0223,Paul Taylor,IT Ops,IT Ops Specialist,Power,True,2026-12-03T03:00:00Z
+USR-0224,Elena Miller,Legal,Legal Specialist,Power,True,2026-12-06T12:00:00Z
+USR-0225,Alice Wilson,Legal,Legal Specialist,Power,False,2026-12-07T01:00:00Z
+USR-0226,Frank Davis,Legal,Legal Specialist,Service,True,2026-11-29T19:00:00Z
+USR-0227,Jack Chen,Executive,Executive Administrator,Admin,True,2026-12-04T05:00:00Z
+USR-0228,Jack Chen,IT Ops,IT Ops Specialist,Power,True,2026-11-30T05:00:00Z
+USR-0229,David Brown,IT Ops,IT Ops Specialist,Service,True,2026-11-29T04:00:00Z
+USR-0230,Olivia Brown,Finance,Finance Specialist,Standard,True,2026-12-05T14:00:00Z
+USR-0231,Frank Miller,Marketing,Marketing Specialist,Standard,True,2026-12-08T17:00:00Z
+USR-0232,Noah Taylor,IT Ops,IT Ops Specialist,Standard,True,2026-12-04T00:00:00Z
+USR-0233,Noah Smith,Legal,Legal Specialist,Standard,False,2026-12-08T15:00:00Z
+USR-0234,David Wilson,HR,HR Specialist,Standard,False,2026-12-01T11:00:00Z
+USR-0235,Grace Brown,Executive,Executive Specialist,Standard,True,2026-11-30T03:00:00Z
+USR-0236,Frank Anderson,Legal,Legal Specialist,Standard,True,2026-12-06T12:00:00Z
+USR-0237,Olivia Miller,Sales,Sales Specialist,Standard,True,2026-12-01T21:00:00Z
+USR-0238,Elena Kim,Engineering,Engineering Specialist,Standard,True,2026-12-04T05:00:00Z
+USR-0239,Paul Miller,Engineering,Engineering Specialist,Power,True,2026-11-30T02:00:00Z
+USR-0240,Kate Anderson,Finance,Finance Specialist,Service,False,2026-12-07T13:00:00Z
+USR-0241,Carol Patel,Legal,Legal Specialist,Standard,True,2026-12-05T15:00:00Z
+USR-0242,Bob Smith,Finance,Finance Specialist,Standard,False,2026-12-07T18:00:00Z
+USR-0243,Bob Brown,Engineering,Engineering Specialist,Power,True,2026-12-07T15:00:00Z
+USR-0244,Henry Miller,Engineering,Engineering Administrator,Admin,True,2026-12-02T16:00:00Z
+USR-0245,Carol Johnson,Marketing,Marketing Specialist,Standard,True,2026-12-01T20:00:00Z
+USR-0246,Grace Patel,Engineering,Engineering Specialist,Power,True,2026-12-07T06:00:00Z
+USR-0247,Paul Wilson,Legal,Legal Specialist,Power,True,2026-12-06T12:00:00Z
+USR-0248,David Garcia,Executive,Executive Specialist,Standard,True,2026-11-30T10:00:00Z
+USR-0249,Bob Garcia,Legal,Legal Specialist,Standard,False,2026-12-06T19:00:00Z
+USR-0250,Elena Davis,Marketing,Marketing Specialist,Standard,True,2026-12-03T07:00:00Z
+USR-0251,Frank Wilson,Sales,Sales Specialist,Standard,True,2026-12-02T21:00:00Z
+USR-0252,Maya Johnson,IT Ops,IT Ops Administrator,Admin,True,2026-12-02T05:00:00Z
+USR-0253,Frank Johnson,Engineering,Engineering Specialist,Standard,True,2026-12-04T21:00:00Z
+USR-0254,Henry Miller,Legal,Legal Specialist,Standard,False,2026-12-01T13:00:00Z
+USR-0255,Bob Davis,Engineering,Engineering Specialist,Standard,True,2026-12-01T09:00:00Z
+USR-0256,Kate Davis,Executive,Executive Specialist,Power,True,2026-11-29T17:00:00Z
+USR-0257,Kate Johnson,Marketing,Marketing Specialist,Standard,True,2026-12-01T14:00:00Z
+USR-0258,Paul Anderson,IT Ops,IT Ops Administrator,Admin,True,2026-11-29T18:00:00Z
+USR-0259,Carol Patel,IT Ops,IT Ops Specialist,Standard,True,2026-12-04T11:00:00Z
+USR-0260,Iris Wilson,IT Ops,IT Ops Specialist,Power,True,2026-12-08T22:00:00Z
+USR-0261,Bob Anderson,Executive,Executive Specialist,Power,True,2026-12-08T15:00:00Z
+USR-0262,Grace Davis,Marketing,Marketing Specialist,Standard,True,2026-12-07T06:00:00Z
+USR-0263,David Taylor,HR,HR Specialist,Power,True,2026-12-04T20:00:00Z
+USR-0264,Frank Anderson,Marketing,Marketing Specialist,Power,True,2026-12-03T23:00:00Z
+USR-0265,Kate Garcia,Legal,Legal Specialist,Standard,True,2026-12-06T17:00:00Z
+USR-0266,Bob Miller,Executive,Executive Administrator,Admin,False,2026-12-03T03:00:00Z
+USR-0267,Frank Kim,HR,HR Specialist,Power,False,2026-12-02T14:00:00Z
+USR-0268,Paul Johnson,Sales,Sales Specialist,Power,True,2026-12-03T16:00:00Z
+USR-0269,Jack Brown,Finance,Finance Specialist,Service,False,2026-11-29T03:00:00Z
+USR-0270,Bob Miller,Marketing,Marketing Specialist,Standard,True,2026-12-06T06:00:00Z
+USR-0271,Kate Wilson,Finance,Finance Specialist,Standard,True,2026-12-03T22:00:00Z
+USR-0272,Grace Kim,Legal,Legal Specialist,Standard,True,2026-12-05T15:00:00Z
+USR-0273,Bob Brown,IT Ops,IT Ops Specialist,Power,True,2026-11-30T11:00:00Z
+USR-0274,Bob Kim,Marketing,Marketing Specialist,Standard,True,2026-12-03T10:00:00Z
+USR-0275,Alice Smith,HR,HR Specialist,Standard,True,2026-12-02T10:00:00Z
+USR-0276,Bob Patel,Marketing,Marketing Specialist,Standard,False,2026-12-03T03:00:00Z
+USR-0277,Grace Smith,IT Ops,IT Ops Specialist,Power,True,2026-12-02T22:00:00Z
+USR-0278,Iris Kim,Sales,Sales Administrator,Admin,True,2026-11-30T23:00:00Z
+USR-0279,Olivia Kim,IT Ops,IT Ops Administrator,Admin,True,2026-11-29T22:00:00Z
+USR-0280,Paul Anderson,Legal,Legal Specialist,Power,True,2026-12-02T09:00:00Z
+USR-0281,Maya Chen,Legal,Legal Specialist,Standard,True,2026-12-04T00:00:00Z
+USR-0282,Henry Wilson,Executive,Executive Specialist,Standard,True,2026-12-06T17:00:00Z
+USR-0283,David Davis,HR,HR Specialist,Standard,True,2026-12-08T18:00:00Z
+USR-0284,Alice Patel,Executive,Executive Administrator,Admin,True,2026-12-01T05:00:00Z
+USR-0285,Carol Smith,Legal,Legal Specialist,Standard,True,2026-12-04T05:00:00Z
+USR-0286,Bob Kim,Legal,Legal Specialist,Standard,True,2026-12-06T17:00:00Z
+USR-0287,Jack Anderson,Finance,Finance Administrator,Admin,True,2026-11-30T17:00:00Z
+USR-0288,Iris Smith,IT Ops,IT Ops Specialist,Service,False,2026-12-08T18:00:00Z
+USR-0289,David Anderson,Legal,Legal Specialist,Service,False,2026-12-01T08:00:00Z
+USR-0290,Alice Davis,Finance,Finance Specialist,Standard,False,2026-12-03T11:00:00Z
+USR-0291,Iris Patel,Marketing,Marketing Specialist,Standard,True,2026-12-02T20:00:00Z
+USR-0292,Carol Taylor,Executive,Executive Specialist,Standard,True,2026-12-01T14:00:00Z
+USR-0293,Olivia Anderson,IT Ops,IT Ops Administrator,Admin,True,2026-12-04T06:00:00Z
+USR-0294,Grace Kim,Finance,Finance Specialist,Standard,True,2026-12-01T15:00:00Z
+USR-0295,Bob Kim,Executive,Executive Administrator,Admin,True,2026-12-04T08:00:00Z
+USR-0296,Maya Kim,Marketing,Marketing Specialist,Standard,False,2026-11-30T09:00:00Z
+USR-0297,Bob Wilson,IT Ops,IT Ops Specialist,Service,True,2026-12-02T19:00:00Z
+USR-0298,Kate Wilson,Executive,Executive Specialist,Standard,True,2026-11-29T03:00:00Z
+USR-0299,Maya Brown,Legal,Legal Specialist,Standard,True,2026-12-05T13:00:00Z
+USR-0300,Liam Miller,Finance,Finance Specialist,Standard,False,2026-12-06T02:00:00Z

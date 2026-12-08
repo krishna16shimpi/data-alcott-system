@@ -1,0 +1,521 @@
+alert_id,event_id,timestamp,source,rule_name,severity,user,host,src_ip,true_positive,attack_type,campaign_id,expert_severity_score,expert_severity_band
+ALT-0276,EVT-100044,2026-10-26T13:10:19Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0028,db-eng-019.corp.local,10.40.1.20,1,data_exfiltration,CAMP-009,87,Critical
+ALT-0094,EVT-018601,2026-10-14T10:13:15Z,Cloud,Static Threshold Anomaly Rule,Medium,USR-0065,wks-sal-034.corp.local,10.20.1.35,0,benign,,41,Low
+ALT-0007,EVT-001201,2026-12-02T11:40:03Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0003,srv-hr-148.corp.local,10.10.1.149,0,benign,,62,Medium
+ALT-0168,EVT-033401,2026-10-24T12:05:57Z,Identity,Static Threshold Anomaly Rule,Low,USR-0017,srv-exe-193.corp.local,10.10.1.194,0,benign,,36,Low
+ALT-0091,EVT-018001,2026-11-07T11:12:00Z,Email,Static Threshold Anomaly Rule,Low,USR-0146,srv-mar-189.corp.local,10.10.1.190,0,benign,,51,Medium
+ALT-0514,EVT-100453,2026-12-07T01:15:26Z,Endpoint,Hybrid ML + IOC (Phishing),Critical,USR-0265,wks-eng-177.corp.local,10.20.1.178,1,phishing,CAMP-088,70,High
+ALT-0363,EVT-100194,2026-10-31T13:17:06Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0115,db-leg-077.corp.local,10.40.1.78,1,lateral_movement,CAMP-038,89,Critical
+ALT-0229,EVT-045601,2026-11-29T15:05:22Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0141,srv-leg-054.corp.local,10.10.1.55,0,benign,,61,Medium
+ALT-0193,EVT-038401,2026-11-12T07:23:40Z,Identity,Static Threshold Anomaly Rule,Low,USR-0183,wks-fin-080.corp.local,10.20.1.81,0,benign,,34,Low
+ALT-0483,EVT-100399,2026-09-20T21:05:25Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0235,net-fin-157.corp.local,185.220.225.190,1,ddos,CAMP-078,94,Critical
+ALT-0219,EVT-043601,2026-11-20T07:07:23Z,Identity,Static Threshold Anomaly Rule,Low,USR-0164,wks-sal-195.corp.local,10.20.1.196,0,benign,,51,Medium
+ALT-0181,EVT-036001,2026-11-03T08:17:56Z,Identity,Static Threshold Anomaly Rule,Low,USR-0129,cld-exe-155.corp.local,10.30.1.156,0,benign,,21,Low
+ALT-0308,EVT-100100,2026-09-28T21:39:34Z,Endpoint,Hybrid ML + IOC (Lateral Movement),High,USR-0061,srv-it -041.corp.local,10.10.1.42,1,lateral_movement,CAMP-020,76,High
+ALT-0509,EVT-100446,2026-12-06T13:33:33Z,Cloud,Hybrid ML + IOC (Data Exfiltration),High,USR-0262,cld-fin-175.corp.local,10.30.1.176,1,data_exfiltration,CAMP-087,87,Critical
+ALT-0011,EVT-002001,2026-11-19T05:09:35Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0064,wks-mar-072.corp.local,10.20.1.73,0,benign,,26,Low
+ALT-0382,EVT-100226,2026-09-25T22:23:21Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0133,wks-eng-089.corp.local,10.20.1.90,1,lateral_movement,CAMP-044,78,High
+ALT-0372,EVT-100207,2026-11-17T22:31:13Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0124,wks-eng-083.corp.local,10.20.1.84,1,ransomware,CAMP-041,75,High
+ALT-0031,EVT-006001,2026-09-30T10:20:01Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0138,srv-it -085.corp.local,10.10.1.86,0,benign,,25,Low
+ALT-0495,EVT-100421,2026-12-06T01:36:34Z,Email,Hybrid ML + IOC (Phishing),High,USR-0247,db-mar-165.corp.local,10.40.1.166,1,phishing,CAMP-082,94,Critical
+ALT-0138,EVT-027401,2026-09-23T14:08:29Z,Identity,Static Threshold Anomaly Rule,Medium,USR-0099,wks-mar-073.corp.local,10.20.1.74,0,benign,,48,Low
+ALT-0156,EVT-031001,2026-11-15T09:32:51Z,Firewall,Static Threshold Anomaly Rule,Medium,USR-0203,wks-exe-050.corp.local,10.20.1.51,0,benign,,20,Low
+ALT-0085,EVT-016801,2026-10-03T06:15:02Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0275,cld-leg-007.corp.local,10.30.1.8,0,benign,,48,Low
+ALT-0118,EVT-023401,2026-09-28T08:13:49Z,Endpoint,Static Threshold Anomaly Rule,Medium,USR-0298,net-leg-169.corp.local,10.50.1.170,0,benign,,62,Medium
+ALT-0173,EVT-034401,2026-11-05T00:07:32Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0196,net-leg-091.corp.local,10.50.1.92,0,benign,,49,Low
+ALT-0324,EVT-100126,2026-09-16T02:24:28Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0076,cld-hr-051.corp.local,185.220.84.135,1,account_takeover,CAMP-025,82,High
+ALT-0332,EVT-100141,2026-10-29T22:06:46Z,Email,Hybrid ML + IOC (Phishing),Medium,USR-0085,wks-mar-057.corp.local,185.220.129.171,1,phishing,CAMP-028,67,Medium
+ALT-0080,EVT-015801,2026-09-18T12:20:31Z,Identity,Static Threshold Anomaly Rule,Low,USR-0297,net-eng-197.corp.local,10.50.1.198,0,benign,,63,Medium
+ALT-0453,EVT-100349,2026-09-22T02:34:09Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0205,srv-it -137.corp.local,10.10.1.138,1,lateral_movement,CAMP-068,87,Critical
+ALT-0507,EVT-100442,2026-12-07T01:03:48Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0259,cld-it -173.corp.local,10.30.1.174,1,lateral_movement,CAMP-086,74,High
+ALT-0254,EVT-100007,2026-11-02T02:04:19Z,Endpoint,Hybrid ML + IOC (Lateral Movement),High,USR-0007,wks-mar-005.corp.local,10.20.1.6,1,lateral_movement,CAMP-002,87,Critical
+ALT-0250,EVT-049801,2026-10-13T14:51:15Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0298,srv-hr-141.corp.local,10.10.1.142,0,benign,,61,Medium
+ALT-0341,EVT-100156,2026-10-27T02:30:19Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0094,wks-mar-063.corp.local,185.220.68.55,1,account_takeover,CAMP-031,76,High
+ALT-0334,EVT-100143,2026-10-29T22:10:07Z,Endpoint,Hybrid ML + IOC (Phishing),Critical,USR-0085,wks-mar-057.corp.local,10.20.1.58,1,phishing,CAMP-028,67,Medium
+ALT-0010,EVT-001801,2026-11-21T15:53:31Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0187,net-leg-081.corp.local,10.50.1.82,0,benign,,48,Low
+ALT-0279,EVT-100049,2026-11-17T02:28:31Z,Email,Hybrid ML + IOC (Phishing),High,USR-0031,cld-sal-021.corp.local,10.30.1.22,1,phishing,CAMP-010,86,Critical
+ALT-0069,EVT-013601,2026-10-15T15:16:18Z,Identity,Static Threshold Anomaly Rule,Low,USR-0127,cld-sal-030.corp.local,10.30.1.31,0,benign,,38,Low
+ALT-0418,EVT-100288,2026-09-28T00:14:39Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0169,srv-eng-113.corp.local,10.10.1.114,1,lateral_movement,CAMP-056,62,Medium
+ALT-0204,EVT-040601,2026-10-30T17:14:59Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0010,cld-sal-133.corp.local,10.30.1.134,0,benign,,59,Medium
+ALT-0394,EVT-100245,2026-11-23T01:20:47Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0145,wks-exe-097.corp.local,185.220.194.79,1,ddos,CAMP-048,81,High
+ALT-0306,EVT-100095,2026-11-18T01:41:34Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0058,srv-hr-039.corp.local,185.220.74.121,1,account_takeover,CAMP-019,73,High
+ALT-0300,EVT-100083,2026-11-07T21:09:21Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0052,net-sal-035.corp.local,10.50.1.36,1,ransomware,CAMP-017,93,Critical
+ALT-0348,EVT-100168,2026-10-15T21:08:26Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0100,net-it -067.corp.local,10.50.1.68,1,data_exfiltration,CAMP-033,86,Critical
+ALT-0056,EVT-011001,2026-10-16T03:54:17Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0030,cld-it -126.corp.local,10.30.1.127,0,benign,,67,Medium
+ALT-0516,EVT-100455,2026-12-02T22:23:32Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0268,db-exe-179.corp.local,10.40.1.180,1,ransomware,CAMP-089,99,Critical
+ALT-0520,EVT-100462,2026-12-04T22:29:17Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0271,wks-mar-181.corp.local,185.220.152.160,1,ddos,CAMP-090,69,Medium
+ALT-0159,EVT-031601,2026-09-21T15:32:57Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0092,net-eng-154.corp.local,10.50.1.155,0,benign,,56,Medium
+ALT-0223,EVT-044401,2026-10-02T14:57:18Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0022,srv-it -085.corp.local,10.10.1.86,0,benign,,22,Low
+ALT-0256,EVT-100009,2026-11-02T02:08:36Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0007,wks-mar-005.corp.local,10.20.1.6,1,lateral_movement,CAMP-002,85,Critical
+ALT-0154,EVT-030601,2026-10-19T11:46:11Z,Firewall,Static Threshold Anomaly Rule,Medium,USR-0202,wks-eng-083.corp.local,10.20.1.84,0,benign,,53,Medium
+ALT-0177,EVT-035201,2026-09-19T09:19:00Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0003,wks-it -094.corp.local,10.20.1.95,0,benign,,24,Low
+ALT-0211,EVT-042001,2026-10-04T15:37:22Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0271,wks-mar-025.corp.local,10.20.1.26,0,benign,,17,Low
+ALT-0290,EVT-100069,2026-09-24T21:25:13Z,Endpoint,Hybrid ML + IOC (Lateral Movement),High,USR-0043,wks-leg-029.corp.local,10.20.1.30,1,lateral_movement,CAMP-014,67,Medium
+ALT-0077,EVT-015201,2026-11-04T15:31:08Z,Cloud,Static Threshold Anomaly Rule,Medium,USR-0214,cld-hr-164.corp.local,10.30.1.165,0,benign,,60,Medium
+ALT-0448,EVT-100338,2026-10-18T01:11:21Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0199,cld-sal-133.corp.local,185.220.75.66,1,ddos,CAMP-066,86,Critical
+ALT-0350,EVT-100172,2026-10-17T21:27:11Z,Email,Hybrid ML + IOC (Phishing),Medium,USR-0103,srv-sal-069.corp.local,185.220.76.205,1,phishing,CAMP-034,87,Critical
+ALT-0149,EVT-029601,2026-09-29T11:31:09Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0153,net-eng-154.corp.local,10.50.1.155,0,benign,,65,Medium
+ALT-0447,EVT-100337,2026-10-18T01:09:15Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0199,cld-sal-133.corp.local,185.220.75.66,1,ddos,CAMP-066,87,Critical
+ALT-0074,EVT-014601,2026-10-21T09:13:11Z,Email,Static Threshold Anomaly Rule,Low,USR-0264,srv-mar-023.corp.local,10.10.1.24,0,benign,,50,Medium
+ALT-0003,EVT-000401,2026-09-11T07:08:24Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0084,wks-exe-050.corp.local,10.20.1.51,0,benign,,24,Low
+ALT-0078,EVT-015401,2026-10-29T18:49:22Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0176,db-hr-061.corp.local,10.40.1.62,0,benign,,68,Medium
+ALT-0401,EVT-100260,2026-10-10T00:01:23Z,Cloud,Hybrid ML + IOC (Data Exfiltration),High,USR-0154,srv-exe-103.corp.local,10.10.1.104,1,data_exfiltration,CAMP-051,86,Critical
+ALT-0517,EVT-100456,2026-12-02T22:25:21Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0268,db-exe-179.corp.local,10.40.1.180,1,ransomware,CAMP-089,99,Critical
+ALT-0488,EVT-100410,2026-12-04T02:03:08Z,Endpoint,Hybrid ML + IOC (Lateral Movement),High,USR-0241,cld-sal-161.corp.local,10.30.1.162,1,lateral_movement,CAMP-080,67,Medium
+ALT-0298,EVT-100081,2026-11-02T01:33:18Z,Endpoint,Hybrid ML + IOC (Phishing),Critical,USR-0049,srv-fin-033.corp.local,10.10.1.34,1,phishing,CAMP-016,77,High
+ALT-0064,EVT-012601,2026-11-15T15:02:25Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0008,net-eng-102.corp.local,10.50.1.103,0,benign,,60,Medium
+ALT-0484,EVT-100400,2026-09-20T21:07:32Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0235,net-fin-157.corp.local,185.220.225.190,1,ddos,CAMP-078,96,Critical
+ALT-0282,EVT-100052,2026-10-04T22:12:45Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0034,srv-mar-023.corp.local,10.10.1.24,1,ransomware,CAMP-011,78,High
+ALT-0071,EVT-014001,2026-09-15T14:23:21Z,Email,Static Threshold Anomaly Rule,High,USR-0135,net-leg-091.corp.local,10.50.1.92,0,benign,,55,Medium
+ALT-0174,EVT-034601,2026-10-19T12:14:52Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0037,wks-sal-167.corp.local,10.20.1.168,0,benign,,49,Low
+ALT-0034,EVT-006601,2026-10-10T12:00:58Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0230,wks-eng-099.corp.local,10.20.1.100,0,benign,,16,Low
+ALT-0073,EVT-014401,2026-09-26T14:49:36Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0156,wks-fin-043.corp.local,10.20.1.44,0,benign,,17,Low
+ALT-0079,EVT-015601,2026-11-07T06:11:45Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0118,wks-mar-073.corp.local,10.20.1.74,0,benign,,67,Medium
+ALT-0001,EVT-000001,2026-10-08T08:33:40Z,Firewall,Static Threshold Anomaly Rule,Medium,USR-0185,wks-exe-194.corp.local,10.20.1.195,0,benign,,28,Low
+ALT-0012,EVT-002201,2026-10-04T12:38:39Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0028,cld-it -163.corp.local,10.30.1.164,0,benign,,40,Low
+ALT-0339,EVT-100151,2026-09-13T00:10:17Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0091,db-hr-061.corp.local,185.220.166.92,1,ddos,CAMP-030,81,High
+ALT-0023,EVT-004401,2026-09-29T16:19:39Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0197,wks-fin-040.corp.local,10.20.1.41,0,benign,,45,Low
+ALT-0479,EVT-100392,2026-10-31T00:03:05Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0232,cld-exe-155.corp.local,10.30.1.156,1,ransomware,CAMP-077,64,Medium
+ALT-0491,EVT-100415,2026-12-08T02:14:43Z,Cloud,Hybrid ML + IOC (Data Exfiltration),High,USR-0244,cld-it -163.corp.local,10.30.1.164,1,data_exfiltration,CAMP-081,81,High
+ALT-0105,EVT-020801,2026-11-20T15:05:43Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0243,srv-it -041.corp.local,10.10.1.42,0,benign,,53,Medium
+ALT-0083,EVT-016401,2026-11-12T12:04:38Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0253,wks-leg-168.corp.local,10.20.1.169,0,benign,,15,Low
+ALT-0186,EVT-037001,2026-09-19T06:13:49Z,Email,Static Threshold Anomaly Rule,Low,USR-0105,wks-sal-195.corp.local,10.20.1.196,0,benign,,34,Low
+ALT-0141,EVT-028001,2026-09-28T07:34:50Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0192,wks-mar-009.corp.local,10.20.1.10,0,benign,,49,Low
+ALT-0019,EVT-003601,2026-11-30T06:58:44Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0176,wks-exe-097.corp.local,10.20.1.98,0,benign,,37,Low
+ALT-0357,EVT-100182,2026-09-22T02:22:47Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0109,wks-mar-073.corp.local,185.220.124.87,1,ddos,CAMP-036,86,Critical
+ALT-0133,EVT-026401,2026-10-19T18:59:14Z,Endpoint,Static Threshold Anomaly Rule,Medium,USR-0112,net-eng-154.corp.local,10.50.1.155,0,benign,,64,Medium
+ALT-0125,EVT-024801,2026-09-24T15:28:08Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0115,db-sal-100.corp.local,10.40.1.101,0,benign,,67,Medium
+ALT-0102,EVT-020201,2026-10-06T12:43:36Z,Endpoint,Static Threshold Anomaly Rule,High,USR-0215,srv-fin-139.corp.local,10.10.1.140,0,benign,,27,Low
+ALT-0040,EVT-007801,2026-11-19T09:11:14Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0298,srv-hr-053.corp.local,10.10.1.54,0,benign,,68,Medium
+ALT-0471,EVT-100380,2026-09-28T22:41:47Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0223,wks-fin-149.corp.local,10.20.1.150,1,lateral_movement,CAMP-074,70,High
+ALT-0047,EVT-009201,2026-09-22T12:31:25Z,Email,Static Threshold Anomaly Rule,Low,USR-0233,wks-leg-121.corp.local,10.20.1.122,0,benign,,53,Medium
+ALT-0315,EVT-100111,2026-10-05T02:08:09Z,Email,Hybrid ML + IOC (Phishing),High,USR-0067,wks-mar-045.corp.local,10.20.1.46,1,phishing,CAMP-022,90,Critical
+ALT-0449,EVT-100342,2026-10-26T22:01:22Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0202,wks-sal-135.corp.local,185.220.102.238,1,account_takeover,CAMP-067,65,Medium
+ALT-0366,EVT-100199,2026-10-24T01:09:36Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0118,srv-hr-079.corp.local,10.10.1.80,1,data_exfiltration,CAMP-039,81,High
+ALT-0178,EVT-035401,2026-09-11T07:41:07Z,Identity,Static Threshold Anomaly Rule,Low,USR-0131,srv-exe-193.corp.local,10.10.1.194,0,benign,,42,Low
+ALT-0287,EVT-100063,2026-10-24T13:29:11Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0040,cld-hr-027.corp.local,185.220.63.194,1,account_takeover,CAMP-013,78,High
+ALT-0347,EVT-100167,2026-10-15T21:06:12Z,Cloud,Hybrid ML + IOC (Data Exfiltration),High,USR-0100,net-it -067.corp.local,10.50.1.68,1,data_exfiltration,CAMP-033,86,Critical
+ALT-0132,EVT-026201,2026-11-25T17:52:33Z,Email,Static Threshold Anomaly Rule,Low,USR-0174,wks-mar-063.corp.local,10.20.1.64,0,benign,,39,Low
+ALT-0434,EVT-100317,2026-11-11T01:09:48Z,Endpoint,Hybrid ML + IOC (Lateral Movement),High,USR-0187,wks-it -125.corp.local,10.20.1.126,1,lateral_movement,CAMP-062,71,High
+ALT-0457,EVT-100355,2026-10-16T22:34:34Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0208,srv-fin-139.corp.local,10.10.1.140,1,data_exfiltration,CAMP-069,69,Medium
+ALT-0070,EVT-013801,2026-11-29T19:37:02Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0109,wks-leg-029.corp.local,10.20.1.30,0,benign,,15,Low
+ALT-0358,EVT-100183,2026-09-22T02:24:10Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0109,wks-mar-073.corp.local,185.220.124.87,1,ddos,CAMP-036,88,Critical
+ALT-0424,EVT-100298,2026-10-10T00:10:43Z,Endpoint,Hybrid ML + IOC (Phishing),Critical,USR-0175,wks-it -117.corp.local,10.20.1.118,1,phishing,CAMP-058,78,High
+ALT-0335,EVT-100144,2026-12-01T21:29:12Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0088,net-fin-059.corp.local,10.50.1.60,1,ransomware,CAMP-029,99,Critical
+ALT-0228,EVT-045401,2026-11-18T04:30:13Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0173,net-mar-136.corp.local,10.50.1.137,0,benign,,61,Medium
+ALT-0435,EVT-100318,2026-11-11T01:11:06Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0187,wks-it -125.corp.local,10.20.1.126,1,lateral_movement,CAMP-062,76,High
+ALT-0437,EVT-100322,2026-10-13T21:32:12Z,Cloud,Hybrid ML + IOC (Data Exfiltration),High,USR-0190,wks-hr-127.corp.local,10.20.1.128,1,data_exfiltration,CAMP-063,65,Medium
+ALT-0209,EVT-041601,2026-10-12T09:18:08Z,Endpoint,Static Threshold Anomaly Rule,High,USR-0157,net-eng-192.corp.local,10.50.1.193,0,benign,,55,Medium
+ALT-0333,EVT-100142,2026-10-29T22:08:44Z,Email,Hybrid ML + IOC (Phishing),High,USR-0085,wks-mar-057.corp.local,10.20.1.58,1,phishing,CAMP-028,62,Medium
+ALT-0221,EVT-044001,2026-09-17T13:27:07Z,Identity,Static Threshold Anomaly Rule,Low,USR-0122,wks-mar-096.corp.local,10.20.1.97,0,benign,,32,Low
+ALT-0503,EVT-100435,2026-12-05T22:09:35Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0256,srv-hr-171.corp.local,185.220.76.133,1,account_takeover,CAMP-085,70,High
+ALT-0325,EVT-100127,2026-09-16T02:26:31Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0076,cld-hr-051.corp.local,185.220.84.135,1,account_takeover,CAMP-025,83,High
+ALT-0185,EVT-036801,2026-09-10T10:21:26Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0026,wks-eng-128.corp.local,10.20.1.129,0,benign,,29,Low
+ALT-0498,EVT-100424,2026-12-02T01:05:26Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0250,wks-sal-167.corp.local,10.20.1.168,1,ransomware,CAMP-083,82,High
+ALT-0356,EVT-100181,2026-09-22T02:20:38Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0109,wks-mar-073.corp.local,185.220.124.87,1,ddos,CAMP-036,81,High
+ALT-0321,EVT-100120,2026-11-24T00:20:12Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0073,srv-eng-049.corp.local,185.220.33.71,1,ddos,CAMP-024,76,High
+ALT-0196,EVT-039001,2026-11-17T12:49:25Z,Identity,Static Threshold Anomaly Rule,Low,USR-0078,cld-it -150.corp.local,10.30.1.151,0,benign,,68,Medium
+ALT-0336,EVT-100145,2026-12-01T21:31:27Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0088,net-fin-059.corp.local,10.50.1.60,1,ransomware,CAMP-029,99,Critical
+ALT-0493,EVT-100417,2026-12-08T02:18:49Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0244,cld-it -163.corp.local,10.30.1.164,1,data_exfiltration,CAMP-081,80,High
+ALT-0451,EVT-100344,2026-10-26T22:05:43Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0202,wks-sal-135.corp.local,185.220.102.238,1,account_takeover,CAMP-067,66,Medium
+ALT-0508,EVT-100443,2026-12-07T01:05:10Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0259,cld-it -173.corp.local,10.30.1.174,1,lateral_movement,CAMP-086,77,High
+ALT-0087,EVT-017201,2026-12-07T11:54:33Z,Identity,Static Threshold Anomaly Rule,Low,USR-0132,srv-exe-193.corp.local,10.10.1.194,0,benign,,49,Low
+ALT-0432,EVT-100312,2026-11-11T21:32:20Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0184,wks-hr-123.corp.local,185.220.43.36,1,account_takeover,CAMP-061,80,High
+ALT-0076,EVT-015001,2026-10-31T07:05:25Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0029,srv-eng-129.corp.local,10.10.1.130,0,benign,,53,Medium
+ALT-0458,EVT-100358,2026-10-10T02:26:14Z,Email,Hybrid ML + IOC (Phishing),Medium,USR-0211,srv-hr-141.corp.local,185.220.183.253,1,phishing,CAMP-070,94,Critical
+ALT-0016,EVT-003001,2026-11-20T05:06:17Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0249,wks-fin-149.corp.local,10.20.1.150,0,benign,,32,Low
+ALT-0422,EVT-100296,2026-10-10T00:06:09Z,Email,Hybrid ML + IOC (Phishing),Medium,USR-0175,wks-it -117.corp.local,185.220.194.90,1,phishing,CAMP-058,73,High
+ALT-0183,EVT-036401,2026-09-19T15:12:05Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0259,net-hr-075.corp.local,10.50.1.76,0,benign,,61,Medium
+ALT-0474,EVT-100385,2026-10-10T13:25:49Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0226,wks-mar-151.corp.local,10.20.1.152,1,data_exfiltration,CAMP-075,91,Critical
+ALT-0020,EVT-003801,2026-10-16T10:13:34Z,Email,Static Threshold Anomaly Rule,Low,USR-0022,srv-exe-110.corp.local,10.10.1.111,0,benign,,53,Medium
+ALT-0398,EVT-100255,2026-09-15T02:29:22Z,Endpoint,Hybrid ML + IOC (Lateral Movement),High,USR-0151,wks-it -101.corp.local,10.20.1.102,1,lateral_movement,CAMP-050,70,High
+ALT-0057,EVT-011201,2026-11-01T11:31:38Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0073,srv-eng-113.corp.local,10.10.1.114,0,benign,,33,Low
+ALT-0501,EVT-100430,2026-12-05T02:34:31Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0253,net-leg-169.corp.local,185.220.5.96,1,ddos,CAMP-084,97,Critical
+ALT-0343,EVT-100158,2026-10-27T02:34:24Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0094,wks-mar-063.corp.local,185.220.68.55,1,account_takeover,CAMP-031,80,High
+ALT-0441,EVT-100328,2026-09-14T00:11:36Z,Email,Hybrid ML + IOC (Phishing),High,USR-0193,srv-eng-129.corp.local,10.10.1.130,1,phishing,CAMP-064,78,High
+ALT-0405,EVT-100266,2026-09-12T01:06:17Z,Email,Hybrid ML + IOC (Phishing),High,USR-0157,srv-leg-105.corp.local,10.10.1.106,1,phishing,CAMP-052,72,High
+ALT-0026,EVT-005001,2026-11-29T05:09:24Z,Email,Static Threshold Anomaly Rule,Medium,USR-0135,wks-it -144.corp.local,10.20.1.145,0,benign,,58,Medium
+ALT-0262,EVT-100019,2026-10-29T00:43:10Z,Endpoint,Hybrid ML + IOC (Phishing),Critical,USR-0013,wks-mar-009.corp.local,10.20.1.10,1,phishing,CAMP-004,81,High
+ALT-0043,EVT-008401,2026-11-25T10:12:14Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0092,wks-sal-020.corp.local,10.20.1.21,0,benign,,51,Medium
+ALT-0510,EVT-100447,2026-12-06T13:35:19Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0262,cld-fin-175.corp.local,10.30.1.176,1,data_exfiltration,CAMP-087,80,High
+ALT-0272,EVT-100038,2026-09-20T22:16:44Z,Endpoint,Hybrid ML + IOC (Lateral Movement),High,USR-0025,wks-it -017.corp.local,10.20.1.18,1,lateral_movement,CAMP-008,73,High
+ALT-0210,EVT-041801,2026-11-23T11:33:59Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0198,srv-it -002.corp.local,10.10.1.3,0,benign,,58,Medium
+ALT-0288,EVT-100064,2026-10-24T13:31:23Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0040,cld-hr-027.corp.local,185.220.63.194,1,account_takeover,CAMP-013,73,High
+ALT-0127,EVT-025201,2026-11-08T16:43:53Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0293,srv-exe-103.corp.local,10.10.1.104,0,benign,,57,Medium
+ALT-0415,EVT-100282,2026-10-09T21:17:43Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0166,db-sal-111.corp.local,185.220.47.69,1,account_takeover,CAMP-055,93,Critical
+ALT-0032,EVT-006201,2026-12-02T23:30:48Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0268,wks-leg-029.corp.local,10.20.1.30,0,benign,,23,Low
+ALT-0114,EVT-022601,2026-09-20T19:02:38Z,Identity,Static Threshold Anomaly Rule,Medium,USR-0101,db-mar-165.corp.local,10.40.1.166,0,benign,,64,Medium
+ALT-0361,EVT-100189,2026-09-29T21:19:37Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0112,net-hr-075.corp.local,185.220.209.135,1,account_takeover,CAMP-037,93,Critical
+ALT-0291,EVT-100070,2026-09-24T21:27:26Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0043,wks-leg-029.corp.local,10.20.1.30,1,lateral_movement,CAMP-014,62,Medium
+ALT-0155,EVT-030801,2026-09-12T00:09:07Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0270,srv-sal-028.corp.local,10.10.1.29,0,benign,,56,Medium
+ALT-0058,EVT-011401,2026-10-30T21:19:02Z,Identity,Static Threshold Anomaly Rule,Medium,USR-0265,wks-it -101.corp.local,10.20.1.102,0,benign,,40,Low
+ALT-0212,EVT-042201,2026-11-27T12:27:29Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0076,srv-hr-176.corp.local,10.10.1.177,0,benign,,50,Medium
+ALT-0025,EVT-004801,2026-12-07T17:28:04Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0139,wks-mar-073.corp.local,10.20.1.74,0,benign,,53,Medium
+ALT-0018,EVT-003401,2026-09-15T17:54:00Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0033,srv-exe-010.corp.local,10.10.1.11,0,benign,,50,Medium
+ALT-0246,EVT-049001,2026-10-26T09:39:02Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0239,wks-it -064.corp.local,10.20.1.65,0,benign,,16,Low
+ALT-0067,EVT-013201,2026-12-05T17:08:29Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0116,wks-eng-089.corp.local,10.20.1.90,0,benign,,33,Low
+ALT-0230,EVT-045801,2026-11-16T08:20:50Z,Identity,Static Threshold Anomaly Rule,Low,USR-0134,wks-mar-057.corp.local,10.20.1.58,0,benign,,36,Low
+ALT-0226,EVT-045001,2026-10-24T09:55:21Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0179,cld-exe-001.corp.local,10.30.1.2,0,benign,,68,Medium
+ALT-0095,EVT-018801,2026-10-10T03:48:56Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0061,wks-sal-020.corp.local,10.20.1.21,0,benign,,43,Low
+ALT-0463,EVT-100363,2026-09-18T01:21:38Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0214,wks-exe-143.corp.local,10.20.1.144,1,ransomware,CAMP-071,62,Medium
+ALT-0285,EVT-100058,2026-11-28T00:18:28Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0037,wks-mar-025.corp.local,185.220.211.239,1,ddos,CAMP-012,64,Medium
+ALT-0024,EVT-004601,2026-10-18T13:40:07Z,Identity,Static Threshold Anomaly Rule,Medium,USR-0222,wks-hr-123.corp.local,10.20.1.124,0,benign,,40,Low
+ALT-0245,EVT-048801,2026-11-04T09:10:41Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0130,srv-hr-098.corp.local,10.10.1.99,0,benign,,66,Medium
+ALT-0423,EVT-100297,2026-10-10T00:08:08Z,Email,Hybrid ML + IOC (Phishing),High,USR-0175,wks-it -117.corp.local,10.20.1.118,1,phishing,CAMP-058,78,High
+ALT-0376,EVT-100214,2026-10-28T00:35:26Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0127,srv-it -085.corp.local,185.220.248.86,1,ddos,CAMP-042,65,Medium
+ALT-0006,EVT-001001,2026-09-28T03:42:59Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0225,net-fin-157.corp.local,10.50.1.158,0,benign,,63,Medium
+ALT-0117,EVT-023201,2026-09-10T06:35:39Z,Identity,Static Threshold Anomaly Rule,Low,USR-0056,wks-eng-130.corp.local,10.20.1.131,0,benign,,15,Low
+ALT-0046,EVT-009001,2026-11-13T10:28:31Z,Firewall,Static Threshold Anomaly Rule,Medium,USR-0058,net-sal-026.corp.local,10.50.1.27,0,benign,,68,Medium
+ALT-0408,EVT-100269,2026-09-17T21:38:34Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0160,wks-mar-107.corp.local,10.20.1.108,1,ransomware,CAMP-053,66,Medium
+ALT-0017,EVT-003201,2026-11-14T08:24:53Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0106,srv-fin-052.corp.local,10.10.1.53,0,benign,,38,Low
+ALT-0485,EVT-100404,2026-12-02T00:26:39Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0238,srv-eng-159.corp.local,185.220.216.82,1,account_takeover,CAMP-079,63,Medium
+ALT-0371,EVT-100206,2026-11-17T22:29:20Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0124,wks-eng-083.corp.local,10.20.1.84,1,ransomware,CAMP-041,76,High
+ALT-0004,EVT-000601,2026-09-12T14:30:15Z,Endpoint,Static Threshold Anomaly Rule,Medium,USR-0245,net-sal-035.corp.local,10.50.1.36,0,benign,,63,Medium
+ALT-0275,EVT-100043,2026-10-26T13:08:14Z,Cloud,Hybrid ML + IOC (Data Exfiltration),High,USR-0028,db-eng-019.corp.local,10.40.1.20,1,data_exfiltration,CAMP-009,84,High
+ALT-0427,EVT-100301,2026-10-20T02:16:36Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0178,srv-mar-119.corp.local,10.10.1.120,1,ransomware,CAMP-059,79,High
+ALT-0061,EVT-012001,2026-10-20T10:48:54Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0006,srv-exe-200.corp.local,10.10.1.201,0,benign,,49,Low
+ALT-0111,EVT-022001,2026-12-01T13:40:58Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0245,cld-sal-114.corp.local,10.30.1.115,0,benign,,20,Low
+ALT-0330,EVT-100137,2026-12-01T22:02:47Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0082,srv-sal-055.corp.local,10.10.1.56,1,data_exfiltration,CAMP-027,95,Critical
+ALT-0273,EVT-100039,2026-09-20T22:18:49Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0025,wks-it -017.corp.local,10.20.1.18,1,lateral_movement,CAMP-008,73,High
+ALT-0030,EVT-005801,2026-11-06T22:52:15Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0249,net-eng-197.corp.local,10.50.1.198,0,benign,,58,Medium
+ALT-0281,EVT-100051,2026-10-04T22:10:09Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0034,srv-mar-023.corp.local,10.10.1.24,1,ransomware,CAMP-011,78,High
+ALT-0412,EVT-100276,2026-10-02T01:41:45Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0163,cld-leg-109.corp.local,185.220.246.100,1,ddos,CAMP-054,68,Medium
+ALT-0027,EVT-005201,2026-10-16T17:23:40Z,Firewall,Static Threshold Anomaly Rule,Medium,USR-0089,wks-mar-044.corp.local,10.20.1.45,0,benign,,27,Low
+ALT-0008,EVT-001401,2026-12-07T07:54:39Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0250,wks-hr-183.corp.local,10.20.1.184,0,benign,,31,Low
+ALT-0182,EVT-036201,2026-11-26T12:46:30Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0047,wks-leg-037.corp.local,10.20.1.38,0,benign,,26,Low
+ALT-0473,EVT-100384,2026-10-10T13:23:32Z,Cloud,Hybrid ML + IOC (Data Exfiltration),High,USR-0226,wks-mar-151.corp.local,10.20.1.152,1,data_exfiltration,CAMP-075,90,Critical
+ALT-0109,EVT-021601,2026-10-24T13:24:36Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0176,cld-it -163.corp.local,10.30.1.164,0,benign,,51,Medium
+ALT-0038,EVT-007401,2026-10-21T15:10:59Z,Email,Static Threshold Anomaly Rule,Low,USR-0110,wks-it -042.corp.local,10.20.1.43,0,benign,,60,Medium
+ALT-0158,EVT-031401,2026-11-17T09:26:41Z,Firewall,Static Threshold Anomaly Rule,Medium,USR-0111,wks-leg-146.corp.local,10.20.1.147,0,benign,,29,Low
+ALT-0489,EVT-100411,2026-12-04T02:05:31Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0241,cld-sal-161.corp.local,10.30.1.162,1,lateral_movement,CAMP-080,62,Medium
+ALT-0119,EVT-023601,2026-09-30T04:04:38Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0253,srv-hr-018.corp.local,10.10.1.19,0,benign,,36,Low
+ALT-0115,EVT-022801,2026-09-12T08:53:00Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0155,cld-it -084.corp.local,10.30.1.85,0,benign,,30,Low
+ALT-0426,EVT-100300,2026-10-20T02:14:37Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0178,srv-mar-119.corp.local,10.10.1.120,1,ransomware,CAMP-059,79,High
+ALT-0176,EVT-035001,2026-11-08T14:32:25Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0120,wks-exe-050.corp.local,10.20.1.51,0,benign,,29,Low
+ALT-0205,EVT-040801,2026-11-02T05:00:27Z,Identity,Static Threshold Anomaly Rule,Low,USR-0195,cld-it -124.corp.local,10.30.1.125,0,benign,,65,Medium
+ALT-0370,EVT-100205,2026-10-22T02:10:21Z,Endpoint,Hybrid ML + IOC (Phishing),Critical,USR-0121,net-leg-081.corp.local,10.50.1.82,1,phishing,CAMP-040,90,Critical
+ALT-0145,EVT-028801,2026-10-22T10:20:19Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0056,wks-fin-056.corp.local,10.20.1.57,0,benign,,50,Medium
+ALT-0195,EVT-038801,2026-10-11T14:00:30Z,Cloud,Static Threshold Anomaly Rule,Medium,USR-0048,srv-mar-023.corp.local,10.10.1.24,0,benign,,53,Medium
+ALT-0384,EVT-100230,2026-10-28T02:09:08Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0136,net-leg-091.corp.local,10.50.1.92,1,data_exfiltration,CAMP-045,91,Critical
+ALT-0396,EVT-100250,2026-09-19T21:30:05Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0148,wks-eng-099.corp.local,185.220.235.252,1,account_takeover,CAMP-049,62,Medium
+ALT-0377,EVT-100218,2026-10-30T01:12:29Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0130,cld-mar-087.corp.local,185.220.153.7,1,account_takeover,CAMP-043,91,Critical
+ALT-0487,EVT-100406,2026-12-02T00:30:30Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0238,srv-eng-159.corp.local,185.220.216.82,1,account_takeover,CAMP-079,62,Medium
+ALT-0239,EVT-047601,2026-11-18T08:52:03Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0129,cld-leg-014.corp.local,10.30.1.15,0,benign,,60,Medium
+ALT-0465,EVT-100368,2026-11-27T21:35:29Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0217,net-hr-145.corp.local,185.220.228.29,1,ddos,CAMP-072,93,Critical
+ALT-0142,EVT-028201,2026-09-26T19:00:44Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0039,srv-sal-055.corp.local,10.10.1.56,0,benign,,68,Medium
+ALT-0407,EVT-100268,2026-09-17T21:36:47Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0160,wks-mar-107.corp.local,10.20.1.108,1,ransomware,CAMP-053,64,Medium
+ALT-0068,EVT-013401,2026-11-17T15:06:21Z,Identity,Static Threshold Anomaly Rule,Low,USR-0198,db-hr-061.corp.local,10.40.1.62,0,benign,,60,Medium
+ALT-0232,EVT-046201,2026-10-13T16:31:35Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0204,wks-leg-121.corp.local,10.20.1.122,0,benign,,33,Low
+ALT-0169,EVT-033601,2026-10-05T15:12:02Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0048,wks-mar-107.corp.local,10.20.1.108,0,benign,,19,Low
+ALT-0189,EVT-037601,2026-09-15T15:54:48Z,Email,Static Threshold Anomaly Rule,Low,USR-0002,srv-sal-069.corp.local,10.10.1.70,0,benign,,56,Medium
+ALT-0238,EVT-047401,2026-11-12T17:52:07Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0271,db-sal-082.corp.local,10.40.1.83,0,benign,,68,Medium
+ALT-0391,EVT-100239,2026-10-11T21:21:38Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0142,net-it -095.corp.local,10.50.1.96,1,ransomware,CAMP-047,87,Critical
+ALT-0312,EVT-100106,2026-11-23T00:25:35Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0064,wks-fin-043.corp.local,10.20.1.44,1,data_exfiltration,CAMP-021,65,Medium
+ALT-0194,EVT-038601,2026-11-15T04:04:40Z,Identity,Static Threshold Anomaly Rule,Low,USR-0187,wks-fin-043.corp.local,10.20.1.44,0,benign,,16,Low
+ALT-0082,EVT-016201,2026-12-02T08:09:30Z,Identity,Static Threshold Anomaly Rule,Low,USR-0005,cld-mar-090.corp.local,10.30.1.91,0,benign,,51,Medium
+ALT-0110,EVT-021801,2026-10-22T11:39:55Z,Email,Static Threshold Anomaly Rule,Low,USR-0211,wks-mar-073.corp.local,10.20.1.74,0,benign,,51,Medium
+ALT-0263,EVT-100020,2026-09-25T13:32:29Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0016,wks-fin-011.corp.local,10.20.1.12,1,ransomware,CAMP-005,76,High
+ALT-0146,EVT-029001,2026-10-06T08:00:21Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0103,srv-exe-200.corp.local,10.10.1.201,0,benign,,63,Medium
+ALT-0093,EVT-018401,2026-11-01T05:40:29Z,Identity,Static Threshold Anomaly Rule,Low,USR-0196,srv-exe-010.corp.local,10.10.1.11,0,benign,,49,Low
+ALT-0153,EVT-030401,2026-10-01T12:40:57Z,Email,Static Threshold Anomaly Rule,Low,USR-0130,srv-hr-098.corp.local,10.10.1.99,0,benign,,67,Medium
+ALT-0353,EVT-100175,2026-10-11T02:24:12Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0106,srv-sal-071.corp.local,10.10.1.72,1,ransomware,CAMP-035,78,High
+ALT-0411,EVT-100275,2026-10-02T01:39:48Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0163,cld-leg-109.corp.local,185.220.246.100,1,ddos,CAMP-054,69,Medium
+ALT-0278,EVT-100048,2026-11-17T02:26:41Z,Email,Hybrid ML + IOC (Phishing),Medium,USR-0031,cld-sal-021.corp.local,185.220.37.6,1,phishing,CAMP-010,83,High
+ALT-0084,EVT-016601,2026-10-12T09:22:55Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0014,wks-it -064.corp.local,10.20.1.65,0,benign,,18,Low
+ALT-0104,EVT-020601,2026-11-19T07:14:45Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0256,wks-fin-011.corp.local,10.20.1.12,0,benign,,50,Medium
+ALT-0166,EVT-033001,2026-10-15T07:11:33Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0250,cld-exe-016.corp.local,10.30.1.17,0,benign,,65,Medium
+ALT-0164,EVT-032601,2026-11-09T15:41:46Z,Identity,Static Threshold Anomaly Rule,Medium,USR-0291,wks-fin-196.corp.local,10.20.1.197,0,benign,,38,Low
+ALT-0200,EVT-039801,2026-12-05T11:31:07Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0040,srv-mar-086.corp.local,10.10.1.87,0,benign,,68,Medium
+ALT-0251,EVT-100001,2026-09-29T13:14:49Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0004,srv-leg-003.corp.local,185.220.64.165,1,account_takeover,CAMP-001,89,Critical
+ALT-0075,EVT-014801,2026-12-01T12:34:26Z,Email,Static Threshold Anomaly Rule,Medium,USR-0168,srv-exe-110.corp.local,10.10.1.111,0,benign,,55,Medium
+ALT-0469,EVT-100375,2026-10-28T02:30:33Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0220,net-exe-147.corp.local,185.220.88.80,1,account_takeover,CAMP-073,86,Critical
+ALT-0235,EVT-046801,2026-10-20T13:35:18Z,Firewall,Static Threshold Anomaly Rule,Medium,USR-0165,cld-it -173.corp.local,10.30.1.174,0,benign,,41,Low
+ALT-0499,EVT-100425,2026-12-02T01:07:15Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0250,wks-sal-167.corp.local,10.20.1.168,1,ransomware,CAMP-083,87,Critical
+ALT-0120,EVT-023801,2026-12-01T08:18:00Z,Identity,Static Threshold Anomaly Rule,Low,USR-0211,wks-sal-135.corp.local,10.20.1.136,0,benign,,28,Low
+ALT-0292,EVT-100071,2026-09-24T21:29:46Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0043,wks-leg-029.corp.local,10.20.1.30,1,lateral_movement,CAMP-014,64,Medium
+ALT-0433,EVT-100313,2026-11-11T21:34:36Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0184,wks-hr-123.corp.local,185.220.43.36,1,account_takeover,CAMP-061,81,High
+ALT-0456,EVT-100354,2026-10-16T22:32:36Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0208,srv-fin-139.corp.local,10.10.1.140,1,data_exfiltration,CAMP-069,68,Medium
+ALT-0368,EVT-100203,2026-10-22T02:06:22Z,Email,Hybrid ML + IOC (Phishing),Medium,USR-0121,net-leg-081.corp.local,185.220.85.70,1,phishing,CAMP-040,87,Critical
+ALT-0417,EVT-100287,2026-09-28T00:12:11Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0169,srv-eng-113.corp.local,10.10.1.114,1,lateral_movement,CAMP-056,68,Medium
+ALT-0248,EVT-049401,2026-09-14T13:34:40Z,Identity,Static Threshold Anomaly Rule,Low,USR-0128,srv-hr-182.corp.local,10.10.1.183,0,benign,,35,Low
+ALT-0266,EVT-100026,2026-10-16T22:05:21Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0019,cld-exe-013.corp.local,185.220.174.156,1,ddos,CAMP-006,76,High
+ALT-0269,EVT-100032,2026-10-04T21:14:16Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0022,wks-it -015.corp.local,185.220.193.28,1,account_takeover,CAMP-007,65,Medium
+ALT-0313,EVT-100107,2026-11-23T00:27:33Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0064,wks-fin-043.corp.local,10.20.1.44,1,data_exfiltration,CAMP-021,68,Medium
+ALT-0399,EVT-100256,2026-09-15T02:31:46Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0151,wks-it -101.corp.local,10.20.1.102,1,lateral_movement,CAMP-050,76,High
+ALT-0511,EVT-100448,2026-12-06T13:37:18Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0262,cld-fin-175.corp.local,10.30.1.176,1,data_exfiltration,CAMP-087,88,Critical
+ALT-0037,EVT-007201,2026-11-02T02:39:00Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0044,db-sal-012.corp.local,10.40.1.13,0,benign,,66,Medium
+ALT-0197,EVT-039201,2026-10-02T13:48:54Z,Identity,Static Threshold Anomaly Rule,Low,USR-0238,wks-sal-167.corp.local,10.20.1.168,0,benign,,56,Medium
+ALT-0140,EVT-027801,2026-09-30T06:22:53Z,Identity,Static Threshold Anomaly Rule,Medium,USR-0236,wks-mar-044.corp.local,10.20.1.45,0,benign,,33,Low
+ALT-0389,EVT-100237,2026-10-11T21:17:11Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0142,net-it -095.corp.local,10.50.1.96,1,ransomware,CAMP-047,89,Critical
+ALT-0439,EVT-100324,2026-10-13T21:36:35Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0190,wks-hr-127.corp.local,10.20.1.128,1,data_exfiltration,CAMP-063,62,Medium
+ALT-0302,EVT-100088,2026-09-29T22:03:28Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0055,wks-leg-037.corp.local,185.220.130.82,1,ddos,CAMP-018,69,Medium
+ALT-0419,EVT-100291,2026-09-16T01:29:14Z,Cloud,Hybrid ML + IOC (Data Exfiltration),High,USR-0172,net-it -115.corp.local,10.50.1.116,1,data_exfiltration,CAMP-057,97,Critical
+ALT-0060,EVT-011801,2026-11-10T06:32:57Z,Identity,Static Threshold Anomaly Rule,Low,USR-0270,net-fin-170.corp.local,10.50.1.171,0,benign,,58,Medium
+ALT-0470,EVT-100379,2026-09-28T22:39:06Z,Endpoint,Hybrid ML + IOC (Lateral Movement),High,USR-0223,wks-fin-149.corp.local,10.20.1.150,1,lateral_movement,CAMP-074,72,High
+ALT-0249,EVT-049601,2026-11-02T07:46:04Z,Identity,Static Threshold Anomaly Rule,Low,USR-0196,net-hr-075.corp.local,10.50.1.76,0,benign,,58,Medium
+ALT-0112,EVT-022201,2026-12-03T18:31:11Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0084,net-eng-197.corp.local,10.50.1.198,0,benign,,68,Medium
+ALT-0090,EVT-017801,2026-12-01T16:06:06Z,Email,Static Threshold Anomaly Rule,Medium,USR-0158,srv-exe-193.corp.local,10.10.1.194,0,benign,,44,Low
+ALT-0462,EVT-100362,2026-09-18T01:19:34Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0214,wks-exe-143.corp.local,10.20.1.144,1,ransomware,CAMP-071,62,Medium
+ALT-0267,EVT-100027,2026-10-16T22:07:25Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0019,cld-exe-013.corp.local,185.220.174.156,1,ddos,CAMP-006,70,High
+ALT-0375,EVT-100213,2026-10-28T00:33:44Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0127,srv-it -085.corp.local,185.220.248.86,1,ddos,CAMP-042,73,High
+ALT-0151,EVT-030001,2026-11-08T07:09:01Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0184,net-eng-102.corp.local,10.50.1.103,0,benign,,58,Medium
+ALT-0397,EVT-100251,2026-09-19T21:32:24Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0148,wks-eng-099.corp.local,185.220.235.252,1,account_takeover,CAMP-049,68,Medium
+ALT-0039,EVT-007601,2026-09-13T09:51:02Z,Firewall,Static Threshold Anomaly Rule,Medium,USR-0284,srv-sal-069.corp.local,10.10.1.70,0,benign,,63,Medium
+ALT-0326,EVT-100131,2026-09-22T01:06:16Z,Endpoint,Hybrid ML + IOC (Lateral Movement),High,USR-0079,srv-hr-053.corp.local,10.10.1.54,1,lateral_movement,CAMP-026,93,Critical
+ALT-0199,EVT-039601,2026-10-17T05:05:00Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0036,srv-eng-049.corp.local,10.10.1.50,0,benign,,40,Low
+ALT-0303,EVT-100089,2026-09-29T22:05:33Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0055,wks-leg-037.corp.local,185.220.130.82,1,ddos,CAMP-018,69,Medium
+ALT-0147,EVT-029201,2026-10-06T15:06:44Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0276,srv-eng-022.corp.local,10.10.1.23,0,benign,,51,Medium
+ALT-0409,EVT-100270,2026-09-17T21:40:05Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0160,wks-mar-107.corp.local,10.20.1.108,1,ransomware,CAMP-053,64,Medium
+ALT-0148,EVT-029401,2026-11-11T08:27:38Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0076,wks-fin-149.corp.local,10.20.1.150,0,benign,,26,Low
+ALT-0318,EVT-100114,2026-09-26T22:30:14Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0070,cld-hr-047.corp.local,10.30.1.48,1,ransomware,CAMP-023,72,High
+ALT-0297,EVT-100080,2026-11-02T01:31:25Z,Email,Hybrid ML + IOC (Phishing),High,USR-0049,srv-fin-033.corp.local,10.10.1.34,1,phishing,CAMP-016,71,High
+ALT-0124,EVT-024601,2026-12-02T14:34:39Z,Firewall,Static Threshold Anomaly Rule,Medium,USR-0080,srv-mar-086.corp.local,10.10.1.87,0,benign,,62,Medium
+ALT-0383,EVT-100229,2026-10-28T02:07:29Z,Cloud,Hybrid ML + IOC (Data Exfiltration),High,USR-0136,net-leg-091.corp.local,10.50.1.92,1,data_exfiltration,CAMP-045,84,High
+ALT-0097,EVT-019201,2026-10-24T18:54:48Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0146,wks-sal-034.corp.local,10.20.1.35,0,benign,,46,Low
+ALT-0144,EVT-028601,2026-11-08T14:11:04Z,Identity,Static Threshold Anomaly Rule,Low,USR-0022,wks-hr-123.corp.local,10.20.1.124,0,benign,,34,Low
+ALT-0240,EVT-047801,2026-12-06T15:09:23Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0068,wks-fin-056.corp.local,10.20.1.57,0,benign,,50,Medium
+ALT-0322,EVT-100121,2026-11-24T00:22:18Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0073,srv-eng-049.corp.local,185.220.33.71,1,ddos,CAMP-024,75,High
+ALT-0098,EVT-019401,2026-10-27T11:18:31Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0231,wks-eng-112.corp.local,10.20.1.113,0,benign,,68,Medium
+ALT-0472,EVT-100381,2026-09-28T22:43:33Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0223,wks-fin-149.corp.local,10.20.1.150,1,lateral_movement,CAMP-074,71,High
+ALT-0123,EVT-024401,2026-09-25T14:42:24Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0050,srv-hr-053.corp.local,10.10.1.54,0,benign,,62,Medium
+ALT-0184,EVT-036601,2026-10-26T06:46:38Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0290,srv-eng-022.corp.local,10.10.1.23,0,benign,,57,Medium
+ALT-0203,EVT-040401,2026-11-23T15:15:37Z,Firewall,Static Threshold Anomaly Rule,Medium,USR-0038,cld-eng-198.corp.local,10.30.1.199,0,benign,,37,Low
+ALT-0247,EVT-049201,2026-11-01T11:04:26Z,Endpoint,Static Threshold Anomaly Rule,Medium,USR-0029,wks-sal-195.corp.local,10.20.1.196,0,benign,,50,Medium
+ALT-0317,EVT-100113,2026-09-26T22:28:28Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0070,cld-hr-047.corp.local,10.30.1.48,1,ransomware,CAMP-023,76,High
+ALT-0502,EVT-100431,2026-12-05T02:36:45Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0253,net-leg-169.corp.local,185.220.5.96,1,ddos,CAMP-084,95,Critical
+ALT-0365,EVT-100198,2026-10-24T01:07:19Z,Cloud,Hybrid ML + IOC (Data Exfiltration),High,USR-0118,srv-hr-079.corp.local,10.10.1.80,1,data_exfiltration,CAMP-039,87,Critical
+ALT-0311,EVT-100105,2026-11-23T00:23:49Z,Cloud,Hybrid ML + IOC (Data Exfiltration),High,USR-0064,wks-fin-043.corp.local,10.20.1.44,1,data_exfiltration,CAMP-021,66,Medium
+ALT-0413,EVT-100280,2026-10-09T21:13:28Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0166,db-sal-111.corp.local,185.220.47.69,1,account_takeover,CAMP-055,95,Critical
+ALT-0497,EVT-100423,2026-12-02T01:03:34Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0250,wks-sal-167.corp.local,10.20.1.168,1,ransomware,CAMP-083,87,Critical
+ALT-0126,EVT-025001,2026-09-28T12:05:20Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0153,cld-exe-076.corp.local,10.30.1.77,0,benign,,65,Medium
+ALT-0490,EVT-100412,2026-12-04T02:07:15Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0241,cld-sal-161.corp.local,10.30.1.162,1,lateral_movement,CAMP-080,67,Medium
+ALT-0224,EVT-044601,2026-10-08T16:59:29Z,Email,Static Threshold Anomaly Rule,Low,USR-0284,wks-hr-038.corp.local,10.20.1.39,0,benign,,62,Medium
+ALT-0519,EVT-100461,2026-12-04T22:27:48Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0271,wks-mar-181.corp.local,185.220.152.160,1,ddos,CAMP-090,62,Medium
+ALT-0220,EVT-043801,2026-10-08T08:15:36Z,Identity,Static Threshold Anomaly Rule,Low,USR-0263,wks-sal-034.corp.local,10.20.1.35,0,benign,,35,Low
+ALT-0130,EVT-025801,2026-10-07T07:04:41Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0184,cld-eng-198.corp.local,10.30.1.199,0,benign,,46,Low
+ALT-0438,EVT-100323,2026-10-13T21:34:37Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0190,wks-hr-127.corp.local,10.20.1.128,1,data_exfiltration,CAMP-063,65,Medium
+ALT-0299,EVT-100082,2026-11-07T21:07:31Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0052,net-sal-035.corp.local,10.50.1.36,1,ransomware,CAMP-017,95,Critical
+ALT-0452,EVT-100348,2026-09-22T02:32:11Z,Endpoint,Hybrid ML + IOC (Lateral Movement),High,USR-0205,srv-it -137.corp.local,10.10.1.138,1,lateral_movement,CAMP-068,88,Critical
+ALT-0393,EVT-100244,2026-11-23T01:18:40Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0145,wks-exe-097.corp.local,185.220.194.79,1,ddos,CAMP-048,77,High
+ALT-0403,EVT-100262,2026-10-10T00:05:16Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0154,srv-exe-103.corp.local,10.10.1.104,1,data_exfiltration,CAMP-051,91,Critical
+ALT-0369,EVT-100204,2026-10-22T02:08:47Z,Email,Hybrid ML + IOC (Phishing),High,USR-0121,net-leg-081.corp.local,10.50.1.82,1,phishing,CAMP-040,86,Critical
+ALT-0305,EVT-100094,2026-11-18T01:39:37Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0058,srv-hr-039.corp.local,185.220.74.121,1,account_takeover,CAMP-019,81,High
+ALT-0295,EVT-100076,2026-11-18T02:24:08Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0046,wks-eng-031.corp.local,10.20.1.32,1,data_exfiltration,CAMP-015,65,Medium
+ALT-0381,EVT-100225,2026-09-25T22:21:20Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0133,wks-eng-089.corp.local,10.20.1.90,1,lateral_movement,CAMP-044,71,High
+ALT-0355,EVT-100177,2026-10-11T02:28:07Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0106,srv-sal-071.corp.local,10.10.1.72,1,ransomware,CAMP-035,78,High
+ALT-0113,EVT-022401,2026-10-12T09:01:41Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0121,srv-it -002.corp.local,10.10.1.3,0,benign,,61,Medium
+ALT-0180,EVT-035801,2026-10-15T12:23:56Z,Identity,Static Threshold Anomaly Rule,Low,USR-0151,srv-sal-069.corp.local,10.10.1.70,0,benign,,57,Medium
+ALT-0319,EVT-100115,2026-09-26T22:32:32Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0070,cld-hr-047.corp.local,10.30.1.48,1,ransomware,CAMP-023,78,High
+ALT-0425,EVT-100299,2026-10-20T02:12:32Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0178,srv-mar-119.corp.local,10.10.1.120,1,ransomware,CAMP-059,81,High
+ALT-0342,EVT-100157,2026-10-27T02:32:06Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0094,wks-mar-063.corp.local,185.220.68.55,1,account_takeover,CAMP-031,84,High
+ALT-0505,EVT-100437,2026-12-05T22:13:14Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0256,srv-hr-171.corp.local,185.220.76.133,1,account_takeover,CAMP-085,72,High
+ALT-0374,EVT-100212,2026-10-28T00:31:22Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0127,srv-it -085.corp.local,185.220.248.86,1,ddos,CAMP-042,66,Medium
+ALT-0234,EVT-046601,2026-10-02T12:49:10Z,Firewall,Static Threshold Anomaly Rule,Medium,USR-0209,wks-fin-011.corp.local,10.20.1.12,0,benign,,42,Low
+ALT-0513,EVT-100452,2026-12-07T01:13:47Z,Email,Hybrid ML + IOC (Phishing),High,USR-0265,wks-eng-177.corp.local,10.20.1.178,1,phishing,CAMP-088,73,High
+ALT-0323,EVT-100125,2026-09-16T02:22:06Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0076,cld-hr-051.corp.local,185.220.84.135,1,account_takeover,CAMP-025,80,High
+ALT-0165,EVT-032801,2026-11-18T08:29:19Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0147,db-exe-179.corp.local,10.40.1.180,0,benign,,63,Medium
+ALT-0137,EVT-027201,2026-09-13T14:13:02Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0188,cld-leg-160.corp.local,10.30.1.161,0,benign,,63,Medium
+ALT-0198,EVT-039401,2026-10-16T17:56:35Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0269,wks-eng-088.corp.local,10.20.1.89,0,benign,,44,Low
+ALT-0259,EVT-100014,2026-11-29T22:19:43Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0010,cld-leg-007.corp.local,10.30.1.8,1,data_exfiltration,CAMP-003,76,High
+ALT-0233,EVT-046401,2026-11-20T10:00:00Z,Identity,Static Threshold Anomaly Rule,Low,USR-0205,wks-fin-043.corp.local,10.20.1.44,0,benign,,20,Low
+ALT-0116,EVT-023001,2026-10-09T11:09:49Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0023,wks-sal-116.corp.local,10.20.1.117,0,benign,,62,Medium
+ALT-0121,EVT-024001,2026-12-08T14:03:46Z,Cloud,Static Threshold Anomaly Rule,Medium,USR-0290,wks-leg-029.corp.local,10.20.1.30,0,benign,,28,Low
+ALT-0362,EVT-100193,2026-10-31T13:15:35Z,Endpoint,Hybrid ML + IOC (Lateral Movement),High,USR-0115,db-leg-077.corp.local,10.40.1.78,1,lateral_movement,CAMP-038,90,Critical
+ALT-0225,EVT-044801,2026-10-26T07:43:08Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0087,wks-leg-168.corp.local,10.20.1.169,0,benign,,26,Low
+ALT-0442,EVT-100329,2026-09-14T00:13:36Z,Endpoint,Hybrid ML + IOC (Phishing),Critical,USR-0193,srv-eng-129.corp.local,10.10.1.130,1,phishing,CAMP-064,79,High
+ALT-0349,EVT-100169,2026-10-15T21:10:20Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0100,net-it -067.corp.local,10.50.1.68,1,data_exfiltration,CAMP-033,90,Critical
+ALT-0128,EVT-025401,2026-10-23T16:47:15Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0028,srv-hr-122.corp.local,10.10.1.123,0,benign,,55,Medium
+ALT-0286,EVT-100059,2026-11-28T00:20:13Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0037,wks-mar-025.corp.local,185.220.211.239,1,ddos,CAMP-012,63,Medium
+ALT-0429,EVT-100306,2026-11-15T22:14:21Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0181,wks-leg-121.corp.local,185.220.2.199,1,ddos,CAMP-060,77,High
+ALT-0108,EVT-021401,2026-11-25T16:07:10Z,Identity,Static Threshold Anomaly Rule,Medium,USR-0043,wks-leg-168.corp.local,10.20.1.169,0,benign,,28,Low
+ALT-0385,EVT-100231,2026-10-28T02:11:46Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0136,net-leg-091.corp.local,10.50.1.92,1,data_exfiltration,CAMP-045,89,Critical
+ALT-0337,EVT-100146,2026-12-01T21:33:44Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0088,net-fin-059.corp.local,10.50.1.60,1,ransomware,CAMP-029,98,Critical
+ALT-0134,EVT-026601,2026-10-12T14:30:53Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0036,srv-hr-176.corp.local,10.10.1.177,0,benign,,51,Medium
+ALT-0378,EVT-100219,2026-10-30T01:14:44Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0130,cld-mar-087.corp.local,185.220.153.7,1,account_takeover,CAMP-043,96,Critical
+ALT-0045,EVT-008801,2026-09-25T03:00:29Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0180,wks-leg-029.corp.local,10.20.1.30,0,benign,,15,Low
+ALT-0482,EVT-100398,2026-09-20T21:03:33Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0235,net-fin-157.corp.local,185.220.225.190,1,ddos,CAMP-078,94,Critical
+ALT-0066,EVT-013001,2026-11-14T07:03:37Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0220,wks-it -166.corp.local,10.20.1.167,0,benign,,26,Low
+ALT-0284,EVT-100057,2026-11-28T00:16:25Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0037,wks-mar-025.corp.local,185.220.211.239,1,ddos,CAMP-012,64,Medium
+ALT-0086,EVT-017001,2026-11-02T07:29:08Z,Identity,Static Threshold Anomaly Rule,Low,USR-0169,wks-sal-167.corp.local,10.20.1.168,0,benign,,68,Medium
+ALT-0243,EVT-048401,2026-11-19T12:02:48Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0012,wks-mar-005.corp.local,10.20.1.6,0,benign,,60,Medium
+ALT-0187,EVT-037201,2026-10-26T01:43:32Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0149,db-sal-100.corp.local,10.40.1.101,0,benign,,68,Medium
+ALT-0400,EVT-100257,2026-09-15T02:33:44Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0151,wks-it -101.corp.local,10.20.1.102,1,lateral_movement,CAMP-050,78,High
+ALT-0160,EVT-031801,2026-11-14T07:32:37Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0070,wks-it -117.corp.local,10.20.1.118,0,benign,,34,Low
+ALT-0013,EVT-002401,2026-11-04T18:14:42Z,Identity,Static Threshold Anomaly Rule,Low,USR-0220,srv-eng-049.corp.local,10.10.1.50,0,benign,,44,Low
+ALT-0036,EVT-007001,2026-11-01T06:12:46Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0231,srv-fin-066.corp.local,10.10.1.67,0,benign,,42,Low
+ALT-0029,EVT-005601,2026-09-22T13:53:37Z,Identity,Static Threshold Anomaly Rule,Low,USR-0017,wks-it -064.corp.local,10.20.1.65,0,benign,,15,Low
+ALT-0171,EVT-034001,2026-11-14T18:01:15Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0256,net-hr-075.corp.local,10.50.1.76,0,benign,,68,Medium
+ALT-0143,EVT-028401,2026-11-12T10:05:59Z,Identity,Static Threshold Anomaly Rule,Medium,USR-0193,srv-exe-104.corp.local,10.10.1.105,0,benign,,26,Low
+ALT-0416,EVT-100286,2026-09-28T00:10:27Z,Endpoint,Hybrid ML + IOC (Lateral Movement),High,USR-0169,srv-eng-113.corp.local,10.10.1.114,1,lateral_movement,CAMP-056,67,Medium
+ALT-0354,EVT-100176,2026-10-11T02:26:14Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0106,srv-sal-071.corp.local,10.10.1.72,1,ransomware,CAMP-035,75,High
+ALT-0222,EVT-044201,2026-09-26T06:53:13Z,Identity,Static Threshold Anomaly Rule,Low,USR-0206,srv-hr-039.corp.local,10.10.1.40,0,benign,,53,Medium
+ALT-0096,EVT-019001,2026-10-08T06:37:25Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0168,cld-eng-138.corp.local,10.30.1.139,0,benign,,49,Low
+ALT-0052,EVT-010201,2026-11-02T22:55:11Z,Email,Static Threshold Anomaly Rule,Low,USR-0148,cld-exe-006.corp.local,10.30.1.7,0,benign,,68,Medium
+ALT-0241,EVT-048001,2026-10-28T12:25:00Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0122,net-eng-102.corp.local,10.50.1.103,0,benign,,48,Low
+ALT-0387,EVT-100235,2026-09-18T22:19:21Z,Email,Hybrid ML + IOC (Phishing),High,USR-0139,wks-exe-093.corp.local,10.20.1.94,1,phishing,CAMP-046,74,High
+ALT-0352,EVT-100174,2026-10-17T21:31:16Z,Endpoint,Hybrid ML + IOC (Phishing),Critical,USR-0103,srv-sal-069.corp.local,10.10.1.70,1,phishing,CAMP-034,83,High
+ALT-0395,EVT-100249,2026-09-19T21:28:33Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0148,wks-eng-099.corp.local,185.220.235.252,1,account_takeover,CAMP-049,63,Medium
+ALT-0179,EVT-035601,2026-09-14T01:39:47Z,Identity,Static Threshold Anomaly Rule,Low,USR-0187,cld-eng-198.corp.local,10.30.1.199,0,benign,,50,Medium
+ALT-0042,EVT-008201,2026-09-24T08:55:52Z,Identity,Static Threshold Anomaly Rule,Low,USR-0085,wks-fin-011.corp.local,10.20.1.12,0,benign,,49,Low
+ALT-0455,EVT-100353,2026-10-16T22:30:28Z,Cloud,Hybrid ML + IOC (Data Exfiltration),High,USR-0208,srv-fin-139.corp.local,10.10.1.140,1,data_exfiltration,CAMP-069,62,Medium
+ALT-0404,EVT-100265,2026-09-12T01:04:47Z,Email,Hybrid ML + IOC (Phishing),Medium,USR-0157,srv-leg-105.corp.local,185.220.89.25,1,phishing,CAMP-052,70,High
+ALT-0207,EVT-041201,2026-10-27T15:46:08Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0025,cld-sal-021.corp.local,10.30.1.22,0,benign,,55,Medium
+ALT-0283,EVT-100053,2026-10-04T22:14:07Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0034,srv-mar-023.corp.local,10.10.1.24,1,ransomware,CAMP-011,73,High
+ALT-0359,EVT-100187,2026-09-29T21:15:31Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0112,net-hr-075.corp.local,185.220.209.135,1,account_takeover,CAMP-037,93,Critical
+ALT-0255,EVT-100008,2026-11-02T02:06:47Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0007,wks-mar-005.corp.local,10.20.1.6,1,lateral_movement,CAMP-002,88,Critical
+ALT-0430,EVT-100307,2026-11-15T22:16:23Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0181,wks-leg-121.corp.local,185.220.2.199,1,ddos,CAMP-060,70,High
+ALT-0005,EVT-000801,2026-09-13T11:00:20Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0047,net-leg-169.corp.local,10.50.1.170,0,benign,,61,Medium
+ALT-0257,EVT-100012,2026-11-29T22:15:42Z,Cloud,Hybrid ML + IOC (Data Exfiltration),High,USR-0010,cld-leg-007.corp.local,10.30.1.8,1,data_exfiltration,CAMP-003,75,High
+ALT-0468,EVT-100374,2026-10-28T02:28:22Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0220,net-exe-147.corp.local,185.220.88.80,1,account_takeover,CAMP-073,80,High
+ALT-0101,EVT-020001,2026-11-11T07:38:53Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0067,cld-exe-001.corp.local,10.30.1.2,0,benign,,68,Medium
+ALT-0227,EVT-045201,2026-09-22T12:41:24Z,Identity,Static Threshold Anomaly Rule,Low,USR-0106,wks-fin-190.corp.local,10.20.1.191,0,benign,,20,Low
+ALT-0445,EVT-100332,2026-09-19T13:07:46Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0196,db-sal-131.corp.local,10.40.1.132,1,ransomware,CAMP-065,82,High
+ALT-0214,EVT-042601,2026-09-10T09:10:59Z,Firewall,Static Threshold Anomaly Rule,Medium,USR-0074,srv-exe-103.corp.local,10.10.1.104,0,benign,,68,Medium
+ALT-0440,EVT-100327,2026-09-14T00:09:14Z,Email,Hybrid ML + IOC (Phishing),Medium,USR-0193,srv-eng-129.corp.local,185.220.97.183,1,phishing,CAMP-064,76,High
+ALT-0172,EVT-034201,2026-11-02T08:27:45Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0138,net-it -067.corp.local,10.50.1.68,0,benign,,66,Medium
+ALT-0099,EVT-019601,2026-12-06T13:08:20Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0216,wks-mar-107.corp.local,10.20.1.108,0,benign,,33,Low
+ALT-0293,EVT-100074,2026-11-18T02:20:07Z,Cloud,Hybrid ML + IOC (Data Exfiltration),High,USR-0046,wks-eng-031.corp.local,10.20.1.32,1,data_exfiltration,CAMP-015,69,Medium
+ALT-0216,EVT-043001,2026-11-02T15:00:24Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0042,srv-eng-129.corp.local,10.10.1.130,0,benign,,34,Low
+ALT-0062,EVT-012201,2026-10-04T07:13:14Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0028,wks-fin-024.corp.local,10.20.1.25,0,benign,,16,Low
+ALT-0048,EVT-009401,2026-09-15T04:20:17Z,Firewall,Static Threshold Anomaly Rule,Medium,USR-0246,wks-hr-127.corp.local,10.20.1.128,0,benign,,16,Low
+ALT-0033,EVT-006401,2026-11-01T07:52:30Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0262,wks-leg-037.corp.local,10.20.1.38,0,benign,,25,Low
+ALT-0268,EVT-100028,2026-10-16T22:09:36Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0019,cld-exe-013.corp.local,185.220.174.156,1,ddos,CAMP-006,72,High
+ALT-0328,EVT-100133,2026-09-22T01:10:06Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0079,srv-hr-053.corp.local,10.10.1.54,1,lateral_movement,CAMP-026,86,Critical
+ALT-0201,EVT-040001,2026-10-21T15:57:50Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0083,wks-fin-040.corp.local,10.20.1.41,0,benign,,35,Low
+ALT-0466,EVT-100369,2026-11-27T21:37:34Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0217,net-hr-145.corp.local,185.220.228.29,1,ddos,CAMP-072,99,Critical
+ALT-0028,EVT-005401,2026-09-19T16:14:55Z,Email,Static Threshold Anomaly Rule,Low,USR-0230,net-sal-026.corp.local,10.50.1.27,0,benign,,68,Medium
+ALT-0406,EVT-100267,2026-09-12T01:08:24Z,Endpoint,Hybrid ML + IOC (Phishing),Critical,USR-0157,srv-leg-105.corp.local,10.10.1.106,1,phishing,CAMP-052,71,High
+ALT-0231,EVT-046001,2026-12-06T08:22:46Z,Identity,Static Threshold Anomaly Rule,Low,USR-0061,wks-leg-178.corp.local,10.20.1.179,0,benign,,64,Medium
+ALT-0261,EVT-100018,2026-10-29T00:41:39Z,Email,Hybrid ML + IOC (Phishing),High,USR-0013,wks-mar-009.corp.local,10.20.1.10,1,phishing,CAMP-004,74,High
+ALT-0379,EVT-100220,2026-10-30T01:16:49Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0130,cld-mar-087.corp.local,185.220.153.7,1,account_takeover,CAMP-043,90,Critical
+ALT-0289,EVT-100065,2026-10-24T13:33:30Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0040,cld-hr-027.corp.local,185.220.63.194,1,account_takeover,CAMP-013,70,High
+ALT-0163,EVT-032401,2026-11-24T08:56:43Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0178,cld-hr-047.corp.local,10.30.1.48,0,benign,,35,Low
+ALT-0392,EVT-100243,2026-11-23T01:16:09Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0145,wks-exe-097.corp.local,185.220.194.79,1,ddos,CAMP-048,76,High
+ALT-0443,EVT-100330,2026-09-19T13:03:39Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0196,db-sal-131.corp.local,10.40.1.132,1,ransomware,CAMP-065,82,High
+ALT-0139,EVT-027601,2026-11-02T15:45:59Z,Identity,Static Threshold Anomaly Rule,Low,USR-0098,wks-it -042.corp.local,10.20.1.43,0,benign,,65,Medium
+ALT-0063,EVT-012401,2026-10-26T15:32:50Z,Firewall,Static Threshold Anomaly Rule,Medium,USR-0156,srv-leg-105.corp.local,10.10.1.106,0,benign,,45,Low
+ALT-0136,EVT-027001,2026-11-05T12:19:43Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0154,db-sal-100.corp.local,10.40.1.101,0,benign,,58,Medium
+ALT-0129,EVT-025601,2026-11-04T04:15:06Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0296,net-leg-081.corp.local,10.50.1.82,0,benign,,62,Medium
+ALT-0500,EVT-100429,2026-12-05T02:32:05Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0253,net-leg-169.corp.local,185.220.5.96,1,ddos,CAMP-084,96,Critical
+ALT-0009,EVT-001601,2026-12-08T11:05:55Z,Identity,Static Threshold Anomaly Rule,Low,USR-0185,wks-it -158.corp.local,10.20.1.159,0,benign,,56,Medium
+ALT-0327,EVT-100132,2026-09-22T01:08:22Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0079,srv-hr-053.corp.local,10.10.1.54,1,lateral_movement,CAMP-026,87,Critical
+ALT-0486,EVT-100405,2026-12-02T00:28:49Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0238,srv-eng-159.corp.local,185.220.216.82,1,account_takeover,CAMP-079,64,Medium
+ALT-0065,EVT-012801,2026-10-23T20:43:42Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0241,db-sal-100.corp.local,10.40.1.101,0,benign,,60,Medium
+ALT-0301,EVT-100084,2026-11-07T21:11:19Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0052,net-sal-035.corp.local,10.50.1.36,1,ransomware,CAMP-017,94,Critical
+ALT-0015,EVT-002801,2026-11-23T18:27:22Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0129,wks-it -064.corp.local,10.20.1.65,0,benign,,28,Low
+ALT-0157,EVT-031201,2026-10-30T11:42:41Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0295,srv-it -174.corp.local,10.10.1.175,0,benign,,64,Medium
+ALT-0041,EVT-008001,2026-09-29T10:22:30Z,Email,Static Threshold Anomaly Rule,Medium,USR-0166,srv-exe-010.corp.local,10.10.1.11,0,benign,,33,Low
+ALT-0380,EVT-100224,2026-09-25T22:19:42Z,Endpoint,Hybrid ML + IOC (Lateral Movement),High,USR-0133,wks-eng-089.corp.local,10.20.1.90,1,lateral_movement,CAMP-044,71,High
+ALT-0480,EVT-100393,2026-10-31T00:05:06Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0232,cld-exe-155.corp.local,10.30.1.156,1,ransomware,CAMP-077,67,Medium
+ALT-0421,EVT-100293,2026-09-16T01:33:28Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0172,net-it -115.corp.local,10.50.1.116,1,data_exfiltration,CAMP-057,97,Critical
+ALT-0217,EVT-043201,2026-10-16T14:44:25Z,Cloud,Static Threshold Anomaly Rule,Medium,USR-0039,wks-mar-062.corp.local,10.20.1.63,0,benign,,46,Low
+ALT-0410,EVT-100274,2026-10-02T01:37:17Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0163,cld-leg-109.corp.local,185.220.246.100,1,ddos,CAMP-054,63,Medium
+ALT-0280,EVT-100050,2026-11-17T02:30:27Z,Endpoint,Hybrid ML + IOC (Phishing),Critical,USR-0031,cld-sal-021.corp.local,10.30.1.22,1,phishing,CAMP-010,91,Critical
+ALT-0454,EVT-100350,2026-09-22T02:36:09Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0205,srv-it -137.corp.local,10.10.1.138,1,lateral_movement,CAMP-068,90,Critical
+ALT-0450,EVT-100343,2026-10-26T22:03:27Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0202,wks-sal-135.corp.local,185.220.102.238,1,account_takeover,CAMP-067,63,Medium
+ALT-0338,EVT-100150,2026-09-13T00:08:27Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0091,db-hr-061.corp.local,185.220.166.92,1,ddos,CAMP-030,80,High
+ALT-0237,EVT-047201,2026-10-04T15:43:46Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0073,cld-sal-114.corp.local,10.30.1.115,0,benign,,25,Low
+ALT-0208,EVT-041401,2026-09-23T07:41:16Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0141,wks-fin-024.corp.local,10.20.1.25,0,benign,,25,Low
+ALT-0213,EVT-042401,2026-09-17T14:12:39Z,Email,Static Threshold Anomaly Rule,Medium,USR-0242,cld-it -084.corp.local,10.30.1.85,0,benign,,18,Low
+ALT-0296,EVT-100079,2026-11-02T01:29:32Z,Email,Hybrid ML + IOC (Phishing),Medium,USR-0049,srv-fin-033.corp.local,185.220.136.38,1,phishing,CAMP-016,75,High
+ALT-0477,EVT-100390,2026-11-12T00:33:20Z,Email,Hybrid ML + IOC (Phishing),High,USR-0229,cld-leg-153.corp.local,10.30.1.154,1,phishing,CAMP-076,89,Critical
+ALT-0252,EVT-100002,2026-09-29T13:16:27Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0004,srv-leg-003.corp.local,185.220.64.165,1,account_takeover,CAMP-001,89,Critical
+ALT-0512,EVT-100451,2026-12-07T01:11:14Z,Email,Hybrid ML + IOC (Phishing),Medium,USR-0265,wks-eng-177.corp.local,185.220.113.143,1,phishing,CAMP-088,70,High
+ALT-0478,EVT-100391,2026-11-12T00:35:40Z,Endpoint,Hybrid ML + IOC (Phishing),Critical,USR-0229,cld-leg-153.corp.local,10.30.1.154,1,phishing,CAMP-076,90,Critical
+ALT-0304,EVT-100090,2026-09-29T22:07:18Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0055,wks-leg-037.corp.local,185.220.130.82,1,ddos,CAMP-018,68,Medium
+ALT-0351,EVT-100173,2026-10-17T21:29:24Z,Email,Hybrid ML + IOC (Phishing),High,USR-0103,srv-sal-069.corp.local,10.10.1.70,1,phishing,CAMP-034,85,Critical
+ALT-0270,EVT-100033,2026-10-04T21:16:36Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0022,wks-it -015.corp.local,185.220.193.28,1,account_takeover,CAMP-007,63,Medium
+ALT-0202,EVT-040201,2026-09-21T10:52:13Z,Identity,Static Threshold Anomaly Rule,Low,USR-0286,net-eng-102.corp.local,10.50.1.103,0,benign,,48,Low
+ALT-0162,EVT-032201,2026-12-07T09:23:14Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0275,cld-leg-153.corp.local,10.30.1.154,0,benign,,60,Medium
+ALT-0044,EVT-008601,2026-09-20T12:04:47Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0093,cld-leg-014.corp.local,10.30.1.15,0,benign,,58,Medium
+ALT-0218,EVT-043401,2026-10-27T05:33:38Z,Firewall,Static Threshold Anomaly Rule,High,USR-0053,srv-fin-139.corp.local,10.10.1.140,0,benign,,33,Low
+ALT-0402,EVT-100261,2026-10-10T00:03:18Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0154,srv-exe-103.corp.local,10.10.1.104,1,data_exfiltration,CAMP-051,86,Critical
+ALT-0191,EVT-038001,2026-10-05T15:49:56Z,Identity,Static Threshold Anomaly Rule,Low,USR-0272,wks-mar-172.corp.local,10.20.1.173,0,benign,,41,Low
+ALT-0310,EVT-100102,2026-09-28T21:43:19Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0061,srv-it -041.corp.local,10.10.1.42,1,lateral_movement,CAMP-020,74,High
+ALT-0260,EVT-100017,2026-10-29T00:39:36Z,Email,Hybrid ML + IOC (Phishing),Medium,USR-0013,wks-mar-009.corp.local,185.220.116.36,1,phishing,CAMP-004,75,High
+ALT-0106,EVT-021001,2026-10-01T13:24:09Z,Email,Static Threshold Anomaly Rule,Low,USR-0058,wks-leg-199.corp.local,10.20.1.200,0,benign,,15,Low
+ALT-0054,EVT-010601,2026-10-22T08:23:36Z,Cloud,Static Threshold Anomaly Rule,Medium,USR-0295,net-it -095.corp.local,10.50.1.96,0,benign,,51,Medium
+ALT-0390,EVT-100238,2026-10-11T21:19:13Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0142,net-it -095.corp.local,10.50.1.96,1,ransomware,CAMP-047,86,Critical
+ALT-0002,EVT-000201,2026-11-07T14:41:19Z,Email,Static Threshold Anomaly Rule,Medium,USR-0288,srv-mar-023.corp.local,10.10.1.24,0,benign,,47,Low
+ALT-0461,EVT-100361,2026-09-18T01:17:29Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0214,wks-exe-143.corp.local,10.20.1.144,1,ransomware,CAMP-071,69,Medium
+ALT-0506,EVT-100441,2026-12-07T01:01:24Z,Endpoint,Hybrid ML + IOC (Lateral Movement),High,USR-0259,cld-it -173.corp.local,10.30.1.174,1,lateral_movement,CAMP-086,73,High
+ALT-0050,EVT-009801,2026-10-17T17:38:54Z,Identity,Static Threshold Anomaly Rule,Medium,USR-0176,cld-sal-030.corp.local,10.30.1.31,0,benign,,53,Medium
+ALT-0420,EVT-100292,2026-09-16T01:31:45Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0172,net-it -115.corp.local,10.50.1.116,1,data_exfiltration,CAMP-057,92,Critical
+ALT-0081,EVT-016001,2026-09-11T15:10:36Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0277,db-hr-061.corp.local,10.40.1.62,0,benign,,68,Medium
+ALT-0206,EVT-041001,2026-11-24T12:34:49Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0204,wks-mar-070.corp.local,10.20.1.71,0,benign,,59,Medium
+ALT-0035,EVT-006801,2026-10-17T09:24:13Z,Endpoint,Static Threshold Anomaly Rule,Medium,USR-0175,wks-eng-089.corp.local,10.20.1.90,0,benign,,48,Low
+ALT-0431,EVT-100311,2026-11-11T21:30:24Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0184,wks-hr-123.corp.local,185.220.43.36,1,account_takeover,CAMP-061,79,High
+ALT-0264,EVT-100021,2026-09-25T13:34:09Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0016,wks-fin-011.corp.local,10.20.1.12,1,ransomware,CAMP-005,74,High
+ALT-0428,EVT-100305,2026-11-15T22:12:48Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0181,wks-leg-121.corp.local,185.220.2.199,1,ddos,CAMP-060,78,High
+ALT-0494,EVT-100420,2026-12-06T01:34:47Z,Email,Hybrid ML + IOC (Phishing),Medium,USR-0247,db-mar-165.corp.local,185.220.177.67,1,phishing,CAMP-082,99,Critical
+ALT-0367,EVT-100200,2026-10-24T01:11:16Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0118,srv-hr-079.corp.local,10.10.1.80,1,data_exfiltration,CAMP-039,88,Critical
+ALT-0092,EVT-018201,2026-11-02T08:33:07Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0218,srv-hr-176.corp.local,10.10.1.177,0,benign,,52,Medium
+ALT-0340,EVT-100152,2026-09-13T00:12:07Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0091,db-hr-061.corp.local,185.220.166.92,1,ddos,CAMP-030,80,High
+ALT-0496,EVT-100422,2026-12-06T01:38:06Z,Endpoint,Hybrid ML + IOC (Phishing),Critical,USR-0247,db-mar-165.corp.local,10.40.1.166,1,phishing,CAMP-082,99,Critical
+ALT-0053,EVT-010401,2026-11-10T05:33:59Z,Cloud,Static Threshold Anomaly Rule,Medium,USR-0056,srv-sal-055.corp.local,10.10.1.56,0,benign,,68,Medium
+ALT-0346,EVT-100164,2026-11-30T02:14:21Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0097,db-mar-065.corp.local,10.40.1.66,1,lateral_movement,CAMP-032,87,Critical
+ALT-0265,EVT-100022,2026-09-25T13:36:24Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0016,wks-fin-011.corp.local,10.20.1.12,1,ransomware,CAMP-005,77,High
+ALT-0242,EVT-048201,2026-12-03T15:18:37Z,Identity,Static Threshold Anomaly Rule,Low,USR-0114,srv-it -068.corp.local,10.10.1.69,0,benign,,24,Low
+ALT-0014,EVT-002601,2026-09-29T10:20:56Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0145,wks-it -094.corp.local,10.20.1.95,0,benign,,25,Low
+ALT-0316,EVT-100112,2026-10-05T02:10:21Z,Endpoint,Hybrid ML + IOC (Phishing),Critical,USR-0067,wks-mar-045.corp.local,10.20.1.46,1,phishing,CAMP-022,85,Critical
+ALT-0089,EVT-017601,2026-10-26T07:54:04Z,Identity,Static Threshold Anomaly Rule,Medium,USR-0051,srv-fin-052.corp.local,10.10.1.53,0,benign,,50,Medium
+ALT-0388,EVT-100236,2026-09-18T22:21:46Z,Endpoint,Hybrid ML + IOC (Phishing),Critical,USR-0139,wks-exe-093.corp.local,10.20.1.94,1,phishing,CAMP-046,78,High
+ALT-0274,EVT-100040,2026-09-20T22:20:16Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0025,wks-it -017.corp.local,10.20.1.18,1,lateral_movement,CAMP-008,72,High
+ALT-0167,EVT-033201,2026-10-10T06:15:20Z,Email,Static Threshold Anomaly Rule,Medium,USR-0287,wks-fin-149.corp.local,10.20.1.150,0,benign,,34,Low
+ALT-0329,EVT-100136,2026-12-01T22:00:05Z,Cloud,Hybrid ML + IOC (Data Exfiltration),High,USR-0082,srv-sal-055.corp.local,10.10.1.56,1,data_exfiltration,CAMP-027,91,Critical
+ALT-0515,EVT-100454,2026-12-02T22:21:49Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0268,db-exe-179.corp.local,10.40.1.180,1,ransomware,CAMP-089,97,Critical
+ALT-0135,EVT-026801,2026-10-17T07:16:48Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0162,srv-hr-098.corp.local,10.10.1.99,0,benign,,57,Medium
+ALT-0307,EVT-100096,2026-11-18T01:43:47Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0058,srv-hr-039.corp.local,185.220.74.121,1,account_takeover,CAMP-019,81,High
+ALT-0504,EVT-100436,2026-12-05T22:11:08Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0256,srv-hr-171.corp.local,185.220.76.133,1,account_takeover,CAMP-085,66,Medium
+ALT-0320,EVT-100119,2026-11-24T00:18:21Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0073,srv-eng-049.corp.local,185.220.33.71,1,ddos,CAMP-024,72,High
+ALT-0244,EVT-048601,2026-11-02T17:43:14Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0154,wks-it -158.corp.local,10.20.1.159,0,benign,,53,Medium
+ALT-0055,EVT-010801,2026-12-08T07:53:23Z,Endpoint,Static Threshold Anomaly Rule,Medium,USR-0131,srv-it -002.corp.local,10.10.1.3,0,benign,,68,Medium
+ALT-0364,EVT-100195,2026-10-31T13:19:22Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0115,db-leg-077.corp.local,10.40.1.78,1,lateral_movement,CAMP-038,91,Critical
+ALT-0051,EVT-010001,2026-09-21T13:33:53Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0062,wks-leg-178.corp.local,10.20.1.179,0,benign,,68,Medium
+ALT-0481,EVT-100394,2026-10-31T00:07:11Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0232,cld-exe-155.corp.local,10.30.1.156,1,ransomware,CAMP-077,69,Medium
+ALT-0175,EVT-034801,2026-09-14T08:30:32Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0105,srv-it -002.corp.local,10.10.1.3,0,benign,,68,Medium
+ALT-0446,EVT-100336,2026-10-18T01:07:09Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0199,cld-sal-133.corp.local,185.220.75.66,1,ddos,CAMP-066,86,Critical
+ALT-0190,EVT-037801,2026-10-18T13:08:37Z,Cloud,Static Threshold Anomaly Rule,Medium,USR-0195,db-leg-077.corp.local,10.40.1.78,0,benign,,57,Medium
+ALT-0518,EVT-100460,2026-12-04T22:25:46Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0271,wks-mar-181.corp.local,185.220.152.160,1,ddos,CAMP-090,63,Medium
+ALT-0464,EVT-100367,2026-11-27T21:33:44Z,Firewall,Hybrid ML + IOC (Ddos),High,USR-0217,net-hr-145.corp.local,185.220.228.29,1,ddos,CAMP-072,94,Critical
+ALT-0188,EVT-037401,2026-11-30T18:25:23Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0127,wks-eng-083.corp.local,10.20.1.84,0,benign,,38,Low
+ALT-0476,EVT-100389,2026-11-12T00:31:46Z,Email,Hybrid ML + IOC (Phishing),Medium,USR-0229,cld-leg-153.corp.local,185.220.150.10,1,phishing,CAMP-076,91,Critical
+ALT-0170,EVT-033801,2026-09-13T11:48:55Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0146,wks-it -158.corp.local,10.20.1.159,0,benign,,49,Low
+ALT-0059,EVT-011601,2026-11-14T17:33:37Z,Email,Static Threshold Anomaly Rule,Low,USR-0004,wks-exe-097.corp.local,10.20.1.98,0,benign,,38,Low
+ALT-0475,EVT-100386,2026-10-10T13:27:45Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0226,wks-mar-151.corp.local,10.20.1.152,1,data_exfiltration,CAMP-075,84,High
+ALT-0049,EVT-009601,2026-11-04T01:52:14Z,Identity,Static Threshold Anomaly Rule,Low,USR-0014,wks-it -144.corp.local,10.20.1.145,0,benign,,52,Medium
+ALT-0345,EVT-100163,2026-11-30T02:12:13Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0097,db-mar-065.corp.local,10.40.1.66,1,lateral_movement,CAMP-032,89,Critical
+ALT-0236,EVT-047001,2026-09-17T14:46:12Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0160,net-it -152.corp.local,10.50.1.153,0,benign,,68,Medium
+ALT-0253,EVT-100003,2026-09-29T13:18:22Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0004,srv-leg-003.corp.local,185.220.64.165,1,account_takeover,CAMP-001,92,Critical
+ALT-0022,EVT-004201,2026-12-02T07:58:40Z,Cloud,Static Threshold Anomaly Rule,Medium,USR-0246,net-it -115.corp.local,10.50.1.116,0,benign,,68,Medium
+ALT-0314,EVT-100110,2026-10-05T02:06:22Z,Email,Hybrid ML + IOC (Phishing),Medium,USR-0067,wks-mar-045.corp.local,185.220.185.128,1,phishing,CAMP-022,88,Critical
+ALT-0460,EVT-100360,2026-10-10T02:30:30Z,Endpoint,Hybrid ML + IOC (Phishing),Critical,USR-0211,srv-hr-141.corp.local,10.10.1.142,1,phishing,CAMP-070,90,Critical
+ALT-0161,EVT-032001,2026-09-10T16:46:42Z,Identity,Static Threshold Anomaly Rule,Low,USR-0146,wks-it -017.corp.local,10.20.1.18,0,benign,,34,Low
+ALT-0277,EVT-100045,2026-10-26T13:12:18Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0028,db-eng-019.corp.local,10.40.1.20,1,data_exfiltration,CAMP-009,80,High
+ALT-0444,EVT-100331,2026-09-19T13:05:10Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0196,db-sal-131.corp.local,10.40.1.132,1,ransomware,CAMP-065,80,High
+ALT-0192,EVT-038201,2026-09-23T07:25:49Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0298,wks-it -117.corp.local,10.20.1.118,0,benign,,36,Low
+ALT-0386,EVT-100234,2026-09-18T22:17:35Z,Email,Hybrid ML + IOC (Phishing),Medium,USR-0139,wks-exe-093.corp.local,185.220.18.194,1,phishing,CAMP-046,78,High
+ALT-0294,EVT-100075,2026-11-18T02:22:13Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0046,wks-eng-031.corp.local,10.20.1.32,1,data_exfiltration,CAMP-015,70,High
+ALT-0414,EVT-100281,2026-10-09T21:15:10Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0166,db-sal-111.corp.local,185.220.47.69,1,account_takeover,CAMP-055,96,Critical
+ALT-0492,EVT-100416,2026-12-08T02:16:31Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0244,cld-it -163.corp.local,10.30.1.164,1,data_exfiltration,CAMP-081,81,High
+ALT-0344,EVT-100162,2026-11-30T02:10:40Z,Endpoint,Hybrid ML + IOC (Lateral Movement),High,USR-0097,db-mar-065.corp.local,10.40.1.66,1,lateral_movement,CAMP-032,84,High
+ALT-0258,EVT-100013,2026-11-29T22:17:14Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0010,cld-leg-007.corp.local,10.30.1.8,1,data_exfiltration,CAMP-003,76,High
+ALT-0309,EVT-100101,2026-09-28T21:41:22Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0061,srv-it -041.corp.local,10.10.1.42,1,lateral_movement,CAMP-020,73,High
+ALT-0150,EVT-029801,2026-10-03T08:38:48Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0027,wks-it -015.corp.local,10.20.1.16,0,benign,,25,Low
+ALT-0131,EVT-026001,2026-11-30T09:14:35Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0232,wks-leg-121.corp.local,10.20.1.122,0,benign,,38,Low
+ALT-0152,EVT-030201,2026-09-15T13:19:50Z,Endpoint,Static Threshold Anomaly Rule,Low,USR-0052,srv-fin-139.corp.local,10.10.1.140,0,benign,,19,Low
+ALT-0360,EVT-100188,2026-09-29T21:17:33Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0112,net-hr-075.corp.local,185.220.209.135,1,account_takeover,CAMP-037,95,Critical
+ALT-0100,EVT-019801,2026-10-15T11:21:45Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0163,srv-exe-104.corp.local,10.10.1.105,0,benign,,35,Low
+ALT-0373,EVT-100208,2026-11-17T22:33:38Z,Endpoint,Hybrid ML + IOC (Ransomware),Critical,USR-0124,wks-eng-083.corp.local,10.20.1.84,1,ransomware,CAMP-041,72,High
+ALT-0088,EVT-017401,2026-09-28T09:35:48Z,Identity,Static Threshold Anomaly Rule,Low,USR-0080,wks-mar-045.corp.local,10.20.1.46,0,benign,,63,Medium
+ALT-0459,EVT-100359,2026-10-10T02:28:16Z,Email,Hybrid ML + IOC (Phishing),High,USR-0211,srv-hr-141.corp.local,10.10.1.142,1,phishing,CAMP-070,95,Critical
+ALT-0331,EVT-100138,2026-12-01T22:04:26Z,Firewall,Hybrid ML + IOC (Data Exfiltration),Critical,USR-0082,srv-sal-055.corp.local,10.10.1.56,1,data_exfiltration,CAMP-027,97,Critical
+ALT-0215,EVT-042801,2026-09-20T14:32:08Z,Identity,Static Threshold Anomaly Rule,Low,USR-0009,db-fin-046.corp.local,10.40.1.47,0,benign,,68,Medium
+ALT-0467,EVT-100373,2026-10-28T02:26:34Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0220,net-exe-147.corp.local,185.220.88.80,1,account_takeover,CAMP-073,82,High
+ALT-0122,EVT-024201,2026-09-12T09:27:43Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0189,wks-it -125.corp.local,10.20.1.126,0,benign,,42,Low
+ALT-0021,EVT-004001,2026-09-27T12:16:13Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0254,srv-sal-118.corp.local,10.10.1.119,0,benign,,61,Medium
+ALT-0072,EVT-014201,2026-11-09T12:47:49Z,Firewall,Static Threshold Anomaly Rule,Low,USR-0248,wks-fin-056.corp.local,10.20.1.57,0,benign,,43,Low
+ALT-0107,EVT-021201,2026-10-26T13:46:03Z,Cloud,Static Threshold Anomaly Rule,Low,USR-0079,net-mar-136.corp.local,10.50.1.137,0,benign,,68,Medium
+ALT-0271,EVT-100034,2026-10-04T21:18:19Z,Identity,Hybrid ML + IOC (Account Takeover),High,USR-0022,wks-it -015.corp.local,185.220.193.28,1,account_takeover,CAMP-007,65,Medium
+ALT-0436,EVT-100319,2026-11-11T01:13:29Z,Firewall,Hybrid ML + IOC (Lateral Movement),High,USR-0187,wks-it -125.corp.local,10.20.1.126,1,lateral_movement,CAMP-062,74,High
+ALT-0103,EVT-020401,2026-11-19T15:33:14Z,Endpoint,Static Threshold Anomaly Rule,Medium,USR-0238,cld-sal-161.corp.local,10.30.1.162,0,benign,,15,Low

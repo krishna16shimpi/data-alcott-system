@@ -1,0 +1,17 @@
+{
+  "is_trained": true,
+  "metrics": {
+    "band_agreement": 0.8718,
+    "within_10_agreement": 0.8654,
+    "r2_score": 0.9303,
+    "macro_f1": 0.88,
+    "global_shap_importance": {
+      "anomaly_score": 16.1755,
+      "asset_criticality": 11.2241,
+      "privilege_level": 1.0203,
+      "ioc_match_ratio": 0.0373,
+      "historical_pattern": 0.2084,
+      "event_count": 0.0
+    }
+  }
+}

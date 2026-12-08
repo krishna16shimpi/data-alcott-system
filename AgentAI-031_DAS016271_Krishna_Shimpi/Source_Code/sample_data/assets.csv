@@ -1,0 +1,201 @@
+asset_id,hostname,type,owner,department,criticality,os,ip,location
+AST-0001,cld-exe-001.corp.local,cloud,owner_035,Executive,Critical,Amazon Linux 2023,10.30.1.2,EU-Central
+AST-0002,srv-it -002.corp.local,server,owner_078,IT Ops,Critical,Windows Server 2022,10.10.1.3,AP-South
+AST-0003,srv-leg-003.corp.local,server,owner_036,Legal,High,Ubuntu 22.04 LTS,10.10.1.4,AP-South
+AST-0004,wks-sal-004.corp.local,workstation,owner_065,Sales,Medium,macOS 14.5,10.20.1.5,US-East
+AST-0005,wks-mar-005.corp.local,workstation,owner_006,Marketing,High,Windows 11 Pro,10.20.1.6,EU-Central
+AST-0006,cld-exe-006.corp.local,cloud,owner_029,Executive,Critical,Alpine Linux 3.19,10.30.1.7,AP-South
+AST-0007,cld-leg-007.corp.local,cloud,owner_016,Legal,Medium,Alpine Linux 3.19,10.30.1.8,US-East
+AST-0008,srv-exe-008.corp.local,server,owner_054,Executive,High,RHEL 9,10.10.1.9,AP-South
+AST-0009,wks-mar-009.corp.local,workstation,owner_030,Marketing,Medium,Ubuntu 24.04,10.20.1.10,US-East
+AST-0010,srv-exe-010.corp.local,server,owner_038,Executive,Medium,RHEL 9,10.10.1.11,EU-Central
+AST-0011,wks-fin-011.corp.local,workstation,owner_066,Finance,Medium,Windows 11 Pro,10.20.1.12,US-West
+AST-0012,db-sal-012.corp.local,db,owner_064,Sales,High,Windows Server 2022 (MSSQL),10.40.1.13,US-West
+AST-0013,cld-exe-013.corp.local,cloud,owner_012,Executive,Medium,ContainerOS,10.30.1.14,US-East
+AST-0014,cld-leg-014.corp.local,cloud,owner_053,Legal,High,Amazon Linux 2023,10.30.1.15,AP-South
+AST-0015,wks-it -015.corp.local,workstation,owner_045,IT Ops,Low,Windows 11 Pro,10.20.1.16,US-East
+AST-0016,cld-exe-016.corp.local,cloud,owner_038,Executive,High,Amazon Linux 2023,10.30.1.17,AP-South
+AST-0017,wks-it -017.corp.local,workstation,owner_044,IT Ops,Medium,Ubuntu 24.04,10.20.1.18,US-West
+AST-0018,srv-hr-018.corp.local,server,owner_035,HR,Medium,Ubuntu 22.04 LTS,10.10.1.19,US-West
+AST-0019,db-eng-019.corp.local,db,owner_019,Engineering,High,Windows Server 2022 (MSSQL),10.40.1.20,US-West
+AST-0020,wks-sal-020.corp.local,workstation,owner_053,Sales,Medium,macOS 14.5,10.20.1.21,AP-South
+AST-0021,cld-sal-021.corp.local,cloud,owner_033,Sales,High,Amazon Linux 2023,10.30.1.22,US-East
+AST-0022,srv-eng-022.corp.local,server,owner_008,Engineering,High,Windows Server 2022,10.10.1.23,US-West
+AST-0023,srv-mar-023.corp.local,server,owner_040,Marketing,Medium,RHEL 9,10.10.1.24,EU-Central
+AST-0024,wks-fin-024.corp.local,workstation,owner_031,Finance,Low,Ubuntu 24.04,10.20.1.25,EU-Central
+AST-0025,wks-mar-025.corp.local,workstation,owner_007,Marketing,Low,macOS 14.5,10.20.1.26,AP-South
+AST-0026,net-sal-026.corp.local,network,owner_056,Sales,High,FortiOS 7.4,10.50.1.27,AP-South
+AST-0027,cld-hr-027.corp.local,cloud,owner_057,HR,Medium,ContainerOS,10.30.1.28,US-West
+AST-0028,srv-sal-028.corp.local,server,owner_072,Sales,High,Windows Server 2022,10.10.1.29,US-East
+AST-0029,wks-leg-029.corp.local,workstation,owner_046,Legal,Low,macOS 14.5,10.20.1.30,AP-South
+AST-0030,cld-sal-030.corp.local,cloud,owner_057,Sales,Medium,Amazon Linux 2023,10.30.1.31,EU-Central
+AST-0031,wks-eng-031.corp.local,workstation,owner_052,Engineering,Low,Ubuntu 24.04,10.20.1.32,US-West
+AST-0032,srv-fin-032.corp.local,server,owner_040,Finance,Medium,RHEL 9,10.10.1.33,US-East
+AST-0033,srv-fin-033.corp.local,server,owner_047,Finance,Medium,Ubuntu 22.04 LTS,10.10.1.34,AP-South
+AST-0034,wks-sal-034.corp.local,workstation,owner_028,Sales,Medium,Windows 11 Pro,10.20.1.35,US-East
+AST-0035,net-sal-035.corp.local,network,owner_039,Sales,Critical,Cisco IOS-XE,10.50.1.36,US-East
+AST-0036,wks-exe-036.corp.local,workstation,owner_039,Executive,High,Windows 11 Pro,10.20.1.37,EU-Central
+AST-0037,wks-leg-037.corp.local,workstation,owner_022,Legal,Low,macOS 14.5,10.20.1.38,EU-Central
+AST-0038,wks-hr-038.corp.local,workstation,owner_002,HR,High,Windows 11 Pro,10.20.1.39,AP-South
+AST-0039,srv-hr-039.corp.local,server,owner_044,HR,Medium,RHEL 9,10.10.1.40,EU-Central
+AST-0040,wks-fin-040.corp.local,workstation,owner_053,Finance,Medium,Ubuntu 24.04,10.20.1.41,AP-South
+AST-0041,srv-it -041.corp.local,server,owner_073,IT Ops,Medium,Ubuntu 22.04 LTS,10.10.1.42,US-East
+AST-0042,wks-it -042.corp.local,workstation,owner_030,IT Ops,High,macOS 14.5,10.20.1.43,AP-South
+AST-0043,wks-fin-043.corp.local,workstation,owner_076,Finance,Low,macOS 14.5,10.20.1.44,EU-Central
+AST-0044,wks-mar-044.corp.local,workstation,owner_074,Marketing,Low,macOS 14.5,10.20.1.45,US-East
+AST-0045,wks-mar-045.corp.local,workstation,owner_079,Marketing,High,Windows 11 Pro,10.20.1.46,EU-Central
+AST-0046,db-fin-046.corp.local,db,owner_071,Finance,Critical,Ubuntu 22.04 (MySQL),10.40.1.47,US-West
+AST-0047,cld-hr-047.corp.local,cloud,owner_053,HR,Medium,ContainerOS,10.30.1.48,US-East
+AST-0048,cld-sal-048.corp.local,cloud,owner_021,Sales,Critical,ContainerOS,10.30.1.49,US-East
+AST-0049,srv-eng-049.corp.local,server,owner_066,Engineering,Medium,Windows Server 2022,10.10.1.50,US-East
+AST-0050,wks-exe-050.corp.local,workstation,owner_070,Executive,Low,Windows 11 Pro,10.20.1.51,US-West
+AST-0051,cld-hr-051.corp.local,cloud,owner_077,HR,High,Alpine Linux 3.19,10.30.1.52,US-East
+AST-0052,srv-fin-052.corp.local,server,owner_019,Finance,Medium,Ubuntu 22.04 LTS,10.10.1.53,EU-Central
+AST-0053,srv-hr-053.corp.local,server,owner_041,HR,High,Windows Server 2022,10.10.1.54,EU-Central
+AST-0054,srv-leg-054.corp.local,server,owner_064,Legal,High,Ubuntu 22.04 LTS,10.10.1.55,EU-Central
+AST-0055,srv-sal-055.corp.local,server,owner_010,Sales,Critical,Ubuntu 22.04 LTS,10.10.1.56,US-West
+AST-0056,wks-fin-056.corp.local,workstation,owner_039,Finance,Medium,Windows 11 Pro,10.20.1.57,AP-South
+AST-0057,wks-mar-057.corp.local,workstation,owner_074,Marketing,Low,macOS 14.5,10.20.1.58,EU-Central
+AST-0058,wks-leg-058.corp.local,workstation,owner_009,Legal,Low,Ubuntu 24.04,10.20.1.59,US-West
+AST-0059,net-fin-059.corp.local,network,owner_048,Finance,Critical,FortiOS 7.4,10.50.1.60,AP-South
+AST-0060,wks-exe-060.corp.local,workstation,owner_062,Executive,Low,macOS 14.5,10.20.1.61,US-East
+AST-0061,db-hr-061.corp.local,db,owner_063,HR,High,Ubuntu 22.04 (MySQL),10.40.1.62,EU-Central
+AST-0062,wks-mar-062.corp.local,workstation,owner_069,Marketing,Medium,Windows 11 Pro,10.20.1.63,US-West
+AST-0063,wks-mar-063.corp.local,workstation,owner_034,Marketing,Medium,Ubuntu 24.04,10.20.1.64,AP-South
+AST-0064,wks-it -064.corp.local,workstation,owner_020,IT Ops,Low,Ubuntu 24.04,10.20.1.65,EU-Central
+AST-0065,db-mar-065.corp.local,db,owner_009,Marketing,High,Ubuntu 22.04 (MySQL),10.40.1.66,EU-Central
+AST-0066,srv-fin-066.corp.local,server,owner_066,Finance,Medium,Windows Server 2022,10.10.1.67,US-East
+AST-0067,net-it -067.corp.local,network,owner_014,IT Ops,High,Palo Alto PAN-OS 11,10.50.1.68,US-East
+AST-0068,srv-it -068.corp.local,server,owner_002,IT Ops,Low,Ubuntu 22.04 LTS,10.10.1.69,US-East
+AST-0069,srv-sal-069.corp.local,server,owner_047,Sales,High,Windows Server 2022,10.10.1.70,US-West
+AST-0070,wks-mar-070.corp.local,workstation,owner_040,Marketing,High,Ubuntu 24.04,10.20.1.71,AP-South
+AST-0071,srv-sal-071.corp.local,server,owner_015,Sales,Medium,Ubuntu 22.04 LTS,10.10.1.72,US-East
+AST-0072,wks-mar-072.corp.local,workstation,owner_033,Marketing,Low,Windows 11 Pro,10.20.1.73,US-West
+AST-0073,wks-mar-073.corp.local,workstation,owner_009,Marketing,High,Windows 11 Pro,10.20.1.74,US-East
+AST-0074,net-exe-074.corp.local,network,owner_008,Executive,Critical,FortiOS 7.4,10.50.1.75,AP-South
+AST-0075,net-hr-075.corp.local,network,owner_064,HR,Critical,Palo Alto PAN-OS 11,10.50.1.76,EU-Central
+AST-0076,cld-exe-076.corp.local,cloud,owner_011,Executive,High,Amazon Linux 2023,10.30.1.77,EU-Central
+AST-0077,db-leg-077.corp.local,db,owner_037,Legal,High,Windows Server 2022 (MSSQL),10.40.1.78,EU-Central
+AST-0078,wks-eng-078.corp.local,workstation,owner_012,Engineering,Medium,Windows 11 Pro,10.20.1.79,US-West
+AST-0079,srv-hr-079.corp.local,server,owner_030,HR,High,Windows Server 2022,10.10.1.80,US-West
+AST-0080,wks-fin-080.corp.local,workstation,owner_055,Finance,Low,Ubuntu 24.04,10.20.1.81,AP-South
+AST-0081,net-leg-081.corp.local,network,owner_038,Legal,High,Palo Alto PAN-OS 11,10.50.1.82,EU-Central
+AST-0082,db-sal-082.corp.local,db,owner_052,Sales,Critical,Ubuntu 22.04 (MySQL),10.40.1.83,EU-Central
+AST-0083,wks-eng-083.corp.local,workstation,owner_023,Engineering,Medium,Windows 11 Pro,10.20.1.84,US-East
+AST-0084,cld-it -084.corp.local,cloud,owner_068,IT Ops,Low,ContainerOS,10.30.1.85,EU-Central
+AST-0085,srv-it -085.corp.local,server,owner_058,IT Ops,Low,RHEL 9,10.10.1.86,AP-South
+AST-0086,srv-mar-086.corp.local,server,owner_076,Marketing,Critical,RHEL 9,10.10.1.87,EU-Central
+AST-0087,cld-mar-087.corp.local,cloud,owner_063,Marketing,Critical,Amazon Linux 2023,10.30.1.88,US-West
+AST-0088,wks-eng-088.corp.local,workstation,owner_008,Engineering,Medium,Windows 11 Pro,10.20.1.89,US-East
+AST-0089,wks-eng-089.corp.local,workstation,owner_046,Engineering,Medium,Ubuntu 24.04,10.20.1.90,EU-Central
+AST-0090,cld-mar-090.corp.local,cloud,owner_064,Marketing,Medium,Amazon Linux 2023,10.30.1.91,EU-Central
+AST-0091,net-leg-091.corp.local,network,owner_010,Legal,High,FortiOS 7.4,10.50.1.92,US-East
+AST-0092,cld-exe-092.corp.local,cloud,owner_034,Executive,High,Amazon Linux 2023,10.30.1.93,EU-Central
+AST-0093,wks-exe-093.corp.local,workstation,owner_071,Executive,Medium,macOS 14.5,10.20.1.94,US-West
+AST-0094,wks-it -094.corp.local,workstation,owner_025,IT Ops,Low,Ubuntu 24.04,10.20.1.95,US-East
+AST-0095,net-it -095.corp.local,network,owner_035,IT Ops,High,Cisco IOS-XE,10.50.1.96,EU-Central
+AST-0096,wks-mar-096.corp.local,workstation,owner_074,Marketing,Medium,macOS 14.5,10.20.1.97,US-West
+AST-0097,wks-exe-097.corp.local,workstation,owner_078,Executive,Medium,Ubuntu 24.04,10.20.1.98,AP-South
+AST-0098,srv-hr-098.corp.local,server,owner_068,HR,High,Ubuntu 22.04 LTS,10.10.1.99,US-East
+AST-0099,wks-eng-099.corp.local,workstation,owner_055,Engineering,Low,Windows 11 Pro,10.20.1.100,US-West
+AST-0100,db-sal-100.corp.local,db,owner_024,Sales,Critical,RHEL 9 (PostgreSQL),10.40.1.101,US-West
+AST-0101,wks-it -101.corp.local,workstation,owner_073,IT Ops,Medium,macOS 14.5,10.20.1.102,US-East
+AST-0102,net-eng-102.corp.local,network,owner_070,Engineering,High,FortiOS 7.4,10.50.1.103,AP-South
+AST-0103,srv-exe-103.corp.local,server,owner_079,Executive,High,Ubuntu 22.04 LTS,10.10.1.104,EU-Central
+AST-0104,srv-exe-104.corp.local,server,owner_071,Executive,Low,Ubuntu 22.04 LTS,10.10.1.105,US-East
+AST-0105,srv-leg-105.corp.local,server,owner_062,Legal,Medium,Ubuntu 22.04 LTS,10.10.1.106,AP-South
+AST-0106,cld-mar-106.corp.local,cloud,owner_003,Marketing,Low,Amazon Linux 2023,10.30.1.107,US-East
+AST-0107,wks-mar-107.corp.local,workstation,owner_064,Marketing,Low,Windows 11 Pro,10.20.1.108,AP-South
+AST-0108,srv-exe-108.corp.local,server,owner_064,Executive,Critical,Ubuntu 22.04 LTS,10.10.1.109,AP-South
+AST-0109,cld-leg-109.corp.local,cloud,owner_067,Legal,Low,Alpine Linux 3.19,10.30.1.110,US-East
+AST-0110,srv-exe-110.corp.local,server,owner_040,Executive,High,RHEL 9,10.10.1.111,EU-Central
+AST-0111,db-sal-111.corp.local,db,owner_013,Sales,Critical,RHEL 9 (PostgreSQL),10.40.1.112,US-East
+AST-0112,wks-eng-112.corp.local,workstation,owner_057,Engineering,Critical,Ubuntu 24.04,10.20.1.113,EU-Central
+AST-0113,srv-eng-113.corp.local,server,owner_049,Engineering,Low,Ubuntu 22.04 LTS,10.10.1.114,AP-South
+AST-0114,cld-sal-114.corp.local,cloud,owner_014,Sales,Low,ContainerOS,10.30.1.115,US-East
+AST-0115,net-it -115.corp.local,network,owner_037,IT Ops,Critical,Cisco IOS-XE,10.50.1.116,EU-Central
+AST-0116,wks-sal-116.corp.local,workstation,owner_012,Sales,High,macOS 14.5,10.20.1.117,US-West
+AST-0117,wks-it -117.corp.local,workstation,owner_056,IT Ops,Medium,macOS 14.5,10.20.1.118,AP-South
+AST-0118,srv-sal-118.corp.local,server,owner_041,Sales,High,Windows Server 2022,10.10.1.119,US-West
+AST-0119,srv-mar-119.corp.local,server,owner_011,Marketing,Medium,Ubuntu 22.04 LTS,10.10.1.120,US-West
+AST-0120,wks-leg-120.corp.local,workstation,owner_049,Legal,Medium,Ubuntu 24.04,10.20.1.121,US-West
+AST-0121,wks-leg-121.corp.local,workstation,owner_018,Legal,Medium,macOS 14.5,10.20.1.122,US-West
+AST-0122,srv-hr-122.corp.local,server,owner_034,HR,High,Ubuntu 22.04 LTS,10.10.1.123,US-East
+AST-0123,wks-hr-123.corp.local,workstation,owner_045,HR,Medium,macOS 14.5,10.20.1.124,EU-Central
+AST-0124,cld-it -124.corp.local,cloud,owner_025,IT Ops,High,Alpine Linux 3.19,10.30.1.125,EU-Central
+AST-0125,wks-it -125.corp.local,workstation,owner_050,IT Ops,Medium,Ubuntu 24.04,10.20.1.126,EU-Central
+AST-0126,cld-it -126.corp.local,cloud,owner_071,IT Ops,Critical,ContainerOS,10.30.1.127,EU-Central
+AST-0127,wks-hr-127.corp.local,workstation,owner_064,HR,Low,macOS 14.5,10.20.1.128,AP-South
+AST-0128,wks-eng-128.corp.local,workstation,owner_010,Engineering,Low,Ubuntu 24.04,10.20.1.129,AP-South
+AST-0129,srv-eng-129.corp.local,server,owner_023,Engineering,Medium,RHEL 9,10.10.1.130,US-East
+AST-0130,wks-eng-130.corp.local,workstation,owner_059,Engineering,Low,macOS 14.5,10.20.1.131,AP-South
+AST-0131,db-sal-131.corp.local,db,owner_030,Sales,High,RHEL 9 (PostgreSQL),10.40.1.132,EU-Central
+AST-0132,srv-it -132.corp.local,server,owner_029,IT Ops,Critical,Ubuntu 22.04 LTS,10.10.1.133,AP-South
+AST-0133,cld-sal-133.corp.local,cloud,owner_025,Sales,High,Amazon Linux 2023,10.30.1.134,EU-Central
+AST-0134,wks-mar-134.corp.local,workstation,owner_051,Marketing,Low,Ubuntu 24.04,10.20.1.135,US-East
+AST-0135,wks-sal-135.corp.local,workstation,owner_013,Sales,Low,macOS 14.5,10.20.1.136,AP-South
+AST-0136,net-mar-136.corp.local,network,owner_044,Marketing,Critical,FortiOS 7.4,10.50.1.137,AP-South
+AST-0137,srv-it -137.corp.local,server,owner_036,IT Ops,High,Ubuntu 22.04 LTS,10.10.1.138,US-East
+AST-0138,cld-eng-138.corp.local,cloud,owner_035,Engineering,Medium,ContainerOS,10.30.1.139,US-East
+AST-0139,srv-fin-139.corp.local,server,owner_072,Finance,Low,RHEL 9,10.10.1.140,US-East
+AST-0140,wks-fin-140.corp.local,workstation,owner_039,Finance,Medium,Ubuntu 24.04,10.20.1.141,US-West
+AST-0141,srv-hr-141.corp.local,server,owner_020,HR,Critical,Windows Server 2022,10.10.1.142,EU-Central
+AST-0142,wks-sal-142.corp.local,workstation,owner_053,Sales,Medium,macOS 14.5,10.20.1.143,US-East
+AST-0143,wks-exe-143.corp.local,workstation,owner_043,Executive,Low,Ubuntu 24.04,10.20.1.144,AP-South
+AST-0144,wks-it -144.corp.local,workstation,owner_061,IT Ops,High,macOS 14.5,10.20.1.145,EU-Central
+AST-0145,net-hr-145.corp.local,network,owner_047,HR,Critical,Palo Alto PAN-OS 11,10.50.1.146,US-West
+AST-0146,wks-leg-146.corp.local,workstation,owner_042,Legal,Low,Windows 11 Pro,10.20.1.147,US-West
+AST-0147,net-exe-147.corp.local,network,owner_050,Executive,High,Cisco IOS-XE,10.50.1.148,US-West
+AST-0148,srv-hr-148.corp.local,server,owner_002,HR,Critical,Windows Server 2022,10.10.1.149,US-West
+AST-0149,wks-fin-149.corp.local,workstation,owner_048,Finance,Low,macOS 14.5,10.20.1.150,US-West
+AST-0150,cld-it -150.corp.local,cloud,owner_051,IT Ops,Critical,ContainerOS,10.30.1.151,EU-Central
+AST-0151,wks-mar-151.corp.local,workstation,owner_061,Marketing,High,macOS 14.5,10.20.1.152,EU-Central
+AST-0152,net-it -152.corp.local,network,owner_062,IT Ops,Critical,Cisco IOS-XE,10.50.1.153,US-East
+AST-0153,cld-leg-153.corp.local,cloud,owner_035,Legal,High,ContainerOS,10.30.1.154,EU-Central
+AST-0154,net-eng-154.corp.local,network,owner_078,Engineering,High,FortiOS 7.4,10.50.1.155,EU-Central
+AST-0155,cld-exe-155.corp.local,cloud,owner_028,Executive,Low,Amazon Linux 2023,10.30.1.156,US-East
+AST-0156,cld-mar-156.corp.local,cloud,owner_039,Marketing,Critical,ContainerOS,10.30.1.157,US-West
+AST-0157,net-fin-157.corp.local,network,owner_033,Finance,Critical,Palo Alto PAN-OS 11,10.50.1.158,US-East
+AST-0158,wks-it -158.corp.local,workstation,owner_064,IT Ops,High,macOS 14.5,10.20.1.159,AP-South
+AST-0159,srv-eng-159.corp.local,server,owner_030,Engineering,Low,RHEL 9,10.10.1.160,US-East
+AST-0160,cld-leg-160.corp.local,cloud,owner_057,Legal,High,Amazon Linux 2023,10.30.1.161,AP-South
+AST-0161,cld-sal-161.corp.local,cloud,owner_064,Sales,Low,ContainerOS,10.30.1.162,US-East
+AST-0162,wks-fin-162.corp.local,workstation,owner_068,Finance,Low,Ubuntu 24.04,10.20.1.163,EU-Central
+AST-0163,cld-it -163.corp.local,cloud,owner_003,IT Ops,Medium,ContainerOS,10.30.1.164,AP-South
+AST-0164,cld-hr-164.corp.local,cloud,owner_019,HR,Critical,Alpine Linux 3.19,10.30.1.165,US-West
+AST-0165,db-mar-165.corp.local,db,owner_024,Marketing,Critical,Ubuntu 22.04 (MySQL),10.40.1.166,US-West
+AST-0166,wks-it -166.corp.local,workstation,owner_071,IT Ops,Low,Ubuntu 24.04,10.20.1.167,US-East
+AST-0167,wks-sal-167.corp.local,workstation,owner_057,Sales,High,macOS 14.5,10.20.1.168,AP-South
+AST-0168,wks-leg-168.corp.local,workstation,owner_033,Legal,Low,Windows 11 Pro,10.20.1.169,EU-Central
+AST-0169,net-leg-169.corp.local,network,owner_056,Legal,Critical,Cisco IOS-XE,10.50.1.170,US-West
+AST-0170,net-fin-170.corp.local,network,owner_040,Finance,High,Cisco IOS-XE,10.50.1.171,US-West
+AST-0171,srv-hr-171.corp.local,server,owner_016,HR,Low,Ubuntu 22.04 LTS,10.10.1.172,US-West
+AST-0172,wks-mar-172.corp.local,workstation,owner_028,Marketing,Medium,Ubuntu 24.04,10.20.1.173,AP-South
+AST-0173,cld-it -173.corp.local,cloud,owner_043,IT Ops,Medium,Alpine Linux 3.19,10.30.1.174,AP-South
+AST-0174,srv-it -174.corp.local,server,owner_026,IT Ops,Critical,Ubuntu 22.04 LTS,10.10.1.175,EU-Central
+AST-0175,cld-fin-175.corp.local,cloud,owner_047,Finance,High,Amazon Linux 2023,10.30.1.176,US-West
+AST-0176,srv-hr-176.corp.local,server,owner_026,HR,Medium,RHEL 9,10.10.1.177,AP-South
+AST-0177,wks-eng-177.corp.local,workstation,owner_045,Engineering,Medium,macOS 14.5,10.20.1.178,AP-South
+AST-0178,wks-leg-178.corp.local,workstation,owner_038,Legal,Critical,macOS 14.5,10.20.1.179,EU-Central
+AST-0179,db-exe-179.corp.local,db,owner_072,Executive,Critical,Ubuntu 22.04 (MySQL),10.40.1.180,US-East
+AST-0180,wks-hr-180.corp.local,workstation,owner_009,HR,Medium,Windows 11 Pro,10.20.1.181,AP-South
+AST-0181,wks-mar-181.corp.local,workstation,owner_035,Marketing,Low,Ubuntu 24.04,10.20.1.182,AP-South
+AST-0182,srv-hr-182.corp.local,server,owner_004,HR,Medium,RHEL 9,10.10.1.183,US-East
+AST-0183,wks-hr-183.corp.local,workstation,owner_041,HR,Low,Windows 11 Pro,10.20.1.184,US-East
+AST-0184,srv-exe-184.corp.local,server,owner_031,Executive,Low,Windows Server 2022,10.10.1.185,EU-Central
+AST-0185,srv-mar-185.corp.local,server,owner_024,Marketing,High,Ubuntu 22.04 LTS,10.10.1.186,US-West
+AST-0186,srv-hr-186.corp.local,server,owner_009,HR,Critical,Ubuntu 22.04 LTS,10.10.1.187,US-East
+AST-0187,wks-hr-187.corp.local,workstation,owner_039,HR,Low,macOS 14.5,10.20.1.188,US-West
+AST-0188,cld-sal-188.corp.local,cloud,owner_067,Sales,Medium,Amazon Linux 2023,10.30.1.189,US-West
+AST-0189,srv-mar-189.corp.local,server,owner_038,Marketing,High,RHEL 9,10.10.1.190,US-East
+AST-0190,wks-fin-190.corp.local,workstation,owner_074,Finance,Low,macOS 14.5,10.20.1.191,US-West
+AST-0191,cld-fin-191.corp.local,cloud,owner_012,Finance,Low,Amazon Linux 2023,10.30.1.192,US-East
+AST-0192,net-eng-192.corp.local,network,owner_001,Engineering,High,FortiOS 7.4,10.50.1.193,US-East
+AST-0193,srv-exe-193.corp.local,server,owner_049,Executive,Medium,Ubuntu 22.04 LTS,10.10.1.194,EU-Central
+AST-0194,wks-exe-194.corp.local,workstation,owner_068,Executive,Low,Windows 11 Pro,10.20.1.195,AP-South
+AST-0195,wks-sal-195.corp.local,workstation,owner_013,Sales,Medium,Ubuntu 24.04,10.20.1.196,AP-South
+AST-0196,wks-fin-196.corp.local,workstation,owner_073,Finance,Medium,Ubuntu 24.04,10.20.1.197,EU-Central
+AST-0197,net-eng-197.corp.local,network,owner_029,Engineering,Critical,Cisco IOS-XE,10.50.1.198,US-West
+AST-0198,cld-eng-198.corp.local,cloud,owner_048,Engineering,Medium,Alpine Linux 3.19,10.30.1.199,US-West
+AST-0199,wks-leg-199.corp.local,workstation,owner_007,Legal,Low,Ubuntu 24.04,10.20.1.200,US-West
+AST-0200,srv-exe-200.corp.local,server,owner_014,Executive,High,Windows Server 2022,10.10.1.201,EU-Central

@@ -1,0 +1,1149 @@
+cve_id,description,asset_id,hostname,department,asset_criticality,cvss_score,exploit_available,patch_available,patched,days_since_publish,priority_score,priority_band,top5_for_asset
+CVE-2026-10090,Remote Code Execution in OpenSSH (Component v2.5),AST-0082,db-sal-082.corp.local,Sales,Critical,10.0,True,True,True,357,99.78,Critical,False
+CVE-2026-10113,Authentication Bypass in VPN Gateway (Component v7.5),AST-0186,srv-hr-186.corp.local,HR,Critical,9.8,True,False,False,363,99.15,Critical,True
+CVE-2026-10260,Remote Code Execution in OpenSSH (Component v8.6),AST-0059,net-fin-059.corp.local,Finance,Critical,9.8,True,True,True,338,98.46,Critical,False
+CVE-2026-10170,Remote Code Execution in OpenSSH (Component v1.11),AST-0141,srv-hr-141.corp.local,HR,Critical,10.0,True,True,False,301,98.25,Critical,True
+CVE-2026-10030,Remote Code Execution in OpenSSH (Component v8.11),AST-0145,net-hr-145.corp.local,HR,Critical,10.0,True,True,True,296,98.11,Critical,False
+CVE-2026-10103,Authentication Bypass in VPN Gateway (Component v6.10),AST-0150,cld-it -150.corp.local,IT Ops,Critical,10.0,True,False,False,266,97.29,Critical,True
+CVE-2026-10103,Authentication Bypass in VPN Gateway (Component v6.10),AST-0197,net-eng-197.corp.local,Engineering,Critical,10.0,True,False,False,266,97.29,Critical,True
+CVE-2026-10023,Authentication Bypass in VPN Gateway (Component v2.2),AST-0157,net-fin-157.corp.local,Finance,Critical,9.4,True,False,False,328,96.59,Critical,True
+CVE-2026-10118,Command Injection in Network Management Agent (Component v3.5),AST-0136,net-mar-136.corp.local,Marketing,Critical,9.2,True,False,False,356,96.55,Critical,True
+CVE-2026-10086,Deserialization Flaw in Java Microservice (Component v7.12),AST-0165,db-mar-165.corp.local,Marketing,Critical,9.3,True,True,False,330,96.24,Critical,True
+CVE-2026-10133,Authentication Bypass in VPN Gateway (Component v4.10),AST-0087,cld-mar-087.corp.local,Marketing,Critical,9.8,True,False,False,248,95.99,Critical,True
+CVE-2026-10133,Authentication Bypass in VPN Gateway (Component v4.10),AST-0141,srv-hr-141.corp.local,HR,Critical,9.8,True,False,False,248,95.99,Critical,True
+CVE-2026-10133,Authentication Bypass in VPN Gateway (Component v4.10),AST-0046,db-fin-046.corp.local,Finance,Critical,9.8,True,False,False,248,95.99,Critical,True
+CVE-2026-10190,Remote Code Execution in OpenSSH (Component v5.14),AST-0152,net-it -152.corp.local,IT Ops,Critical,10.0,True,True,True,210,95.75,Critical,False
+CVE-2026-10212,SQL Injection in Enterprise Web Portal (Component v1.13),AST-0001,cld-exe-001.corp.local,Executive,Critical,9.0,True,True,False,351,95.62,Critical,True
+CVE-2026-10208,Command Injection in Network Management Agent (Component v2.3),AST-0145,net-hr-145.corp.local,HR,Critical,9.8,True,False,False,231,95.53,Critical,True
+CVE-2026-10073,Authentication Bypass in VPN Gateway (Component v2.12),AST-0126,cld-it -126.corp.local,IT Ops,Critical,9.7,True,False,False,232,95.16,Critical,True
+CVE-2026-10038,Command Injection in Network Management Agent (Component v1.5),AST-0115,net-it -115.corp.local,IT Ops,Critical,9.0,True,False,False,334,95.15,Critical,True
+CVE-2026-10038,Command Injection in Network Management Agent (Component v1.5),AST-0100,db-sal-100.corp.local,Sales,Critical,9.0,True,False,False,334,95.15,Critical,True
+CVE-2026-10066,Deserialization Flaw in Java Microservice (Component v4.11),AST-0115,net-it -115.corp.local,IT Ops,Critical,9.2,True,True,False,302,95.07,Critical,True
+CVE-2026-10266,Deserialization Flaw in Java Microservice (Component v7.12),AST-0100,db-sal-100.corp.local,Sales,Critical,9.3,True,True,True,287,95.06,Critical,False
+CVE-2026-10266,Deserialization Flaw in Java Microservice (Component v7.12),AST-0141,srv-hr-141.corp.local,HR,Critical,9.3,True,True,True,287,95.06,Critical,False
+CVE-2026-10040,Remote Code Execution in OpenSSH (Component v8.3),AST-0186,srv-hr-186.corp.local,HR,Critical,9.5,True,True,False,257,95.04,Critical,True
+CVE-2026-10040,Remote Code Execution in OpenSSH (Component v8.3),AST-0001,cld-exe-001.corp.local,Executive,Critical,9.5,True,True,False,257,95.04,Critical,True
+CVE-2026-10153,Authentication Bypass in VPN Gateway (Component v5.12),AST-0108,srv-exe-108.corp.local,Executive,Critical,9.2,True,False,False,300,95.02,Critical,True
+CVE-2026-10180,Remote Code Execution in OpenSSH (Component v8.9),AST-0086,srv-mar-086.corp.local,Marketing,Critical,8.9,True,True,False,338,94.86,Critical,True
+CVE-2026-10180,Remote Code Execution in OpenSSH (Component v8.9),AST-0048,cld-sal-048.corp.local,Sales,Critical,8.9,True,True,False,338,94.86,Critical,True
+CVE-2026-10151,Privilege Escalation in Linux Kernel Netfilter (Component v3.8),AST-0087,cld-mar-087.corp.local,Marketing,Critical,8.8,True,True,False,340,94.52,Critical,True
+CVE-2026-10032,SQL Injection in Enterprise Web Portal (Component v8.13),AST-0087,cld-mar-087.corp.local,Marketing,Critical,8.8,True,True,False,337,94.43,Critical,True
+CVE-2026-10233,Authentication Bypass in VPN Gateway (Component v5.4),AST-0082,db-sal-082.corp.local,Sales,Critical,9.7,True,False,False,198,94.22,Critical,True
+CVE-2026-10078,Command Injection in Network Management Agent (Component v4.5),AST-0035,net-sal-035.corp.local,Sales,Critical,10.0,True,False,False,152,94.16,Critical,True
+CVE-2026-10148,Command Injection in Network Management Agent (Component v2.14),AST-0115,net-it -115.corp.local,IT Ops,Critical,9.4,True,False,False,233,93.98,Critical,True
+CVE-2026-10172,SQL Injection in Enterprise Web Portal (Component v7.3),AST-0136,net-mar-136.corp.local,Marketing,Critical,9.7,True,True,True,181,93.76,Critical,False
+CVE-2026-10172,SQL Injection in Enterprise Web Portal (Component v7.3),AST-0048,cld-sal-048.corp.local,Sales,Critical,9.7,True,True,True,181,93.76,Critical,False
+CVE-2026-10278,Command Injection in Network Management Agent (Component v4.2),AST-0059,net-fin-059.corp.local,Finance,Critical,10.0,True,False,False,136,93.73,Critical,True
+CVE-2026-10210,Remote Code Execution in OpenSSH (Component v8.2),AST-0165,db-mar-165.corp.local,Marketing,Critical,10.0,True,True,True,132,93.62,Critical,False
+CVE-2026-10238,Command Injection in Network Management Agent (Component v6.0),AST-0086,srv-mar-086.corp.local,Marketing,Critical,8.9,True,False,False,291,93.57,Critical,True
+CVE-2026-10020,Remote Code Execution in OpenSSH (Component v6.8),AST-0179,db-exe-179.corp.local,Executive,Critical,9.6,True,True,False,188,93.55,Critical,True
+CVE-2026-10013,Authentication Bypass in VPN Gateway (Component v5.5),AST-0174,srv-it -174.corp.local,IT Ops,Critical,8.7,True,False,False,304,93.13,Critical,True
+CVE-2026-10158,Command Injection in Network Management Agent (Component v7.9),AST-0006,cld-exe-006.corp.local,Executive,Critical,9.5,True,False,False,182,92.99,Critical,True
+CVE-2026-10070,Remote Code Execution in OpenSSH (Component v7.7),AST-0048,cld-sal-048.corp.local,Sales,Critical,10.0,True,True,False,106,92.9,Critical,True
+CVE-2026-10033,Authentication Bypass in VPN Gateway (Component v3.0),AST-0075,net-hr-075.corp.local,HR,Critical,10.0,True,False,False,105,92.88,Critical,True
+CVE-2026-10033,Authentication Bypass in VPN Gateway (Component v3.0),AST-0150,cld-it -150.corp.local,IT Ops,Critical,10.0,True,False,False,105,92.88,Critical,True
+CVE-2026-10008,Command Injection in Network Management Agent (Component v1.9),AST-0115,net-it -115.corp.local,IT Ops,Critical,8.5,True,False,False,322,92.82,Critical,True
+CVE-2026-10282,SQL Injection in Enterprise Web Portal (Component v5.10),AST-0111,db-sal-111.corp.local,Sales,Critical,8.7,True,True,True,289,92.72,Critical,False
+CVE-2026-10226,Deserialization Flaw in Java Microservice (Component v6.3),AST-0186,srv-hr-186.corp.local,HR,Critical,8.7,True,True,False,288,92.69,Critical,True
+CVE-2026-10296,Deserialization Flaw in Java Microservice (Component v3.6),AST-0059,net-fin-059.corp.local,Finance,Critical,8.3,True,True,False,344,92.62,Critical,True
+CVE-2026-10296,Deserialization Flaw in Java Microservice (Component v3.6),AST-0086,srv-mar-086.corp.local,Marketing,Critical,8.3,True,True,False,344,92.62,Critical,True
+CVE-2026-10240,Remote Code Execution in OpenSSH (Component v6.14),AST-0006,cld-exe-006.corp.local,Executive,Critical,10.0,True,True,False,93,92.55,Critical,True
+CVE-2026-10240,Remote Code Execution in OpenSSH (Component v6.14),AST-0074,net-exe-074.corp.local,Executive,Critical,10.0,True,True,False,93,92.55,Critical,True
+CVE-2026-10128,Command Injection in Network Management Agent (Component v3.7),AST-0141,srv-hr-141.corp.local,HR,Critical,9.7,True,False,False,135,92.5,Critical,True
+CVE-2026-10090,Remote Code Execution in OpenSSH (Component v2.5),AST-0091,net-leg-091.corp.local,Legal,High,10.0,True,True,True,357,92.28,Critical,False
+CVE-2026-10090,Remote Code Execution in OpenSSH (Component v2.5),AST-0061,db-hr-061.corp.local,HR,High,10.0,True,True,True,357,92.28,Critical,False
+CVE-2026-10090,Remote Code Execution in OpenSSH (Component v2.5),AST-0003,srv-leg-003.corp.local,Legal,High,10.0,True,True,True,357,92.28,Critical,False
+CVE-2026-10198,Command Injection in Network Management Agent (Component v6.6),AST-0087,cld-mar-087.corp.local,Marketing,Critical,9.1,True,False,False,214,92.26,Critical,True
+CVE-2026-10198,Command Injection in Network Management Agent (Component v6.6),AST-0048,cld-sal-048.corp.local,Sales,Critical,9.1,True,False,False,214,92.26,Critical,True
+CVE-2026-10041,Privilege Escalation in Linux Kernel Netfilter (Component v8.4),AST-0164,cld-hr-164.corp.local,HR,Critical,8.5,True,True,True,301,92.25,Critical,False
+CVE-2026-10060,Remote Code Execution in OpenSSH (Component v8.12),AST-0157,net-fin-157.corp.local,Finance,Critical,9.7,True,True,False,118,92.03,Critical,True
+CVE-2026-10060,Remote Code Execution in OpenSSH (Component v8.12),AST-0035,net-sal-035.corp.local,Sales,Critical,9.7,True,True,False,118,92.03,Critical,True
+CVE-2026-10060,Remote Code Execution in OpenSSH (Component v8.12),AST-0186,srv-hr-186.corp.local,HR,Critical,9.7,True,True,False,118,92.03,Critical,True
+CVE-2026-10253,Authentication Bypass in VPN Gateway (Component v4.1),AST-0157,net-fin-157.corp.local,Finance,Critical,9.0,True,False,False,218,91.97,Critical,True
+CVE-2026-10253,Authentication Bypass in VPN Gateway (Component v4.1),AST-0006,cld-exe-006.corp.local,Executive,Critical,9.0,True,False,False,218,91.97,Critical,True
+CVE-2026-10176,Deserialization Flaw in Java Microservice (Component v3.0),AST-0035,net-sal-035.corp.local,Sales,Critical,8.2,True,True,False,331,91.87,Critical,True
+CVE-2026-10026,Deserialization Flaw in Java Microservice (Component v2.10),AST-0186,srv-hr-186.corp.local,HR,Critical,8.8,True,True,False,228,91.45,Critical,True
+CVE-2026-10272,SQL Injection in Enterprise Web Portal (Component v2.11),AST-0197,net-eng-197.corp.local,Engineering,Critical,8.6,True,True,False,248,91.19,Critical,True
+CVE-2026-10028,Command Injection in Network Management Agent (Component v7.3),AST-0091,net-leg-091.corp.local,Legal,High,9.7,True,False,False,358,91.11,Critical,True
+CVE-2026-10260,Remote Code Execution in OpenSSH (Component v8.6),AST-0012,db-sal-012.corp.local,Sales,High,9.8,True,True,True,338,90.96,Critical,False
+CVE-2026-10052,SQL Injection in Enterprise Web Portal (Component v5.6),AST-0035,net-sal-035.corp.local,Sales,Critical,7.8,True,True,False,355,90.93,Critical,True
+CVE-2026-10182,SQL Injection in Enterprise Web Portal (Component v8.0),AST-0087,cld-mar-087.corp.local,Marketing,Critical,8.9,True,True,False,194,90.92,Critical,True
+CVE-2026-10132,SQL Injection in Enterprise Web Portal (Component v4.10),AST-0087,cld-mar-087.corp.local,Marketing,Critical,8.3,True,True,False,279,90.84,Critical,False
+CVE-2026-10132,SQL Injection in Enterprise Web Portal (Component v4.10),AST-0186,srv-hr-186.corp.local,HR,Critical,8.3,True,True,False,279,90.84,Critical,False
+CVE-2026-10170,Remote Code Execution in OpenSSH (Component v1.11),AST-0175,cld-fin-175.corp.local,Finance,High,10.0,True,True,False,301,90.75,Critical,True
+CVE-2026-10120,Remote Code Execution in OpenSSH (Component v4.1),AST-0112,wks-eng-112.corp.local,Engineering,Critical,10.0,True,True,False,26,90.71,Critical,True
+CVE-2026-10030,Remote Code Execution in OpenSSH (Component v8.11),AST-0016,cld-exe-016.corp.local,Executive,High,10.0,True,True,True,296,90.61,Critical,False
+CVE-2026-10030,Remote Code Execution in OpenSSH (Component v8.11),AST-0170,net-fin-170.corp.local,Finance,High,10.0,True,True,True,296,90.61,Critical,False
+CVE-2026-10058,Command Injection in Network Management Agent (Component v5.8),AST-0158,wks-it -158.corp.local,IT Ops,High,9.6,True,False,False,351,90.52,Critical,True
+CVE-2026-10202,SQL Injection in Enterprise Web Portal (Component v4.13),AST-0132,srv-it -132.corp.local,IT Ops,Critical,8.6,True,True,False,215,90.29,Critical,True
+CVE-2026-10202,SQL Injection in Enterprise Web Portal (Component v4.13),AST-0157,net-fin-157.corp.local,Finance,Critical,8.6,True,True,False,215,90.29,Critical,True
+CVE-2026-10183,Authentication Bypass in VPN Gateway (Component v4.12),AST-0086,srv-mar-086.corp.local,Marketing,Critical,9.0,True,False,False,154,90.22,Critical,True
+CVE-2026-10140,Remote Code Execution in OpenSSH (Component v7.1),AST-0006,cld-exe-006.corp.local,Executive,Critical,10.0,True,True,False,5,90.14,Critical,True
+CVE-2026-10002,SQL Injection in Enterprise Web Portal (Component v2.8),AST-0055,srv-sal-055.corp.local,Sales,Critical,8.0,True,True,False,297,90.14,Critical,True
+CVE-2026-10002,SQL Injection in Enterprise Web Portal (Component v2.8),AST-0006,cld-exe-006.corp.local,Executive,Critical,8.0,True,True,False,297,90.14,Critical,True
+CVE-2026-10043,Authentication Bypass in VPN Gateway (Component v7.11),AST-0006,cld-exe-006.corp.local,Executive,Critical,8.8,True,False,False,178,90.08,Critical,False
+CVE-2026-10098,Command Injection in Network Management Agent (Component v5.10),AST-0112,wks-eng-112.corp.local,Engineering,Critical,9.1,True,False,False,129,89.93,Critical,True
+CVE-2026-10103,Authentication Bypass in VPN Gateway (Component v6.10),AST-0054,srv-leg-054.corp.local,Legal,High,10.0,True,False,False,266,89.79,Critical,True
+CVE-2026-10283,Authentication Bypass in VPN Gateway (Component v8.3),AST-0118,srv-sal-118.corp.local,Sales,High,9.7,True,False,False,306,89.68,Critical,True
+CVE-2026-10283,Authentication Bypass in VPN Gateway (Component v8.3),AST-0160,cld-leg-160.corp.local,Legal,High,9.7,True,False,False,306,89.68,Critical,True
+CVE-2026-10076,Deserialization Flaw in Java Microservice (Component v2.11),AST-0132,srv-it -132.corp.local,IT Ops,Critical,7.9,True,True,False,292,89.6,Critical,True
+CVE-2026-10186,Deserialization Flaw in Java Microservice (Component v6.10),AST-0086,srv-mar-086.corp.local,Marketing,Critical,8.6,True,True,False,186,89.5,Critical,True
+CVE-2026-10246,Deserialization Flaw in Java Microservice (Component v2.1),AST-0075,net-hr-075.corp.local,HR,Critical,8.5,True,True,False,199,89.45,Critical,True
+CVE-2026-10193,Authentication Bypass in VPN Gateway (Component v6.3),AST-0111,db-sal-111.corp.local,Sales,Critical,9.4,True,False,False,65,89.38,Critical,True
+CVE-2026-10261,Privilege Escalation in Linux Kernel Netfilter (Component v1.5),AST-0156,cld-mar-156.corp.local,Marketing,Critical,7.8,True,True,False,297,89.34,Critical,True
+CVE-2026-10163,Authentication Bypass in VPN Gateway (Component v8.1),AST-0081,net-leg-081.corp.local,Legal,High,9.3,True,False,False,351,89.32,Critical,True
+CVE-2026-10016,Deserialization Flaw in Java Microservice (Component v8.14),AST-0145,net-hr-145.corp.local,HR,Critical,8.0,True,True,True,259,89.1,Critical,False
+CVE-2026-10016,Deserialization Flaw in Java Microservice (Component v8.14),AST-0075,net-hr-075.corp.local,HR,Critical,8.0,True,True,True,259,89.1,Critical,False
+CVE-2026-10118,Command Injection in Network Management Agent (Component v3.5),AST-0045,wks-mar-045.corp.local,Marketing,High,9.2,True,False,False,356,89.05,Critical,True
+CVE-2026-10118,Command Injection in Network Management Agent (Component v3.5),AST-0118,srv-sal-118.corp.local,Sales,High,9.2,True,False,False,356,89.05,Critical,True
+CVE-2026-10086,Deserialization Flaw in Java Microservice (Component v7.12),AST-0137,srv-it -137.corp.local,IT Ops,High,9.3,True,True,False,330,88.74,Critical,True
+CVE-2026-10086,Deserialization Flaw in Java Microservice (Component v7.12),AST-0069,srv-sal-069.corp.local,Sales,High,9.3,True,True,False,330,88.74,Critical,True
+CVE-2026-10203,Authentication Bypass in VPN Gateway (Component v2.5),AST-0055,srv-sal-055.corp.local,Sales,Critical,9.2,True,False,False,69,88.69,Critical,True
+CVE-2026-10162,SQL Injection in Enterprise Web Portal (Component v4.10),AST-0086,srv-mar-086.corp.local,Marketing,Critical,8.9,True,True,True,112,88.67,Critical,False
+CVE-2026-10220,Remote Code Execution in OpenSSH (Component v1.13),AST-0200,srv-exe-200.corp.local,Executive,High,9.7,True,True,True,264,88.53,Critical,False
+CVE-2026-10220,Remote Code Execution in OpenSSH (Component v1.13),AST-0154,net-eng-154.corp.local,Engineering,High,9.7,True,True,True,264,88.53,Critical,False
+CVE-2026-10133,Authentication Bypass in VPN Gateway (Component v4.10),AST-0076,cld-exe-076.corp.local,Executive,High,9.8,True,False,False,248,88.49,Critical,True
+CVE-2026-10200,Remote Code Execution in OpenSSH (Component v4.10),AST-0036,wks-exe-036.corp.local,Executive,High,9.7,True,True,True,258,88.37,Critical,False
+CVE-2026-10221,Privilege Escalation in Linux Kernel Netfilter (Component v2.14),AST-0046,db-fin-046.corp.local,Finance,Critical,7.7,True,True,False,274,88.31,Critical,True
+CVE-2026-10190,Remote Code Execution in OpenSSH (Component v5.14),AST-0008,srv-exe-008.corp.local,Executive,High,10.0,True,True,True,210,88.25,Critical,False
+CVE-2026-10022,SQL Injection in Enterprise Web Portal (Component v3.3),AST-0136,net-mar-136.corp.local,Marketing,Critical,8.1,True,True,True,202,87.93,Critical,False
+CVE-2026-10242,SQL Injection in Enterprise Web Portal (Component v8.9),AST-0086,srv-mar-086.corp.local,Marketing,Critical,8.5,True,True,False,141,87.86,Critical,False
+CVE-2026-10061,Privilege Escalation in Linux Kernel Netfilter (Component v6.4),AST-0087,cld-mar-087.corp.local,Marketing,Critical,7.9,True,True,True,227,87.82,Critical,False
+CVE-2026-10006,Deserialization Flaw in Java Microservice (Component v8.6),AST-0186,srv-hr-186.corp.local,HR,Critical,8.4,True,True,False,151,87.74,Critical,False
+CVE-2026-10160,Remote Code Execution in OpenSSH (Component v6.7),AST-0069,srv-sal-069.corp.local,Sales,High,10.0,True,True,False,191,87.73,Critical,True
+CVE-2026-10160,Remote Code Execution in OpenSSH (Component v6.7),AST-0077,db-leg-077.corp.local,Legal,High,10.0,True,True,False,191,87.73,Critical,True
+CVE-2026-10230,Remote Code Execution in OpenSSH (Component v5.5),AST-0086,srv-mar-086.corp.local,Marketing,Critical,9.3,True,True,False,19,87.72,Critical,False
+CVE-2026-10073,Authentication Bypass in VPN Gateway (Component v2.12),AST-0008,srv-exe-008.corp.local,Executive,High,9.7,True,False,False,232,87.66,Critical,True
+CVE-2026-10038,Command Injection in Network Management Agent (Component v1.5),AST-0022,srv-eng-022.corp.local,Engineering,High,9.0,True,False,False,334,87.65,Critical,True
+CVE-2026-10068,Command Injection in Network Management Agent (Component v2.13),AST-0126,cld-it -126.corp.local,IT Ops,Critical,9.0,True,False,False,59,87.62,Critical,True
+CVE-2026-10068,Command Injection in Network Management Agent (Component v2.13),AST-0178,wks-leg-178.corp.local,Legal,Critical,9.0,True,False,False,59,87.62,Critical,True
+CVE-2026-10108,Command Injection in Network Management Agent (Component v1.3),AST-0036,wks-exe-036.corp.local,Executive,High,9.1,True,False,False,316,87.56,Critical,True
+CVE-2026-10108,Command Injection in Network Management Agent (Component v1.3),AST-0014,cld-leg-014.corp.local,Legal,High,9.1,True,False,False,316,87.56,Critical,True
+CVE-2026-10108,Command Injection in Network Management Agent (Component v1.3),AST-0102,net-eng-102.corp.local,Engineering,High,9.1,True,False,False,316,87.56,Critical,True
+CVE-2026-10108,Command Injection in Network Management Agent (Component v1.3),AST-0016,cld-exe-016.corp.local,Executive,High,9.1,True,False,False,316,87.56,Critical,True
+CVE-2026-10040,Remote Code Execution in OpenSSH (Component v8.3),AST-0022,srv-eng-022.corp.local,Engineering,High,9.5,True,True,False,257,87.54,Critical,True
+CVE-2026-10153,Authentication Bypass in VPN Gateway (Component v5.12),AST-0077,db-leg-077.corp.local,Legal,High,9.2,True,False,False,300,87.52,Critical,True
+CVE-2026-10153,Authentication Bypass in VPN Gateway (Component v5.12),AST-0131,db-sal-131.corp.local,Sales,High,9.2,True,False,False,300,87.52,Critical,True
+CVE-2026-10036,Deserialization Flaw in Java Microservice (Component v4.2),AST-0115,net-it -115.corp.local,IT Ops,Critical,8.5,True,True,False,128,87.51,Critical,True
+CVE-2026-10252,SQL Injection in Enterprise Web Portal (Component v3.14),AST-0087,cld-mar-087.corp.local,Marketing,Critical,7.8,True,True,True,230,87.5,Critical,False
+CVE-2026-10181,Privilege Escalation in Linux Kernel Netfilter (Component v8.14),AST-0115,net-it -115.corp.local,IT Ops,Critical,8.3,True,True,False,154,87.42,Critical,False
+CVE-2026-10180,Remote Code Execution in OpenSSH (Component v8.9),AST-0003,srv-leg-003.corp.local,Legal,High,8.9,True,True,False,338,87.36,Critical,True
+CVE-2026-10180,Remote Code Execution in OpenSSH (Component v8.9),AST-0021,cld-sal-021.corp.local,Sales,High,8.9,True,True,False,338,87.36,Critical,True
+CVE-2026-10180,Remote Code Execution in OpenSSH (Component v8.9),AST-0167,wks-sal-167.corp.local,Sales,High,8.9,True,True,False,338,87.36,Critical,True
+CVE-2026-10288,Command Injection in Network Management Agent (Component v8.12),AST-0160,cld-leg-160.corp.local,Legal,High,10.0,True,False,False,177,87.35,Critical,True
+CVE-2026-10003,Authentication Bypass in VPN Gateway (Component v2.7),AST-0021,cld-sal-021.corp.local,Sales,High,9.7,True,False,False,214,87.16,Critical,True
+CVE-2026-10206,Deserialization Flaw in Java Microservice (Component v4.8),AST-0192,net-eng-192.corp.local,Engineering,High,8.8,True,True,False,345,87.15,Critical,True
+CVE-2026-10206,Deserialization Flaw in Java Microservice (Component v4.8),AST-0102,net-eng-102.corp.local,Engineering,High,8.8,True,True,False,345,87.15,Critical,True
+CVE-2026-10192,SQL Injection in Enterprise Web Portal (Component v8.0),AST-0095,net-it -095.corp.local,IT Ops,High,9.1,True,True,True,298,87.06,Critical,False
+CVE-2026-10192,SQL Injection in Enterprise Web Portal (Component v8.0),AST-0103,srv-exe-103.corp.local,Executive,High,9.1,True,True,True,298,87.06,Critical,False
+CVE-2026-10192,SQL Injection in Enterprise Web Portal (Component v8.0),AST-0008,srv-exe-008.corp.local,Executive,High,9.1,True,True,True,298,87.06,Critical,False
+CVE-2026-10168,Command Injection in Network Management Agent (Component v6.2),AST-0002,srv-it -002.corp.local,IT Ops,Critical,8.3,True,False,False,140,87.04,Critical,True
+CVE-2026-10151,Privilege Escalation in Linux Kernel Netfilter (Component v3.8),AST-0070,wks-mar-070.corp.local,Marketing,High,8.8,True,True,False,340,87.02,Critical,True
+CVE-2026-10088,Command Injection in Network Management Agent (Component v2.4),AST-0108,srv-exe-108.corp.local,Executive,Critical,9.2,True,False,False,7,86.99,Critical,True
+CVE-2026-10032,SQL Injection in Enterprise Web Portal (Component v8.13),AST-0005,wks-mar-005.corp.local,Marketing,High,8.8,True,True,False,337,86.93,Critical,True
+CVE-2026-10032,SQL Injection in Enterprise Web Portal (Component v8.13),AST-0131,db-sal-131.corp.local,Sales,High,8.8,True,True,False,337,86.93,Critical,True
+CVE-2026-10271,Privilege Escalation in Linux Kernel Netfilter (Component v2.2),AST-0115,net-it -115.corp.local,IT Ops,Critical,7.6,True,True,False,238,86.92,Critical,False
+CVE-2026-10093,Authentication Bypass in VPN Gateway (Component v3.9),AST-0136,net-mar-136.corp.local,Marketing,Critical,9.1,True,False,False,15,86.81,Critical,True
+CVE-2026-10171,Privilege Escalation in Linux Kernel Netfilter (Component v7.11),AST-0186,srv-hr-186.corp.local,HR,Critical,7.6,True,True,False,234,86.81,Critical,False
+CVE-2026-10093,Authentication Bypass in VPN Gateway (Component v3.9),AST-0059,net-fin-059.corp.local,Finance,Critical,9.1,True,False,False,15,86.81,Critical,True
+CVE-2026-10232,SQL Injection in Enterprise Web Portal (Component v2.10),AST-0108,srv-exe-108.corp.local,Executive,Critical,8.9,True,True,False,41,86.72,Critical,True
+CVE-2026-10232,SQL Injection in Enterprise Web Portal (Component v2.10),AST-0055,srv-sal-055.corp.local,Sales,Critical,8.9,True,True,False,41,86.72,Critical,True
+CVE-2026-10232,SQL Injection in Enterprise Web Portal (Component v2.10),AST-0157,net-fin-157.corp.local,Finance,Critical,8.9,True,True,False,41,86.72,Critical,True
+CVE-2026-10148,Command Injection in Network Management Agent (Component v2.14),AST-0076,cld-exe-076.corp.local,Executive,High,9.4,True,False,False,233,86.48,Critical,True
+CVE-2026-10148,Command Injection in Network Management Agent (Component v2.14),AST-0005,wks-mar-005.corp.local,Marketing,High,9.4,True,False,False,233,86.48,Critical,True
+CVE-2026-10148,Command Injection in Network Management Agent (Component v2.14),AST-0092,cld-exe-092.corp.local,Executive,High,9.4,True,False,False,233,86.48,Critical,True
+CVE-2026-10072,SQL Injection in Enterprise Web Portal (Component v2.10),AST-0073,wks-mar-073.corp.local,Marketing,High,8.9,True,True,False,304,86.43,Critical,True
+CVE-2026-10072,SQL Injection in Enterprise Web Portal (Component v2.10),AST-0098,srv-hr-098.corp.local,HR,High,8.9,True,True,False,304,86.43,Critical,True
+CVE-2026-10278,Command Injection in Network Management Agent (Component v4.2),AST-0079,srv-hr-079.corp.local,HR,High,10.0,True,False,False,136,86.23,Critical,True
+CVE-2026-10263,Authentication Bypass in VPN Gateway (Component v7.11),AST-0045,wks-mar-045.corp.local,Marketing,High,9.5,True,False,False,207,86.17,Critical,True
+CVE-2026-10263,Authentication Bypass in VPN Gateway (Component v7.11),AST-0069,srv-sal-069.corp.local,Sales,High,9.5,True,False,False,207,86.17,Critical,True
+CVE-2026-10300,Remote Code Execution in OpenSSH (Component v8.0),AST-0137,srv-it -137.corp.local,IT Ops,High,10.0,True,True,True,133,86.14,Critical,False
+CVE-2026-10238,Command Injection in Network Management Agent (Component v6.0),AST-0116,wks-sal-116.corp.local,Sales,High,8.9,True,False,False,291,86.07,Critical,True
+CVE-2026-10238,Command Injection in Network Management Agent (Component v6.0),AST-0122,srv-hr-122.corp.local,HR,High,8.9,True,False,False,291,86.07,Critical,True
+CVE-2026-10238,Command Injection in Network Management Agent (Component v6.0),AST-0137,srv-it -137.corp.local,IT Ops,High,8.9,True,False,False,291,86.07,Critical,True
+CVE-2026-10020,Remote Code Execution in OpenSSH (Component v6.8),AST-0019,db-eng-019.corp.local,Engineering,High,9.6,True,True,False,188,86.05,Critical,True
+CVE-2026-10136,Deserialization Flaw in Java Microservice (Component v2.13),AST-0169,net-leg-169.corp.local,Legal,Critical,8.8,True,True,True,30,86.02,Critical,False
+CVE-2026-10136,Deserialization Flaw in Java Microservice (Component v2.13),AST-0164,cld-hr-164.corp.local,HR,Critical,8.8,True,True,True,30,86.02,Critical,False
+CVE-2026-10112,SQL Injection in Enterprise Web Portal (Component v7.0),AST-0079,srv-hr-079.corp.local,HR,High,8.9,True,True,False,285,85.91,Critical,True
+CVE-2026-10123,Authentication Bypass in VPN Gateway (Component v6.1),AST-0144,wks-it -144.corp.local,IT Ops,High,8.8,True,False,False,293,85.73,Critical,True
+CVE-2026-10095,Buffer Overflow in TLS Library (Component v1.11),AST-0082,db-sal-082.corp.local,Sales,Critical,8.5,True,True,False,62,85.7,Critical,True
+CVE-2026-10013,Authentication Bypass in VPN Gateway (Component v5.5),AST-0021,cld-sal-021.corp.local,Sales,High,8.7,True,False,False,304,85.63,Critical,True
+CVE-2026-10013,Authentication Bypass in VPN Gateway (Component v5.5),AST-0053,srv-hr-053.corp.local,HR,High,8.7,True,False,False,304,85.63,Critical,True
+CVE-2026-10091,Privilege Escalation in Linux Kernel Netfilter (Component v5.4),AST-0132,srv-it -132.corp.local,IT Ops,Critical,8.8,True,True,False,15,85.61,Critical,True
+CVE-2026-10262,SQL Injection in Enterprise Web Portal (Component v6.1),AST-0165,db-mar-165.corp.local,Marketing,Critical,8.0,True,True,True,130,85.56,Critical,False
+CVE-2026-10130,Remote Code Execution in OpenSSH (Component v7.9),AST-0124,cld-it -124.corp.local,IT Ops,High,9.8,True,True,False,139,85.51,Critical,True
+CVE-2026-10218,Command Injection in Network Management Agent (Component v2.10),AST-0148,srv-hr-148.corp.local,HR,Critical,8.5,True,False,False,54,85.48,Critical,True
+CVE-2026-10110,Remote Code Execution in OpenSSH (Component v5.8),AST-0065,db-mar-065.corp.local,Marketing,High,9.9,True,True,False,122,85.44,Critical,True
+CVE-2026-10033,Authentication Bypass in VPN Gateway (Component v3.0),AST-0102,net-eng-102.corp.local,Engineering,High,10.0,True,False,False,105,85.38,Critical,True
+CVE-2026-10033,Authentication Bypass in VPN Gateway (Component v3.0),AST-0133,cld-sal-133.corp.local,Sales,High,10.0,True,False,False,105,85.38,Critical,True
+CVE-2026-10008,Command Injection in Network Management Agent (Component v1.9),AST-0116,wks-sal-116.corp.local,Sales,High,8.5,True,False,False,322,85.32,Critical,True
+CVE-2026-10008,Command Injection in Network Management Agent (Component v1.9),AST-0003,srv-leg-003.corp.local,Legal,High,8.5,True,False,False,322,85.32,Critical,True
+CVE-2026-10008,Command Injection in Network Management Agent (Component v1.9),AST-0079,srv-hr-079.corp.local,HR,High,8.5,True,False,False,322,85.32,Critical,True
+CVE-2026-10270,Remote Code Execution in OpenSSH (Component v4.10),AST-0175,cld-fin-175.corp.local,Finance,High,10.0,True,True,False,101,85.27,Critical,True
+CVE-2026-10178,Command Injection in Network Management Agent (Component v8.6),AST-0035,net-sal-035.corp.local,Sales,Critical,8.6,True,False,False,30,85.22,Critical,True
+CVE-2026-10226,Deserialization Flaw in Java Microservice (Component v6.3),AST-0045,wks-mar-045.corp.local,Marketing,High,8.7,True,True,False,288,85.19,Critical,True
+CVE-2026-10226,Deserialization Flaw in Java Microservice (Component v6.3),AST-0073,wks-mar-073.corp.local,Marketing,High,8.7,True,True,False,288,85.19,Critical,True
+CVE-2026-10226,Deserialization Flaw in Java Microservice (Component v6.3),AST-0003,srv-leg-003.corp.local,Legal,High,8.7,True,True,False,288,85.19,Critical,True
+CVE-2026-10141,Privilege Escalation in Linux Kernel Netfilter (Component v7.1),AST-0169,net-leg-169.corp.local,Legal,Critical,8.4,True,True,False,57,85.16,Critical,True
+CVE-2026-10141,Privilege Escalation in Linux Kernel Netfilter (Component v7.1),AST-0136,net-mar-136.corp.local,Marketing,Critical,8.4,True,True,False,57,85.16,Critical,True
+CVE-2026-10296,Deserialization Flaw in Java Microservice (Component v3.6),AST-0067,net-it -067.corp.local,IT Ops,High,8.3,True,True,False,344,85.12,Critical,True
+CVE-2026-10296,Deserialization Flaw in Java Microservice (Component v3.6),AST-0065,db-mar-065.corp.local,Marketing,High,8.3,True,True,False,344,85.12,Critical,True
+CVE-2026-10056,Deserialization Flaw in Java Microservice (Component v2.5),AST-0185,srv-mar-185.corp.local,Marketing,High,8.3,True,True,False,344,85.12,Critical,True
+CVE-2026-10296,Deserialization Flaw in Java Microservice (Component v3.6),AST-0073,wks-mar-073.corp.local,Marketing,High,8.3,True,True,False,344,85.12,Critical,True
+CVE-2026-10056,Deserialization Flaw in Java Microservice (Component v2.5),AST-0028,srv-sal-028.corp.local,Sales,High,8.3,True,True,False,344,85.12,Critical,True
+CVE-2026-10240,Remote Code Execution in OpenSSH (Component v6.14),AST-0122,srv-hr-122.corp.local,HR,High,10.0,True,True,False,93,85.05,Critical,True
+CVE-2026-10240,Remote Code Execution in OpenSSH (Component v6.14),AST-0095,net-it -095.corp.local,IT Ops,High,10.0,True,True,False,93,85.05,Critical,True
+CVE-2026-10090,Remote Code Execution in OpenSSH (Component v2.5),AST-0129,srv-eng-129.corp.local,Engineering,Medium,10.0,True,True,True,357,84.78,Critical,False
+CVE-2026-10046,Deserialization Flaw in Java Microservice (Component v2.0),AST-0167,wks-sal-167.corp.local,Sales,High,9.0,True,True,True,229,84.77,Critical,False
+CVE-2026-10046,Deserialization Flaw in Java Microservice (Component v2.0),AST-0110,srv-exe-110.corp.local,Executive,High,9.0,True,True,True,229,84.77,Critical,False
+CVE-2026-10198,Command Injection in Network Management Agent (Component v6.6),AST-0073,wks-mar-073.corp.local,Marketing,High,9.1,True,False,False,214,84.76,Critical,True
+CVE-2026-10198,Command Injection in Network Management Agent (Component v6.6),AST-0137,srv-it -137.corp.local,IT Ops,High,9.1,True,False,False,214,84.76,Critical,True
+CVE-2026-10198,Command Injection in Network Management Agent (Component v6.6),AST-0167,wks-sal-167.corp.local,Sales,High,9.1,True,False,False,214,84.76,Critical,True
+CVE-2026-10241,Privilege Escalation in Linux Kernel Netfilter (Component v2.9),AST-0075,net-hr-075.corp.local,HR,Critical,7.7,True,True,True,144,84.75,Critical,False
+CVE-2026-10041,Privilege Escalation in Linux Kernel Netfilter (Component v8.4),AST-0147,net-exe-147.corp.local,Executive,High,8.5,True,True,True,301,84.75,Critical,False
+CVE-2026-10291,Privilege Escalation in Linux Kernel Netfilter (Component v5.9),AST-0111,db-sal-111.corp.local,Sales,Critical,7.7,True,True,True,138,84.58,Critical,False
+CVE-2026-10060,Remote Code Execution in OpenSSH (Component v8.12),AST-0038,wks-hr-038.corp.local,HR,High,9.7,True,True,False,118,84.53,Critical,True
+CVE-2026-10060,Remote Code Execution in OpenSSH (Component v8.12),AST-0081,net-leg-081.corp.local,Legal,High,9.7,True,True,False,118,84.53,Critical,True
+CVE-2026-10213,Authentication Bypass in VPN Gateway (Component v8.13),AST-0169,net-leg-169.corp.local,Legal,Critical,8.2,True,False,False,62,84.5,Critical,True
+CVE-2026-10213,Authentication Bypass in VPN Gateway (Component v8.13),AST-0059,net-fin-059.corp.local,Finance,Critical,8.2,True,False,False,62,84.5,Critical,True
+CVE-2026-10173,Authentication Bypass in VPN Gateway (Component v3.5),AST-0096,wks-mar-096.corp.local,Marketing,Medium,10.0,True,False,False,346,84.48,Critical,True
+CVE-2026-10173,Authentication Bypass in VPN Gateway (Component v3.5),AST-0119,srv-mar-119.corp.local,Marketing,Medium,10.0,True,False,False,346,84.48,Critical,True
+CVE-2026-10176,Deserialization Flaw in Java Microservice (Component v3.0),AST-0077,db-leg-077.corp.local,Legal,High,8.2,True,True,False,331,84.37,Critical,True
+CVE-2026-10292,SQL Injection in Enterprise Web Portal (Component v5.10),AST-0026,net-sal-026.corp.local,Sales,High,8.8,True,True,False,240,84.28,Critical,True
+CVE-2026-10062,SQL Injection in Enterprise Web Portal (Component v5.9),AST-0116,wks-sal-116.corp.local,Sales,High,8.0,True,True,False,347,84.01,Critical,True
+CVE-2026-10082,SQL Injection in Enterprise Web Portal (Component v2.1),AST-0005,wks-mar-005.corp.local,Marketing,High,8.2,True,True,False,318,84.01,Critical,True
+CVE-2026-10062,SQL Injection in Enterprise Web Portal (Component v5.9),AST-0054,srv-leg-054.corp.local,Legal,High,8.0,True,True,False,347,84.01,Critical,True
+CVE-2026-10272,SQL Injection in Enterprise Web Portal (Component v2.11),AST-0067,net-it -067.corp.local,IT Ops,High,8.6,True,True,False,248,83.69,Critical,True
+CVE-2026-10028,Command Injection in Network Management Agent (Component v7.3),AST-0089,wks-eng-089.corp.local,Engineering,Medium,9.7,True,False,False,358,83.61,Critical,True
+CVE-2026-10028,Command Injection in Network Management Agent (Component v7.3),AST-0041,srv-it -041.corp.local,IT Ops,Medium,9.7,True,False,False,358,83.61,Critical,True
+CVE-2026-10028,Command Injection in Network Management Agent (Component v7.3),AST-0188,cld-sal-188.corp.local,Sales,Medium,9.7,True,False,False,358,83.61,Critical,True
+CVE-2026-10081,Privilege Escalation in Linux Kernel Netfilter (Component v3.3),AST-0001,cld-exe-001.corp.local,Executive,Critical,6.9,True,True,True,214,83.46,Critical,False
+CVE-2026-10182,SQL Injection in Enterprise Web Portal (Component v8.0),AST-0028,srv-sal-028.corp.local,Sales,High,8.9,True,True,False,194,83.42,Critical,True
+CVE-2026-10018,Command Injection in Network Management Agent (Component v2.4),AST-0014,cld-leg-014.corp.local,Legal,High,9.4,True,False,False,119,83.36,Critical,True
+CVE-2026-10018,Command Injection in Network Management Agent (Component v2.4),AST-0061,db-hr-061.corp.local,HR,High,9.4,True,False,False,119,83.36,Critical,True
+CVE-2026-10018,Command Injection in Network Management Agent (Component v2.4),AST-0051,cld-hr-051.corp.local,HR,High,9.4,True,False,False,119,83.36,Critical,True
+CVE-2026-10012,SQL Injection in Enterprise Web Portal (Component v2.1),AST-0108,srv-exe-108.corp.local,Executive,Critical,7.9,True,True,False,64,83.35,Critical,True
+CVE-2026-10132,SQL Injection in Enterprise Web Portal (Component v4.10),AST-0133,cld-sal-133.corp.local,Sales,High,8.3,True,True,False,279,83.34,Critical,True
+CVE-2026-10170,Remote Code Execution in OpenSSH (Component v1.11),AST-0032,srv-fin-032.corp.local,Finance,Medium,10.0,True,True,False,301,83.25,Critical,True
+CVE-2026-10170,Remote Code Execution in OpenSSH (Component v1.11),AST-0193,srv-exe-193.corp.local,Executive,Medium,10.0,True,True,False,301,83.25,Critical,True
+CVE-2026-10170,Remote Code Execution in OpenSSH (Component v1.11),AST-0066,srv-fin-066.corp.local,Finance,Medium,10.0,True,True,False,301,83.25,Critical,True
+CVE-2026-10170,Remote Code Execution in OpenSSH (Component v1.11),AST-0027,cld-hr-027.corp.local,HR,Medium,10.0,True,True,False,301,83.25,Critical,True
+CVE-2026-10280,Remote Code Execution in OpenSSH (Component v4.10),AST-0073,wks-mar-073.corp.local,Marketing,High,9.7,True,True,True,67,83.14,Critical,False
+CVE-2026-10280,Remote Code Execution in OpenSSH (Component v4.10),AST-0045,wks-mar-045.corp.local,Marketing,High,9.7,True,True,True,67,83.14,Critical,False
+CVE-2026-10280,Remote Code Execution in OpenSSH (Component v4.10),AST-0079,srv-hr-079.corp.local,HR,High,9.7,True,True,True,67,83.14,Critical,False
+CVE-2026-10030,Remote Code Execution in OpenSSH (Component v8.11),AST-0013,cld-exe-013.corp.local,Executive,Medium,10.0,True,True,True,296,83.11,Critical,False
+CVE-2026-10030,Remote Code Execution in OpenSSH (Component v8.11),AST-0033,srv-fin-033.corp.local,Finance,Medium,10.0,True,True,True,296,83.11,Critical,False
+CVE-2026-10058,Command Injection in Network Management Agent (Component v5.8),AST-0105,srv-leg-105.corp.local,Legal,Medium,9.6,True,False,False,351,83.02,Critical,True
+CVE-2026-10116,Deserialization Flaw in Java Microservice (Component v8.2),AST-0170,net-fin-170.corp.local,Finance,High,8.5,True,True,False,237,82.99,Critical,True
+CVE-2026-10116,Deserialization Flaw in Java Microservice (Component v8.2),AST-0079,srv-hr-079.corp.local,HR,High,8.5,True,True,False,237,82.99,Critical,True
+CVE-2026-10201,Privilege Escalation in Linux Kernel Netfilter (Component v2.3),AST-0136,net-mar-136.corp.local,Marketing,Critical,7.6,True,True,False,94,82.98,Critical,True
+CVE-2026-10201,Privilege Escalation in Linux Kernel Netfilter (Component v2.3),AST-0108,srv-exe-108.corp.local,Executive,Critical,7.6,True,True,False,94,82.98,Critical,True
+CVE-2026-10202,SQL Injection in Enterprise Web Portal (Component v4.13),AST-0014,cld-leg-014.corp.local,Legal,High,8.6,True,True,False,215,82.79,Critical,True
+CVE-2026-10202,SQL Injection in Enterprise Web Portal (Component v4.13),AST-0092,cld-exe-092.corp.local,Executive,High,8.6,True,True,False,215,82.79,Critical,True
+CVE-2026-10202,SQL Injection in Enterprise Web Portal (Component v4.13),AST-0118,srv-sal-118.corp.local,Sales,High,8.6,True,True,False,215,82.79,Critical,True
+CVE-2026-10202,SQL Injection in Enterprise Web Portal (Component v4.13),AST-0019,db-eng-019.corp.local,Engineering,High,8.6,True,True,False,215,82.79,Critical,True
+CVE-2026-10183,Authentication Bypass in VPN Gateway (Component v4.12),AST-0076,cld-exe-076.corp.local,Executive,High,9.0,True,False,False,154,82.72,Critical,True
+CVE-2026-10002,SQL Injection in Enterprise Web Portal (Component v2.8),AST-0008,srv-exe-008.corp.local,Executive,High,8.0,True,True,False,297,82.64,Critical,True
+CVE-2026-10043,Authentication Bypass in VPN Gateway (Component v7.11),AST-0008,srv-exe-008.corp.local,Executive,High,8.8,True,False,False,178,82.58,Critical,True
+CVE-2026-10043,Authentication Bypass in VPN Gateway (Component v7.11),AST-0151,wks-mar-151.corp.local,Marketing,High,8.8,True,False,False,178,82.58,Critical,True
+CVE-2026-10150,Remote Code Execution in OpenSSH (Component v2.10),AST-0118,srv-sal-118.corp.local,Sales,High,9.2,True,True,False,118,82.53,Critical,True
+CVE-2026-10150,Remote Code Execution in OpenSSH (Component v2.10),AST-0065,db-mar-065.corp.local,Marketing,High,9.2,True,True,False,118,82.53,Critical,True
+CVE-2026-10098,Command Injection in Network Management Agent (Component v5.10),AST-0008,srv-exe-008.corp.local,Executive,High,9.1,True,False,False,129,82.43,Critical,True
+CVE-2026-10236,Deserialization Flaw in Java Microservice (Component v5.1),AST-0014,cld-leg-014.corp.local,Legal,High,9.4,True,True,True,81,82.32,Critical,False
+CVE-2026-10283,Authentication Bypass in VPN Gateway (Component v8.3),AST-0056,wks-fin-056.corp.local,Finance,Medium,9.7,True,False,False,306,82.18,Critical,True
+CVE-2026-10283,Authentication Bypass in VPN Gateway (Component v8.3),AST-0198,cld-eng-198.corp.local,Engineering,Medium,9.7,True,False,False,306,82.18,Critical,True
+CVE-2026-10283,Authentication Bypass in VPN Gateway (Component v8.3),AST-0013,cld-exe-013.corp.local,Executive,Medium,9.7,True,False,False,306,82.18,Critical,True
+CVE-2026-10283,Authentication Bypass in VPN Gateway (Component v8.3),AST-0062,wks-mar-062.corp.local,Marketing,Medium,9.7,True,False,False,306,82.18,Critical,True
+CVE-2026-10076,Deserialization Flaw in Java Microservice (Component v2.11),AST-0067,net-it -067.corp.local,IT Ops,High,7.9,True,True,False,292,82.1,Critical,True
+CVE-2026-10076,Deserialization Flaw in Java Microservice (Component v2.11),AST-0122,srv-hr-122.corp.local,HR,High,7.9,True,True,False,292,82.1,Critical,True
+CVE-2026-10293,Authentication Bypass in VPN Gateway (Component v7.4),AST-0158,wks-it -158.corp.local,IT Ops,High,9.6,True,False,False,43,82.08,Critical,True
+CVE-2026-10293,Authentication Bypass in VPN Gateway (Component v7.4),AST-0098,srv-hr-098.corp.local,HR,High,9.6,True,False,False,43,82.08,Critical,True
+CVE-2026-10293,Authentication Bypass in VPN Gateway (Component v7.4),AST-0133,cld-sal-133.corp.local,Sales,High,9.6,True,False,False,43,82.08,Critical,True
+CVE-2026-10293,Authentication Bypass in VPN Gateway (Component v7.4),AST-0131,db-sal-131.corp.local,Sales,High,9.6,True,False,False,43,82.08,Critical,True
+CVE-2026-10290,Remote Code Execution in OpenSSH (Component v4.12),AST-0129,srv-eng-129.corp.local,Engineering,Medium,9.5,True,True,True,331,82.07,Critical,False
+CVE-2026-10290,Remote Code Execution in OpenSSH (Component v4.12),AST-0105,srv-leg-105.corp.local,Legal,Medium,9.5,True,True,True,331,82.07,Critical,False
+CVE-2026-10196,Deserialization Flaw in Java Microservice (Component v7.6),AST-0011,wks-fin-011.corp.local,Finance,Medium,9.6,True,True,False,314,82.0,Critical,True
+CVE-2026-10196,Deserialization Flaw in Java Microservice (Component v7.6),AST-0123,wks-hr-123.corp.local,HR,Medium,9.6,True,True,False,314,82.0,Critical,True
+CVE-2026-10246,Deserialization Flaw in Java Microservice (Component v2.1),AST-0079,srv-hr-079.corp.local,HR,High,8.5,True,True,False,199,81.95,Critical,True
+CVE-2026-10156,Deserialization Flaw in Java Microservice (Component v2.14),AST-0030,cld-sal-030.corp.local,Sales,Medium,9.6,True,True,False,310,81.89,Critical,True
+CVE-2026-10193,Authentication Bypass in VPN Gateway (Component v6.3),AST-0051,cld-hr-051.corp.local,HR,High,9.4,True,False,False,65,81.88,Critical,True
+CVE-2026-10191,Privilege Escalation in Linux Kernel Netfilter (Component v4.14),AST-0026,net-sal-026.corp.local,Sales,High,7.7,True,True,False,311,81.82,Critical,True
+CVE-2026-10191,Privilege Escalation in Linux Kernel Netfilter (Component v4.14),AST-0067,net-it -067.corp.local,IT Ops,High,7.7,True,True,False,311,81.82,Critical,True
+CVE-2026-10163,Authentication Bypass in VPN Gateway (Component v8.1),AST-0032,srv-fin-032.corp.local,Finance,Medium,9.3,True,False,False,351,81.82,Critical,True
+CVE-2026-10152,SQL Injection in Enterprise Web Portal (Component v5.12),AST-0178,wks-leg-178.corp.local,Legal,Critical,7.7,True,True,True,35,81.76,Critical,False
+CVE-2026-10016,Deserialization Flaw in Java Microservice (Component v8.14),AST-0067,net-it -067.corp.local,IT Ops,High,8.0,True,True,True,259,81.6,Critical,False
+CVE-2026-10016,Deserialization Flaw in Java Microservice (Component v8.14),AST-0079,srv-hr-079.corp.local,HR,High,8.0,True,True,True,259,81.6,Critical,False
+CVE-2026-10023,Authentication Bypass in VPN Gateway (Component v2.2),AST-0138,cld-eng-138.corp.local,Engineering,Medium,9.4,True,False,False,328,81.59,Critical,True
+CVE-2026-10118,Command Injection in Network Management Agent (Component v3.5),AST-0004,wks-sal-004.corp.local,Sales,Medium,9.2,True,False,False,356,81.55,Critical,True
+CVE-2026-10250,Remote Code Execution in OpenSSH (Component v3.0),AST-0189,srv-mar-189.corp.local,Marketing,High,9.6,True,True,False,23,81.53,Critical,True
+CVE-2026-10011,Privilege Escalation in Linux Kernel Netfilter (Component v8.10),AST-0045,wks-mar-045.corp.local,Marketing,High,8.1,True,True,True,232,81.26,Critical,False
+CVE-2026-10011,Privilege Escalation in Linux Kernel Netfilter (Component v8.10),AST-0098,srv-hr-098.corp.local,HR,High,8.1,True,True,True,232,81.26,Critical,False
+CVE-2026-10011,Privilege Escalation in Linux Kernel Netfilter (Component v8.10),AST-0158,wks-it -158.corp.local,IT Ops,High,8.1,True,True,True,232,81.26,Critical,False
+CVE-2026-10011,Privilege Escalation in Linux Kernel Netfilter (Component v8.10),AST-0073,wks-mar-073.corp.local,Marketing,High,8.1,True,True,True,232,81.26,Critical,False
+CVE-2026-10162,SQL Injection in Enterprise Web Portal (Component v4.10),AST-0122,srv-hr-122.corp.local,HR,High,8.9,True,True,True,112,81.17,Critical,False
+CVE-2026-10162,SQL Injection in Enterprise Web Portal (Component v4.10),AST-0185,srv-mar-185.corp.local,Marketing,High,8.9,True,True,True,112,81.17,Critical,False
+CVE-2026-10220,Remote Code Execution in OpenSSH (Component v1.13),AST-0177,wks-eng-177.corp.local,Engineering,Medium,9.7,True,True,True,264,81.03,Critical,False
+CVE-2026-10231,Privilege Escalation in Linux Kernel Netfilter (Component v1.4),AST-0151,wks-mar-151.corp.local,Marketing,High,8.3,True,True,False,193,80.99,Critical,True
+CVE-2026-10133,Authentication Bypass in VPN Gateway (Component v4.10),AST-0032,srv-fin-032.corp.local,Finance,Medium,9.8,True,False,False,248,80.99,Critical,True
+CVE-2026-10133,Authentication Bypass in VPN Gateway (Component v4.10),AST-0088,wks-eng-088.corp.local,Engineering,Medium,9.8,True,False,False,248,80.99,Critical,True
+CVE-2026-10231,Privilege Escalation in Linux Kernel Netfilter (Component v1.4),AST-0053,srv-hr-053.corp.local,HR,High,8.3,True,True,False,193,80.99,Critical,True
+CVE-2026-10231,Privilege Escalation in Linux Kernel Netfilter (Component v1.4),AST-0118,srv-sal-118.corp.local,Sales,High,8.3,True,True,False,193,80.99,Critical,True
+CVE-2026-10221,Privilege Escalation in Linux Kernel Netfilter (Component v2.14),AST-0070,wks-mar-070.corp.local,Marketing,High,7.7,True,True,False,274,80.81,Critical,True
+CVE-2026-10221,Privilege Escalation in Linux Kernel Netfilter (Component v2.14),AST-0036,wks-exe-036.corp.local,Executive,High,7.7,True,True,False,274,80.81,Critical,True
+CVE-2026-10190,Remote Code Execution in OpenSSH (Component v5.14),AST-0017,wks-it -017.corp.local,IT Ops,Medium,10.0,True,True,True,210,80.75,Critical,False
+CVE-2026-10190,Remote Code Execution in OpenSSH (Component v5.14),AST-0041,srv-it -041.corp.local,IT Ops,Medium,10.0,True,True,True,210,80.75,Critical,False
+CVE-2026-10190,Remote Code Execution in OpenSSH (Component v5.14),AST-0176,srv-hr-176.corp.local,HR,Medium,10.0,True,True,True,210,80.75,Critical,False
+CVE-2026-10190,Remote Code Execution in OpenSSH (Component v5.14),AST-0195,wks-sal-195.corp.local,Sales,Medium,10.0,True,True,True,210,80.75,Critical,False
+CVE-2026-10022,SQL Injection in Enterprise Web Portal (Component v3.3),AST-0079,srv-hr-079.corp.local,HR,High,8.1,True,True,True,202,80.43,Critical,False
+CVE-2026-10242,SQL Injection in Enterprise Web Portal (Component v8.9),AST-0124,cld-it -124.corp.local,IT Ops,High,8.5,True,True,False,141,80.36,Critical,True
+CVE-2026-10242,SQL Injection in Enterprise Web Portal (Component v8.9),AST-0036,wks-exe-036.corp.local,Executive,High,8.5,True,True,False,141,80.36,Critical,True
+CVE-2026-10242,SQL Injection in Enterprise Web Portal (Component v8.9),AST-0067,net-it -067.corp.local,IT Ops,High,8.5,True,True,False,141,80.36,Critical,True
+CVE-2026-10248,Command Injection in Network Management Agent (Component v5.5),AST-0045,wks-mar-045.corp.local,Marketing,High,8.9,True,False,False,79,80.26,Critical,True
+CVE-2026-10230,Remote Code Execution in OpenSSH (Component v5.5),AST-0016,cld-exe-016.corp.local,Executive,High,9.3,True,True,False,19,80.22,Critical,True
+CVE-2026-10073,Authentication Bypass in VPN Gateway (Component v2.12),AST-0182,srv-hr-182.corp.local,HR,Medium,9.7,True,False,False,232,80.16,Critical,True
+CVE-2026-10073,Authentication Bypass in VPN Gateway (Component v2.12),AST-0040,wks-fin-040.corp.local,Finance,Medium,9.7,True,False,False,232,80.16,Critical,True
+CVE-2026-10142,SQL Injection in Enterprise Web Portal (Component v4.7),AST-0173,cld-it -173.corp.local,IT Ops,Medium,8.8,True,True,False,362,80.12,Critical,True
+CVE-2026-10142,SQL Injection in Enterprise Web Portal (Component v4.7),AST-0163,cld-it -163.corp.local,IT Ops,Medium,8.8,True,True,False,362,80.12,Critical,True
+CVE-2026-10266,Deserialization Flaw in Java Microservice (Component v7.12),AST-0177,wks-eng-177.corp.local,Engineering,Medium,9.3,True,True,True,287,80.06,Critical,False
+CVE-2026-10266,Deserialization Flaw in Java Microservice (Component v7.12),AST-0125,wks-it -125.corp.local,IT Ops,Medium,9.3,True,True,True,287,80.06,Critical,False
+CVE-2026-10266,Deserialization Flaw in Java Microservice (Component v7.12),AST-0117,wks-it -117.corp.local,IT Ops,Medium,9.3,True,True,True,287,80.06,Critical,False
+CVE-2026-10266,Deserialization Flaw in Java Microservice (Component v7.12),AST-0040,wks-fin-040.corp.local,Finance,Medium,9.3,True,True,True,287,80.06,Critical,False
+CVE-2026-10153,Authentication Bypass in VPN Gateway (Component v5.12),AST-0083,wks-eng-083.corp.local,Engineering,Medium,9.2,True,False,False,300,80.02,Critical,True
+CVE-2026-10153,Authentication Bypass in VPN Gateway (Component v5.12),AST-0007,cld-leg-007.corp.local,Legal,Medium,9.2,True,False,False,300,80.02,Critical,True
+CVE-2026-10153,Authentication Bypass in VPN Gateway (Component v5.12),AST-0182,srv-hr-182.corp.local,HR,Medium,9.2,True,False,False,300,80.02,Critical,True
+CVE-2026-10036,Deserialization Flaw in Java Microservice (Component v4.2),AST-0131,db-sal-131.corp.local,Sales,High,8.5,True,True,False,128,80.01,Critical,True
+CVE-2026-10036,Deserialization Flaw in Java Microservice (Component v4.2),AST-0122,srv-hr-122.corp.local,HR,High,8.5,True,True,False,128,80.01,Critical,True
+CVE-2026-10252,SQL Injection in Enterprise Web Portal (Component v3.14),AST-0008,srv-exe-008.corp.local,Executive,High,7.8,True,True,True,230,80.0,Critical,False
+CVE-2026-10252,SQL Injection in Enterprise Web Portal (Component v3.14),AST-0153,cld-leg-153.corp.local,Legal,High,7.8,True,True,True,230,80.0,Critical,False
+CVE-2026-10252,SQL Injection in Enterprise Web Portal (Component v3.14),AST-0158,wks-it -158.corp.local,IT Ops,High,7.8,True,True,True,230,80.0,Critical,False
+CVE-2026-10252,SQL Injection in Enterprise Web Portal (Component v3.14),AST-0065,db-mar-065.corp.local,Marketing,High,7.8,True,True,True,230,80.0,Critical,False
+CVE-2026-10181,Privilege Escalation in Linux Kernel Netfilter (Component v8.14),AST-0110,srv-exe-110.corp.local,Executive,High,8.3,True,True,False,154,79.92,High,True
+CVE-2026-10181,Privilege Escalation in Linux Kernel Netfilter (Component v8.14),AST-0021,cld-sal-021.corp.local,Sales,High,8.3,True,True,False,154,79.92,High,True
+CVE-2026-10181,Privilege Escalation in Linux Kernel Netfilter (Component v8.14),AST-0051,cld-hr-051.corp.local,HR,High,8.3,True,True,False,154,79.92,High,True
+CVE-2026-10001,Privilege Escalation in Linux Kernel Netfilter (Component v4.9),AST-0019,db-eng-019.corp.local,Engineering,High,8.1,True,True,True,181,79.86,High,False
+CVE-2026-10001,Privilege Escalation in Linux Kernel Netfilter (Component v4.9),AST-0067,net-it -067.corp.local,IT Ops,High,8.1,True,True,True,181,79.86,High,False
+CVE-2026-10001,Privilege Escalation in Linux Kernel Netfilter (Component v4.9),AST-0185,srv-mar-185.corp.local,Marketing,High,8.1,True,True,True,181,79.86,High,False
+CVE-2026-10001,Privilege Escalation in Linux Kernel Netfilter (Component v4.9),AST-0053,srv-hr-053.corp.local,HR,High,8.1,True,True,True,181,79.86,High,False
+CVE-2026-10161,Privilege Escalation in Linux Kernel Netfilter (Component v6.5),AST-0046,db-fin-046.corp.local,Finance,Critical,7.4,True,True,False,5,79.74,High,True
+CVE-2026-10003,Authentication Bypass in VPN Gateway (Component v2.7),AST-0018,srv-hr-018.corp.local,HR,Medium,9.7,True,False,False,214,79.66,High,True
+CVE-2026-10003,Authentication Bypass in VPN Gateway (Component v2.7),AST-0142,wks-sal-142.corp.local,Sales,Medium,9.7,True,False,False,214,79.66,High,True
+CVE-2026-10206,Deserialization Flaw in Java Microservice (Component v4.8),AST-0027,cld-hr-027.corp.local,HR,Medium,8.8,True,True,False,345,79.65,High,True
+CVE-2026-10206,Deserialization Flaw in Java Microservice (Component v4.8),AST-0017,wks-it -017.corp.local,IT Ops,Medium,8.8,True,True,False,345,79.65,High,True
+CVE-2026-10166,Deserialization Flaw in Java Microservice (Component v3.3),AST-0091,net-leg-091.corp.local,Legal,High,8.9,True,True,False,55,79.61,High,True
+CVE-2026-10251,Privilege Escalation in Linux Kernel Netfilter (Component v2.7),AST-0012,db-sal-012.corp.local,Sales,High,8.6,True,True,False,96,79.53,High,True
+CVE-2026-10251,Privilege Escalation in Linux Kernel Netfilter (Component v2.7),AST-0137,srv-it -137.corp.local,IT Ops,High,8.6,True,True,False,96,79.53,High,True
+CVE-2026-10151,Privilege Escalation in Linux Kernel Netfilter (Component v3.8),AST-0163,cld-it -163.corp.local,IT Ops,Medium,8.8,True,True,False,340,79.52,High,True
+CVE-2026-10088,Command Injection in Network Management Agent (Component v2.4),AST-0003,srv-leg-003.corp.local,Legal,High,9.2,True,False,False,7,79.49,High,True
+CVE-2026-10032,SQL Injection in Enterprise Web Portal (Component v8.13),AST-0030,cld-sal-030.corp.local,Sales,Medium,8.8,True,True,False,337,79.43,High,True
+CVE-2026-10032,SQL Injection in Enterprise Web Portal (Component v8.13),AST-0188,cld-sal-188.corp.local,Sales,Medium,8.8,True,True,False,337,79.43,High,True
+CVE-2026-10271,Privilege Escalation in Linux Kernel Netfilter (Component v2.2),AST-0061,db-hr-061.corp.local,HR,High,7.6,True,True,False,238,79.42,High,True
+CVE-2026-10271,Privilege Escalation in Linux Kernel Netfilter (Component v2.2),AST-0045,wks-mar-045.corp.local,Marketing,High,7.6,True,True,False,238,79.42,High,True
+CVE-2026-10271,Privilege Escalation in Linux Kernel Netfilter (Component v2.2),AST-0081,net-leg-081.corp.local,Legal,High,7.6,True,True,False,238,79.42,High,True
+CVE-2026-10271,Privilege Escalation in Linux Kernel Netfilter (Component v2.2),AST-0116,wks-sal-116.corp.local,Sales,High,7.6,True,True,False,238,79.42,High,True
+CVE-2026-10232,SQL Injection in Enterprise Web Portal (Component v2.10),AST-0045,wks-mar-045.corp.local,Marketing,High,8.9,True,True,False,41,79.22,High,False
+CVE-2026-10232,SQL Injection in Enterprise Web Portal (Component v2.10),AST-0170,net-fin-170.corp.local,Finance,High,8.9,True,True,False,41,79.22,High,True
+CVE-2026-10071,Privilege Escalation in Linux Kernel Netfilter (Component v1.3),AST-0002,srv-it -002.corp.local,IT Ops,Critical,7.2,True,True,False,11,79.1,High,True
+CVE-2026-10071,Privilege Escalation in Linux Kernel Netfilter (Component v1.3),AST-0112,wks-eng-112.corp.local,Engineering,Critical,7.2,True,True,False,11,79.1,High,True
+CVE-2026-10071,Privilege Escalation in Linux Kernel Netfilter (Component v1.3),AST-0186,srv-hr-186.corp.local,HR,Critical,7.2,True,True,False,11,79.1,High,False
+CVE-2026-10276,Deserialization Flaw in Java Microservice (Component v7.1),AST-0023,srv-mar-023.corp.local,Marketing,Medium,8.9,True,True,True,307,79.01,High,False
+CVE-2026-10148,Command Injection in Network Management Agent (Component v2.14),AST-0018,srv-hr-018.corp.local,HR,Medium,9.4,True,False,False,233,78.98,High,True
+CVE-2026-10072,SQL Injection in Enterprise Web Portal (Component v2.10),AST-0083,wks-eng-083.corp.local,Engineering,Medium,8.9,True,True,False,304,78.93,High,True
+CVE-2026-10223,Authentication Bypass in VPN Gateway (Component v2.4),AST-0176,srv-hr-176.corp.local,HR,Medium,9.9,True,False,False,156,78.87,High,True
+CVE-2026-10096,Deserialization Flaw in Java Microservice (Component v5.2),AST-0021,cld-sal-021.corp.local,Sales,High,8.7,True,True,False,56,78.83,High,True
+CVE-2026-10096,Deserialization Flaw in Java Microservice (Component v5.2),AST-0133,cld-sal-133.corp.local,Sales,High,8.7,True,True,False,56,78.83,High,True
+CVE-2026-10172,SQL Injection in Enterprise Web Portal (Component v7.3),AST-0023,srv-mar-023.corp.local,Marketing,Medium,9.7,True,True,True,181,78.76,High,False
+CVE-2026-10263,Authentication Bypass in VPN Gateway (Component v7.11),AST-0120,wks-leg-120.corp.local,Legal,Medium,9.5,True,False,False,207,78.67,High,True
+CVE-2026-10263,Authentication Bypass in VPN Gateway (Component v7.11),AST-0071,srv-sal-071.corp.local,Sales,Medium,9.5,True,False,False,207,78.67,High,True
+CVE-2026-10300,Remote Code Execution in OpenSSH (Component v8.0),AST-0088,wks-eng-088.corp.local,Engineering,Medium,10.0,True,True,True,133,78.64,High,False
+CVE-2026-10210,Remote Code Execution in OpenSSH (Component v8.2),AST-0177,wks-eng-177.corp.local,Engineering,Medium,10.0,True,True,True,132,78.62,High,False
+CVE-2026-10238,Command Injection in Network Management Agent (Component v6.0),AST-0163,cld-it -163.corp.local,IT Ops,Medium,8.9,True,False,False,291,78.57,High,True
+CVE-2026-10136,Deserialization Flaw in Java Microservice (Component v2.13),AST-0012,db-sal-012.corp.local,Sales,High,8.8,True,True,True,30,78.52,High,False
+CVE-2026-10101,Privilege Escalation in Linux Kernel Netfilter (Component v8.1),AST-0102,net-eng-102.corp.local,Engineering,High,6.8,True,True,False,319,78.44,High,True
+CVE-2026-10258,Command Injection in Network Management Agent (Component v5.5),AST-0083,wks-eng-083.corp.local,Engineering,Medium,9.1,True,False,False,255,78.39,High,True
+CVE-2026-10123,Authentication Bypass in VPN Gateway (Component v6.1),AST-0056,wks-fin-056.corp.local,Finance,Medium,8.8,True,False,False,293,78.23,High,True
+CVE-2026-10095,Buffer Overflow in TLS Library (Component v1.11),AST-0026,net-sal-026.corp.local,Sales,High,8.5,True,True,False,62,78.2,High,True
+CVE-2026-10013,Authentication Bypass in VPN Gateway (Component v5.5),AST-0198,cld-eng-198.corp.local,Engineering,Medium,8.7,True,False,False,304,78.13,High,True
+CVE-2026-10013,Authentication Bypass in VPN Gateway (Component v5.5),AST-0089,wks-eng-089.corp.local,Engineering,Medium,8.7,True,False,False,304,78.13,High,True
+CVE-2026-10013,Authentication Bypass in VPN Gateway (Component v5.5),AST-0013,cld-exe-013.corp.local,Executive,Medium,8.7,True,False,False,304,78.13,High,True
+CVE-2026-10091,Privilege Escalation in Linux Kernel Netfilter (Component v5.4),AST-0038,wks-hr-038.corp.local,HR,High,8.8,True,True,False,15,78.11,High,True
+CVE-2026-10262,SQL Injection in Enterprise Web Portal (Component v6.1),AST-0070,wks-mar-070.corp.local,Marketing,High,8.0,True,True,True,130,78.06,High,False
+CVE-2026-10130,Remote Code Execution in OpenSSH (Component v7.9),AST-0088,wks-eng-088.corp.local,Engineering,Medium,9.8,True,True,False,139,78.01,High,True
+CVE-2026-10158,Command Injection in Network Management Agent (Component v7.9),AST-0083,wks-eng-083.corp.local,Engineering,Medium,9.5,True,False,False,182,77.99,High,True
+CVE-2026-10158,Command Injection in Network Management Agent (Component v7.9),AST-0007,cld-leg-007.corp.local,Legal,Medium,9.5,True,False,False,182,77.99,High,True
+CVE-2026-10110,Remote Code Execution in OpenSSH (Component v5.8),AST-0163,cld-it -163.corp.local,IT Ops,Medium,9.9,True,True,False,122,77.94,High,True
+CVE-2026-10070,Remote Code Execution in OpenSSH (Component v7.7),AST-0120,wks-leg-120.corp.local,Legal,Medium,10.0,True,True,False,106,77.9,High,True
+CVE-2026-10033,Authentication Bypass in VPN Gateway (Component v3.0),AST-0180,wks-hr-180.corp.local,HR,Medium,10.0,True,False,False,105,77.88,High,True
+CVE-2026-10033,Authentication Bypass in VPN Gateway (Component v3.0),AST-0063,wks-mar-063.corp.local,Marketing,Medium,10.0,True,False,False,105,77.88,High,True
+CVE-2026-10008,Command Injection in Network Management Agent (Component v1.9),AST-0007,cld-leg-007.corp.local,Legal,Medium,8.5,True,False,False,322,77.82,High,True
+CVE-2026-10270,Remote Code Execution in OpenSSH (Component v4.10),AST-0023,srv-mar-023.corp.local,Marketing,Medium,10.0,True,True,False,101,77.77,High,True
+CVE-2026-10270,Remote Code Execution in OpenSSH (Component v4.10),AST-0041,srv-it -041.corp.local,IT Ops,Medium,10.0,True,True,False,101,77.77,High,True
+CVE-2026-10270,Remote Code Execution in OpenSSH (Component v4.10),AST-0049,srv-eng-049.corp.local,Engineering,Medium,10.0,True,True,False,101,77.77,High,True
+CVE-2026-10031,Privilege Escalation in Linux Kernel Netfilter (Component v3.12),AST-0185,srv-mar-185.corp.local,Marketing,High,8.3,True,True,True,75,77.75,High,False
+CVE-2026-10178,Command Injection in Network Management Agent (Component v8.6),AST-0038,wks-hr-038.corp.local,HR,High,8.6,True,False,False,30,77.72,High,True
+CVE-2026-10178,Command Injection in Network Management Agent (Component v8.6),AST-0021,cld-sal-021.corp.local,Sales,High,8.6,True,False,False,30,77.72,High,False
+CVE-2026-10178,Command Injection in Network Management Agent (Component v8.6),AST-0122,srv-hr-122.corp.local,HR,High,8.6,True,False,False,30,77.72,High,True
+CVE-2026-10226,Deserialization Flaw in Java Microservice (Component v6.3),AST-0138,cld-eng-138.corp.local,Engineering,Medium,8.7,True,True,False,288,77.69,High,True
+CVE-2026-10141,Privilege Escalation in Linux Kernel Netfilter (Component v7.1),AST-0200,srv-exe-200.corp.local,Executive,High,8.4,True,True,False,57,77.66,High,True
+CVE-2026-10141,Privilege Escalation in Linux Kernel Netfilter (Component v7.1),AST-0137,srv-it -137.corp.local,IT Ops,High,8.4,True,True,False,57,77.66,High,True
+CVE-2026-10296,Deserialization Flaw in Java Microservice (Component v3.6),AST-0089,wks-eng-089.corp.local,Engineering,Medium,8.3,True,True,False,344,77.62,High,True
+CVE-2026-10240,Remote Code Execution in OpenSSH (Component v6.14),AST-0010,srv-exe-010.corp.local,Executive,Medium,10.0,True,True,False,93,77.55,High,True
+CVE-2026-10240,Remote Code Execution in OpenSSH (Component v6.14),AST-0062,wks-mar-062.corp.local,Marketing,Medium,10.0,True,True,False,93,77.55,High,True
+CVE-2026-10128,Command Injection in Network Management Agent (Component v3.7),AST-0089,wks-eng-089.corp.local,Engineering,Medium,9.7,True,False,False,135,77.5,High,True
+CVE-2026-10128,Command Injection in Network Management Agent (Component v3.7),AST-0173,cld-it -173.corp.local,IT Ops,Medium,9.7,True,False,False,135,77.5,High,True
+CVE-2026-10122,SQL Injection in Enterprise Web Portal (Component v5.2),AST-0196,wks-fin-196.corp.local,Finance,Medium,8.4,True,True,False,321,77.39,High,True
+CVE-2026-10216,Deserialization Flaw in Java Microservice (Component v5.0),AST-0034,wks-sal-034.corp.local,Sales,Medium,8.9,True,True,True,247,77.37,High,False
+CVE-2026-10216,Deserialization Flaw in Java Microservice (Component v5.0),AST-0097,wks-exe-097.corp.local,Executive,Medium,8.9,True,True,True,247,77.37,High,False
+CVE-2026-10046,Deserialization Flaw in Java Microservice (Component v2.0),AST-0071,srv-sal-071.corp.local,Sales,Medium,9.0,True,True,True,229,77.27,High,False
+CVE-2026-10046,Deserialization Flaw in Java Microservice (Component v2.0),AST-0182,srv-hr-182.corp.local,HR,Medium,9.0,True,True,True,229,77.27,High,False
+CVE-2026-10198,Command Injection in Network Management Agent (Component v6.6),AST-0049,srv-eng-049.corp.local,Engineering,Medium,9.1,True,False,False,214,77.26,High,True
+CVE-2026-10041,Privilege Escalation in Linux Kernel Netfilter (Component v8.4),AST-0090,cld-mar-090.corp.local,Marketing,Medium,8.5,True,True,True,301,77.25,High,False
+CVE-2026-10041,Privilege Escalation in Linux Kernel Netfilter (Component v8.4),AST-0138,cld-eng-138.corp.local,Engineering,Medium,8.5,True,True,True,301,77.25,High,False
+CVE-2026-10241,Privilege Escalation in Linux Kernel Netfilter (Component v2.9),AST-0160,cld-leg-160.corp.local,Legal,High,7.7,True,True,True,144,77.25,High,False
+CVE-2026-10051,Privilege Escalation in Linux Kernel Netfilter (Component v4.1),AST-0144,wks-it -144.corp.local,IT Ops,High,7.7,True,True,False,143,77.22,High,True
+CVE-2026-10291,Privilege Escalation in Linux Kernel Netfilter (Component v5.9),AST-0036,wks-exe-036.corp.local,Executive,High,7.7,True,True,True,138,77.08,High,False
+CVE-2026-10291,Privilege Escalation in Linux Kernel Netfilter (Component v5.9),AST-0147,net-exe-147.corp.local,Executive,High,7.7,True,True,True,138,77.08,High,False
+CVE-2026-10060,Remote Code Execution in OpenSSH (Component v8.12),AST-0078,wks-eng-078.corp.local,Engineering,Medium,9.7,True,True,False,118,77.03,High,True
+CVE-2026-10121,Privilege Escalation in Linux Kernel Netfilter (Component v1.5),AST-0153,cld-leg-153.corp.local,Legal,High,7.9,True,True,False,105,76.98,High,True
+CVE-2026-10176,Deserialization Flaw in Java Microservice (Component v3.0),AST-0030,cld-sal-030.corp.local,Sales,Medium,8.2,True,True,False,331,76.87,High,True
+CVE-2026-10113,Authentication Bypass in VPN Gateway (Component v7.5),AST-0181,wks-mar-181.corp.local,Marketing,Low,9.8,True,False,False,363,76.65,High,True
+CVE-2026-10138,Command Injection in Network Management Agent (Component v8.2),AST-0056,wks-fin-056.corp.local,Finance,Medium,8.2,True,False,False,322,76.62,High,True
+CVE-2026-10286,Deserialization Flaw in Java Microservice (Component v4.0),AST-0066,srv-fin-066.corp.local,Finance,Medium,8.0,True,True,False,351,76.62,High,True
+CVE-2026-10286,Deserialization Flaw in Java Microservice (Component v4.0),AST-0142,wks-sal-142.corp.local,Sales,Medium,8.0,True,True,False,351,76.62,High,True
+CVE-2026-10138,Command Injection in Network Management Agent (Component v8.2),AST-0195,wks-sal-195.corp.local,Sales,Medium,8.2,True,False,False,322,76.62,High,True
+CVE-2026-10138,Command Injection in Network Management Agent (Component v8.2),AST-0180,wks-hr-180.corp.local,HR,Medium,8.2,True,False,False,322,76.62,High,True
+CVE-2026-10062,SQL Injection in Enterprise Web Portal (Component v5.9),AST-0195,wks-sal-195.corp.local,Sales,Medium,8.0,True,True,False,347,76.51,High,True
+CVE-2026-10062,SQL Injection in Enterprise Web Portal (Component v5.9),AST-0018,srv-hr-018.corp.local,HR,Medium,8.0,True,True,False,347,76.51,High,True
+CVE-2026-10082,SQL Injection in Enterprise Web Portal (Component v2.1),AST-0105,srv-leg-105.corp.local,Legal,Medium,8.2,True,True,False,318,76.51,High,True
+CVE-2026-10026,Deserialization Flaw in Java Microservice (Component v2.10),AST-0023,srv-mar-023.corp.local,Marketing,Medium,8.8,True,True,False,228,76.45,High,True
+CVE-2026-10026,Deserialization Flaw in Java Microservice (Component v2.10),AST-0007,cld-leg-007.corp.local,Legal,Medium,8.8,True,True,False,228,76.45,High,True
+CVE-2026-10272,SQL Injection in Enterprise Web Portal (Component v2.11),AST-0163,cld-it -163.corp.local,IT Ops,Medium,8.6,True,True,False,248,76.19,High,True
+CVE-2026-10052,SQL Injection in Enterprise Web Portal (Component v5.6),AST-0062,wks-mar-062.corp.local,Marketing,Medium,7.8,True,True,False,355,75.93,High,True
+CVE-2026-10052,SQL Injection in Enterprise Web Portal (Component v5.6),AST-0119,srv-mar-119.corp.local,Marketing,Medium,7.8,True,True,False,355,75.93,High,True
+CVE-2026-10182,SQL Injection in Enterprise Web Portal (Component v8.0),AST-0056,wks-fin-056.corp.local,Finance,Medium,8.9,True,True,False,194,75.92,High,True
+CVE-2026-10012,SQL Injection in Enterprise Web Portal (Component v2.1),AST-0026,net-sal-026.corp.local,Sales,High,7.9,True,True,False,64,75.85,High,True
+CVE-2026-10012,SQL Injection in Enterprise Web Portal (Component v2.1),AST-0154,net-eng-154.corp.local,Engineering,High,7.9,True,True,False,64,75.85,High,True
+CVE-2026-10132,SQL Injection in Enterprise Web Portal (Component v4.10),AST-0004,wks-sal-004.corp.local,Sales,Medium,8.3,True,True,False,279,75.84,High,True
+CVE-2026-10132,SQL Injection in Enterprise Web Portal (Component v4.10),AST-0117,wks-it -117.corp.local,IT Ops,Medium,8.3,True,True,False,279,75.84,High,True
+CVE-2026-10170,Remote Code Execution in OpenSSH (Component v1.11),AST-0015,wks-it -015.corp.local,IT Ops,Low,10.0,True,True,False,301,75.75,High,True
+CVE-2026-10120,Remote Code Execution in OpenSSH (Component v4.1),AST-0063,wks-mar-063.corp.local,Marketing,Medium,10.0,True,True,False,26,75.71,High,True
+CVE-2026-10120,Remote Code Execution in OpenSSH (Component v4.1),AST-0041,srv-it -041.corp.local,IT Ops,Medium,10.0,True,True,False,26,75.71,High,True
+CVE-2026-10120,Remote Code Execution in OpenSSH (Component v4.1),AST-0188,cld-sal-188.corp.local,Sales,Medium,10.0,True,True,False,26,75.71,High,True
+CVE-2026-10058,Command Injection in Network Management Agent (Component v5.8),AST-0113,srv-eng-113.corp.local,Engineering,Low,9.6,True,False,False,351,75.52,High,True
+CVE-2026-10116,Deserialization Flaw in Java Microservice (Component v8.2),AST-0198,cld-eng-198.corp.local,Engineering,Medium,8.5,True,True,False,237,75.49,High,True
+CVE-2026-10083,Authentication Bypass in VPN Gateway (Component v8.6),AST-0013,cld-exe-013.corp.local,Executive,Medium,9.2,True,False,False,132,75.42,High,True
+CVE-2026-10083,Authentication Bypass in VPN Gateway (Component v8.6),AST-0163,cld-it -163.corp.local,IT Ops,Medium,9.2,True,False,False,132,75.42,High,False
+CVE-2026-10083,Authentication Bypass in VPN Gateway (Component v8.6),AST-0083,wks-eng-083.corp.local,Engineering,Medium,9.2,True,False,False,132,75.42,High,True
+CVE-2026-10083,Authentication Bypass in VPN Gateway (Component v8.6),AST-0129,srv-eng-129.corp.local,Engineering,Medium,9.2,True,False,False,132,75.42,High,True
+CVE-2026-10106,Deserialization Flaw in Java Microservice (Component v7.4),AST-0039,srv-hr-039.corp.local,HR,Medium,8.6,True,True,True,218,75.37,High,False
+CVE-2026-10143,Authentication Bypass in VPN Gateway (Component v7.13),AST-0105,srv-leg-105.corp.local,Legal,Medium,10.0,True,False,False,12,75.33,High,True
+CVE-2026-10183,Authentication Bypass in VPN Gateway (Component v4.12),AST-0010,srv-exe-010.corp.local,Executive,Medium,9.0,True,False,False,154,75.22,High,True
+CVE-2026-10183,Authentication Bypass in VPN Gateway (Component v4.12),AST-0195,wks-sal-195.corp.local,Sales,Medium,9.0,True,False,False,154,75.22,High,True
+CVE-2026-10183,Authentication Bypass in VPN Gateway (Component v4.12),AST-0123,wks-hr-123.corp.local,HR,Medium,9.0,True,False,False,154,75.22,High,True
+CVE-2026-10183,Authentication Bypass in VPN Gateway (Component v4.12),AST-0198,cld-eng-198.corp.local,Engineering,Medium,9.0,True,False,False,154,75.22,High,True
+CVE-2026-10183,Authentication Bypass in VPN Gateway (Component v4.12),AST-0117,wks-it -117.corp.local,IT Ops,Medium,9.0,True,False,False,154,75.22,High,True
+CVE-2026-10002,SQL Injection in Enterprise Web Portal (Component v2.8),AST-0176,srv-hr-176.corp.local,HR,Medium,8.0,True,True,False,297,75.14,High,True
+CVE-2026-10043,Authentication Bypass in VPN Gateway (Component v7.11),AST-0193,srv-exe-193.corp.local,Executive,Medium,8.8,True,False,False,178,75.08,High,True
+CVE-2026-10150,Remote Code Execution in OpenSSH (Component v2.10),AST-0142,wks-sal-142.corp.local,Sales,Medium,9.2,True,True,False,118,75.03,High,True
+CVE-2026-10098,Command Injection in Network Management Agent (Component v5.10),AST-0121,wks-leg-121.corp.local,Legal,Medium,9.1,True,False,False,129,74.93,High,True
+CVE-2026-10298,Command Injection in Network Management Agent (Component v3.0),AST-0047,cld-hr-047.corp.local,HR,Medium,9.2,True,False,False,111,74.84,High,True
+CVE-2026-10236,Deserialization Flaw in Java Microservice (Component v5.1),AST-0049,srv-eng-049.corp.local,Engineering,Medium,9.4,True,True,True,81,74.82,High,False
+CVE-2026-10103,Authentication Bypass in VPN Gateway (Component v6.10),AST-0015,wks-it -015.corp.local,IT Ops,Low,10.0,True,False,False,266,74.79,High,True
+CVE-2026-10103,Authentication Bypass in VPN Gateway (Component v6.10),AST-0068,srv-it -068.corp.local,IT Ops,Low,10.0,True,False,False,266,74.79,High,True
+CVE-2026-10103,Authentication Bypass in VPN Gateway (Component v6.10),AST-0149,wks-fin-149.corp.local,Finance,Low,10.0,True,False,False,266,74.79,High,True
+CVE-2026-10103,Authentication Bypass in VPN Gateway (Component v6.10),AST-0107,wks-mar-107.corp.local,Marketing,Low,10.0,True,False,False,266,74.79,High,True
+CVE-2026-10283,Authentication Bypass in VPN Gateway (Component v8.3),AST-0043,wks-fin-043.corp.local,Finance,Low,9.7,True,False,False,306,74.68,High,True
+CVE-2026-10293,Authentication Bypass in VPN Gateway (Component v7.4),AST-0032,srv-fin-032.corp.local,Finance,Medium,9.6,True,False,False,43,74.58,High,True
+CVE-2026-10293,Authentication Bypass in VPN Gateway (Component v7.4),AST-0034,wks-sal-034.corp.local,Sales,Medium,9.6,True,False,False,43,74.58,High,True
+CVE-2026-10196,Deserialization Flaw in Java Microservice (Component v7.6),AST-0050,wks-exe-050.corp.local,Executive,Low,9.6,True,True,False,314,74.5,High,True
+CVE-2026-10246,Deserialization Flaw in Java Microservice (Component v2.1),AST-0173,cld-it -173.corp.local,IT Ops,Medium,8.5,True,True,False,199,74.45,High,True
+CVE-2026-10246,Deserialization Flaw in Java Microservice (Component v2.1),AST-0017,wks-it -017.corp.local,IT Ops,Medium,8.5,True,True,False,199,74.45,High,True
+CVE-2026-10156,Deserialization Flaw in Java Microservice (Component v2.14),AST-0114,cld-sal-114.corp.local,Sales,Low,9.6,True,True,False,310,74.39,High,True
+CVE-2026-10156,Deserialization Flaw in Java Microservice (Component v2.14),AST-0029,wks-leg-029.corp.local,Legal,Low,9.6,True,True,False,310,74.39,High,True
+CVE-2026-10156,Deserialization Flaw in Java Microservice (Component v2.14),AST-0031,wks-eng-031.corp.local,Engineering,Low,9.6,True,True,False,310,74.39,High,True
+CVE-2026-10261,Privilege Escalation in Linux Kernel Netfilter (Component v1.5),AST-0066,srv-fin-066.corp.local,Finance,Medium,7.8,True,True,False,297,74.34,High,True
+CVE-2026-10261,Privilege Escalation in Linux Kernel Netfilter (Component v1.5),AST-0034,wks-sal-034.corp.local,Sales,Medium,7.8,True,True,False,297,74.34,High,True
+CVE-2026-10152,SQL Injection in Enterprise Web Portal (Component v5.12),AST-0042,wks-it -042.corp.local,IT Ops,High,7.7,True,True,True,35,74.26,High,False
+CVE-2026-10016,Deserialization Flaw in Java Microservice (Component v8.14),AST-0047,cld-hr-047.corp.local,HR,Medium,8.0,True,True,True,259,74.1,High,False
+CVE-2026-10023,Authentication Bypass in VPN Gateway (Component v2.2),AST-0134,wks-mar-134.corp.local,Marketing,Low,9.4,True,False,False,328,74.09,High,True
+CVE-2026-10118,Command Injection in Network Management Agent (Component v3.5),AST-0162,wks-fin-162.corp.local,Finance,Low,9.2,True,False,False,356,74.05,High,True
+CVE-2026-10011,Privilege Escalation in Linux Kernel Netfilter (Component v8.10),AST-0195,wks-sal-195.corp.local,Sales,Medium,8.1,True,True,True,232,73.76,High,False
+CVE-2026-10011,Privilege Escalation in Linux Kernel Netfilter (Component v8.10),AST-0020,wks-sal-020.corp.local,Sales,Medium,8.1,True,True,True,232,73.76,High,False
+CVE-2026-10011,Privilege Escalation in Linux Kernel Netfilter (Component v8.10),AST-0089,wks-eng-089.corp.local,Engineering,Medium,8.1,True,True,True,232,73.76,High,False
+CVE-2026-10086,Deserialization Flaw in Java Microservice (Component v7.12),AST-0127,wks-hr-127.corp.local,HR,Low,9.3,True,True,False,330,73.74,High,True
+CVE-2026-10086,Deserialization Flaw in Java Microservice (Component v7.12),AST-0134,wks-mar-134.corp.local,Marketing,Low,9.3,True,True,False,330,73.74,High,True
+CVE-2026-10133,Authentication Bypass in VPN Gateway (Component v4.10),AST-0060,wks-exe-060.corp.local,Executive,Low,9.8,True,False,False,248,73.49,High,True
+CVE-2026-10222,SQL Injection in Enterprise Web Portal (Component v2.5),AST-0089,wks-eng-089.corp.local,Engineering,Medium,8.3,True,True,False,193,73.49,High,True
+CVE-2026-10222,SQL Injection in Enterprise Web Portal (Component v2.5),AST-0188,cld-sal-188.corp.local,Sales,Medium,8.3,True,True,False,193,73.49,High,True
+CVE-2026-10273,Authentication Bypass in VPN Gateway (Component v3.3),AST-0090,cld-mar-090.corp.local,Marketing,Medium,9.3,True,False,False,45,73.43,High,True
+CVE-2026-10200,Remote Code Execution in OpenSSH (Component v4.10),AST-0190,wks-fin-190.corp.local,Finance,Low,9.7,True,True,True,258,73.37,High,False
+CVE-2026-10080,Remote Code Execution in OpenSSH (Component v4.8),AST-0057,wks-mar-057.corp.local,Marketing,Low,9.9,True,True,True,227,73.32,High,False
+CVE-2026-10221,Privilege Escalation in Linux Kernel Netfilter (Component v2.14),AST-0041,srv-it -041.corp.local,IT Ops,Medium,7.7,True,True,False,274,73.31,High,True
+CVE-2026-10221,Privilege Escalation in Linux Kernel Netfilter (Component v2.14),AST-0196,wks-fin-196.corp.local,Finance,Medium,7.7,True,True,False,274,73.31,High,True
+CVE-2026-10221,Privilege Escalation in Linux Kernel Netfilter (Component v2.14),AST-0096,wks-mar-096.corp.local,Marketing,Medium,7.7,True,True,False,274,73.31,High,True
+CVE-2026-10212,SQL Injection in Enterprise Web Portal (Component v1.13),AST-0128,wks-eng-128.corp.local,Engineering,Low,9.0,True,True,False,351,73.12,High,True
+CVE-2026-10208,Command Injection in Network Management Agent (Component v2.3),AST-0128,wks-eng-128.corp.local,Engineering,Low,9.8,True,False,False,231,73.03,High,True
+CVE-2026-10211,Privilege Escalation in Linux Kernel Netfilter (Component v1.1),AST-0192,net-eng-192.corp.local,Engineering,High,7.5,True,True,False,15,72.91,High,True
+CVE-2026-10211,Privilege Escalation in Linux Kernel Netfilter (Component v1.1),AST-0102,net-eng-102.corp.local,Engineering,High,7.5,True,True,False,15,72.91,High,True
+CVE-2026-10242,SQL Injection in Enterprise Web Portal (Component v8.9),AST-0056,wks-fin-056.corp.local,Finance,Medium,8.5,True,True,False,141,72.86,High,True
+CVE-2026-10006,Deserialization Flaw in Java Microservice (Component v8.6),AST-0017,wks-it -017.corp.local,IT Ops,Medium,8.4,True,True,False,151,72.74,High,True
+CVE-2026-10160,Remote Code Execution in OpenSSH (Component v6.7),AST-0025,wks-mar-025.corp.local,Marketing,Low,10.0,True,True,False,191,72.73,High,True
+CVE-2026-10073,Authentication Bypass in VPN Gateway (Component v2.12),AST-0084,cld-it -084.corp.local,IT Ops,Low,9.7,True,False,False,232,72.66,High,True
+CVE-2026-10038,Command Injection in Network Management Agent (Component v1.5),AST-0127,wks-hr-127.corp.local,HR,Low,9.0,True,False,False,334,72.65,High,True
+CVE-2026-10038,Command Injection in Network Management Agent (Component v1.5),AST-0199,wks-leg-199.corp.local,Legal,Low,9.0,True,False,False,334,72.65,High,True
+CVE-2026-10142,SQL Injection in Enterprise Web Portal (Component v4.7),AST-0104,srv-exe-104.corp.local,Executive,Low,8.8,True,True,False,362,72.62,High,True
+CVE-2026-10068,Command Injection in Network Management Agent (Component v2.13),AST-0121,wks-leg-121.corp.local,Legal,Medium,9.0,True,False,False,59,72.62,High,True
+CVE-2026-10266,Deserialization Flaw in Java Microservice (Component v7.12),AST-0068,srv-it -068.corp.local,IT Ops,Low,9.3,True,True,True,287,72.56,High,False
+CVE-2026-10108,Command Injection in Network Management Agent (Component v1.3),AST-0134,wks-mar-134.corp.local,Marketing,Low,9.1,True,False,False,316,72.56,High,True
+CVE-2026-10181,Privilege Escalation in Linux Kernel Netfilter (Component v8.14),AST-0182,srv-hr-182.corp.local,HR,Medium,8.3,True,True,False,154,72.42,High,True
+CVE-2026-10001,Privilege Escalation in Linux Kernel Netfilter (Component v4.9),AST-0105,srv-leg-105.corp.local,Legal,Medium,8.1,True,True,True,181,72.36,High,False
+CVE-2026-10001,Privilege Escalation in Linux Kernel Netfilter (Component v4.9),AST-0172,wks-mar-172.corp.local,Marketing,Medium,8.1,True,True,True,181,72.36,High,False
+CVE-2026-10180,Remote Code Execution in OpenSSH (Component v8.9),AST-0113,srv-eng-113.corp.local,Engineering,Low,8.9,True,True,False,338,72.36,High,True
+CVE-2026-10288,Command Injection in Network Management Agent (Component v8.12),AST-0194,wks-exe-194.corp.local,Executive,Low,10.0,True,False,False,177,72.35,High,True
+CVE-2026-10288,Command Injection in Network Management Agent (Component v8.12),AST-0094,wks-it -094.corp.local,IT Ops,Low,10.0,True,False,False,177,72.35,High,True
+CVE-2026-10161,Privilege Escalation in Linux Kernel Netfilter (Component v6.5),AST-0022,srv-eng-022.corp.local,Engineering,High,7.4,True,True,False,5,72.24,High,True
+CVE-2026-10161,Privilege Escalation in Linux Kernel Netfilter (Component v6.5),AST-0091,net-leg-091.corp.local,Legal,High,7.4,True,True,False,5,72.24,High,True
+CVE-2026-10161,Privilege Escalation in Linux Kernel Netfilter (Component v6.5),AST-0042,wks-it -042.corp.local,IT Ops,High,7.4,True,True,False,5,72.24,High,True
+CVE-2026-10003,Authentication Bypass in VPN Gateway (Component v2.7),AST-0135,wks-sal-135.corp.local,Sales,Low,9.7,True,False,False,214,72.16,High,True
+CVE-2026-10206,Deserialization Flaw in Java Microservice (Component v4.8),AST-0191,cld-fin-191.corp.local,Finance,Low,8.8,True,True,False,345,72.15,High,True
+CVE-2026-10206,Deserialization Flaw in Java Microservice (Component v4.8),AST-0127,wks-hr-127.corp.local,HR,Low,8.8,True,True,False,345,72.15,High,True
+CVE-2026-10166,Deserialization Flaw in Java Microservice (Component v3.3),AST-0105,srv-leg-105.corp.local,Legal,Medium,8.9,True,True,False,55,72.11,High,True
+CVE-2026-10166,Deserialization Flaw in Java Microservice (Component v3.3),AST-0120,wks-leg-120.corp.local,Legal,Medium,8.9,True,True,False,55,72.11,High,True
+CVE-2026-10192,SQL Injection in Enterprise Web Portal (Component v8.0),AST-0149,wks-fin-149.corp.local,Finance,Low,9.1,True,True,True,298,72.06,High,False
+CVE-2026-10168,Command Injection in Network Management Agent (Component v6.2),AST-0047,cld-hr-047.corp.local,HR,Medium,8.3,True,False,False,140,72.04,High,True
+CVE-2026-10151,Privilege Escalation in Linux Kernel Netfilter (Component v3.8),AST-0025,wks-mar-025.corp.local,Marketing,Low,8.8,True,True,False,340,72.02,High,True
+CVE-2026-10092,SQL Injection in Enterprise Web Portal (Component v4.9),AST-0184,srv-exe-184.corp.local,Executive,Low,8.8,True,True,True,337,71.93,High,False
+CVE-2026-10092,SQL Injection in Enterprise Web Portal (Component v4.9),AST-0199,wks-leg-199.corp.local,Legal,Low,8.8,True,True,True,337,71.93,High,False
+CVE-2026-10219,Path Traversal in Document Viewer (Component v7.0),AST-0046,db-fin-046.corp.local,Finance,Critical,8.0,False,True,False,361,71.89,High,True
+CVE-2026-10171,Privilege Escalation in Linux Kernel Netfilter (Component v7.11),AST-0078,wks-eng-078.corp.local,Engineering,Medium,7.6,True,True,False,234,71.81,High,True
+CVE-2026-10093,Authentication Bypass in VPN Gateway (Component v3.9),AST-0049,srv-eng-049.corp.local,Engineering,Medium,9.1,True,False,False,15,71.81,High,True
+CVE-2026-10093,Authentication Bypass in VPN Gateway (Component v3.9),AST-0119,srv-mar-119.corp.local,Marketing,Medium,9.1,True,False,False,15,71.81,High,True
+CVE-2026-10232,SQL Injection in Enterprise Web Portal (Component v2.10),AST-0101,wks-it -101.corp.local,IT Ops,Medium,8.9,True,True,False,41,71.72,High,True
+CVE-2026-10232,SQL Injection in Enterprise Web Portal (Component v2.10),AST-0193,srv-exe-193.corp.local,Executive,Medium,8.9,True,True,False,41,71.72,High,True
+CVE-2026-10078,Command Injection in Network Management Agent (Component v4.5),AST-0050,wks-exe-050.corp.local,Executive,Low,10.0,True,False,False,152,71.66,High,True
+CVE-2026-10071,Privilege Escalation in Linux Kernel Netfilter (Component v1.3),AST-0124,cld-it -124.corp.local,IT Ops,High,7.2,True,True,False,11,71.6,High,True
+CVE-2026-10276,Deserialization Flaw in Java Microservice (Component v7.1),AST-0184,srv-exe-184.corp.local,Executive,Low,8.9,True,True,True,307,71.51,High,False
+CVE-2026-10276,Deserialization Flaw in Java Microservice (Component v7.1),AST-0104,srv-exe-104.corp.local,Executive,Low,8.9,True,True,True,307,71.51,High,False
+CVE-2026-10148,Command Injection in Network Management Agent (Component v2.14),AST-0184,srv-exe-184.corp.local,Executive,Low,9.4,True,False,False,233,71.48,High,True
+CVE-2026-10148,Command Injection in Network Management Agent (Component v2.14),AST-0104,srv-exe-104.corp.local,Executive,Low,9.4,True,False,False,233,71.48,High,True
+CVE-2026-10050,Remote Code Execution in OpenSSH (Component v8.6),AST-0084,cld-it -084.corp.local,IT Ops,Low,9.6,True,True,True,201,71.41,High,False
+CVE-2026-10223,Authentication Bypass in VPN Gateway (Component v2.4),AST-0139,srv-fin-139.corp.local,Finance,Low,9.9,True,False,False,156,71.37,High,True
+CVE-2026-10096,Deserialization Flaw in Java Microservice (Component v5.2),AST-0007,cld-leg-007.corp.local,Legal,Medium,8.7,True,True,False,56,71.33,High,True
+CVE-2026-10172,SQL Injection in Enterprise Web Portal (Component v7.3),AST-0072,wks-mar-072.corp.local,Marketing,Low,9.7,True,True,True,181,71.26,High,False
+CVE-2026-10172,SQL Injection in Enterprise Web Portal (Component v7.3),AST-0068,srv-it -068.corp.local,IT Ops,Low,9.7,True,True,True,181,71.26,High,False
+CVE-2026-10172,SQL Injection in Enterprise Web Portal (Component v7.3),AST-0060,wks-exe-060.corp.local,Executive,Low,9.7,True,True,True,181,71.26,High,False
+CVE-2026-10172,SQL Injection in Enterprise Web Portal (Component v7.3),AST-0044,wks-mar-044.corp.local,Marketing,Low,9.7,True,True,True,181,71.26,High,False
+CVE-2026-10278,Command Injection in Network Management Agent (Component v4.2),AST-0099,wks-eng-099.corp.local,Engineering,Low,10.0,True,False,False,136,71.23,High,True
+CVE-2026-10063,Authentication Bypass in VPN Gateway (Component v6.8),AST-0184,srv-exe-184.corp.local,Executive,Low,9.7,True,False,False,174,71.07,High,True
+CVE-2026-10238,Command Injection in Network Management Agent (Component v6.0),AST-0155,cld-exe-155.corp.local,Executive,Low,8.9,True,False,False,291,71.07,High,True
+CVE-2026-10111,Privilege Escalation in Linux Kernel Netfilter (Component v2.11),AST-0116,wks-sal-116.corp.local,Sales,High,6.7,True,True,True,60,70.94,High,False
+CVE-2026-10111,Privilege Escalation in Linux Kernel Netfilter (Component v2.11),AST-0095,net-it -095.corp.local,IT Ops,High,6.7,True,True,True,60,70.94,High,False
+CVE-2026-10102,SQL Injection in Enterprise Web Portal (Component v5.5),AST-0023,srv-mar-023.corp.local,Marketing,Medium,8.4,True,True,False,83,70.87,High,True
+CVE-2026-10228,Command Injection in Network Management Agent (Component v8.12),AST-0176,srv-hr-176.corp.local,HR,Medium,8.7,True,False,False,38,70.84,High,True
+CVE-2026-10228,Command Injection in Network Management Agent (Component v8.12),AST-0030,cld-sal-030.corp.local,Sales,Medium,8.7,True,False,False,38,70.84,High,True
+CVE-2026-10095,Buffer Overflow in TLS Library (Component v1.11),AST-0049,srv-eng-049.corp.local,Engineering,Medium,8.5,True,True,False,62,70.7,High,True
+CVE-2026-10262,SQL Injection in Enterprise Web Portal (Component v6.1),AST-0071,srv-sal-071.corp.local,Sales,Medium,8.0,True,True,True,130,70.56,High,False
+CVE-2026-10262,SQL Injection in Enterprise Web Portal (Component v6.1),AST-0030,cld-sal-030.corp.local,Sales,Medium,8.0,True,True,True,130,70.56,High,False
+CVE-2026-10130,Remote Code Execution in OpenSSH (Component v7.9),AST-0135,wks-sal-135.corp.local,Sales,Low,9.8,True,True,False,139,70.51,High,True
+CVE-2026-10130,Remote Code Execution in OpenSSH (Component v7.9),AST-0015,wks-it -015.corp.local,IT Ops,Low,9.8,True,True,False,139,70.51,High,True
+CVE-2026-10130,Remote Code Execution in OpenSSH (Component v7.9),AST-0094,wks-it -094.corp.local,IT Ops,Low,9.8,True,True,False,139,70.51,High,True
+CVE-2026-10130,Remote Code Execution in OpenSSH (Component v7.9),AST-0068,srv-it -068.corp.local,IT Ops,Low,9.8,True,True,False,139,70.51,High,True
+CVE-2026-10218,Command Injection in Network Management Agent (Component v2.10),AST-0018,srv-hr-018.corp.local,HR,Medium,8.5,True,False,False,54,70.48,High,True
+CVE-2026-10218,Command Injection in Network Management Agent (Component v2.10),AST-0011,wks-fin-011.corp.local,Finance,Medium,8.5,True,False,False,54,70.48,High,True
+CVE-2026-10110,Remote Code Execution in OpenSSH (Component v5.8),AST-0161,cld-sal-161.corp.local,Sales,Low,9.9,True,True,False,122,70.44,High,True
+CVE-2026-10110,Remote Code Execution in OpenSSH (Component v5.8),AST-0171,srv-hr-171.corp.local,HR,Low,9.9,True,True,False,122,70.44,High,True
+CVE-2026-10110,Remote Code Execution in OpenSSH (Component v5.8),AST-0084,cld-it -084.corp.local,IT Ops,Low,9.9,True,True,False,122,70.44,High,True
+CVE-2026-10070,Remote Code Execution in OpenSSH (Component v7.7),AST-0057,wks-mar-057.corp.local,Marketing,Low,10.0,True,True,False,106,70.4,High,True
+CVE-2026-10070,Remote Code Execution in OpenSSH (Component v7.7),AST-0113,srv-eng-113.corp.local,Engineering,Low,10.0,True,True,False,106,70.4,High,True
+CVE-2026-10070,Remote Code Execution in OpenSSH (Component v7.7),AST-0050,wks-exe-050.corp.local,Executive,Low,10.0,True,True,False,106,70.4,High,True
+CVE-2026-10033,Authentication Bypass in VPN Gateway (Component v3.0),AST-0113,srv-eng-113.corp.local,Engineering,Low,10.0,True,False,False,105,70.38,High,True
+CVE-2026-10235,Buffer Overflow in TLS Library (Component v1.5),AST-0002,srv-it -002.corp.local,IT Ops,Critical,8.4,False,True,False,246,70.34,High,True
+CVE-2026-10235,Buffer Overflow in TLS Library (Component v1.5),AST-0169,net-leg-169.corp.local,Legal,Critical,8.4,False,True,False,246,70.34,High,True
+CVE-2026-10270,Remote Code Execution in OpenSSH (Component v4.10),AST-0015,wks-it -015.corp.local,IT Ops,Low,10.0,True,True,False,101,70.27,High,True
+CVE-2026-10178,Command Injection in Network Management Agent (Component v8.6),AST-0097,wks-exe-097.corp.local,Executive,Medium,8.6,True,False,False,30,70.22,High,True
+CVE-2026-10178,Command Injection in Network Management Agent (Component v8.6),AST-0039,srv-hr-039.corp.local,HR,Medium,8.6,True,False,False,30,70.22,High,True
+CVE-2026-10178,Command Injection in Network Management Agent (Component v8.6),AST-0010,srv-exe-010.corp.local,Executive,Medium,8.6,True,False,False,30,70.22,High,True
+CVE-2026-10226,Deserialization Flaw in Java Microservice (Component v6.3),AST-0029,wks-leg-029.corp.local,Legal,Low,8.7,True,True,False,288,70.19,High,True
+CVE-2026-10141,Privilege Escalation in Linux Kernel Netfilter (Component v7.1),AST-0007,cld-leg-007.corp.local,Legal,Medium,8.4,True,True,False,57,70.16,High,False
+CVE-2026-10141,Privilege Escalation in Linux Kernel Netfilter (Component v7.1),AST-0089,wks-eng-089.corp.local,Engineering,Medium,8.4,True,True,False,57,70.16,High,False
+CVE-2026-10056,Deserialization Flaw in Java Microservice (Component v2.5),AST-0099,wks-eng-099.corp.local,Engineering,Low,8.3,True,True,False,344,70.12,High,True
+CVE-2026-10296,Deserialization Flaw in Java Microservice (Component v3.6),AST-0162,wks-fin-162.corp.local,Finance,Low,8.3,True,True,False,344,70.12,High,True
+CVE-2026-10056,Deserialization Flaw in Java Microservice (Component v2.5),AST-0134,wks-mar-134.corp.local,Marketing,Low,8.3,True,True,False,344,70.12,High,True
+CVE-2026-10056,Deserialization Flaw in Java Microservice (Component v2.5),AST-0128,wks-eng-128.corp.local,Engineering,Low,8.3,True,True,False,344,70.12,High,True
+CVE-2026-10056,Deserialization Flaw in Java Microservice (Component v2.5),AST-0072,wks-mar-072.corp.local,Marketing,Low,8.3,True,True,False,344,70.12,High,True
+CVE-2026-10056,Deserialization Flaw in Java Microservice (Component v2.5),AST-0127,wks-hr-127.corp.local,HR,Low,8.3,True,True,False,344,70.12,High,True
+CVE-2026-10042,SQL Injection in Enterprise Web Portal (Component v3.13),AST-0198,cld-eng-198.corp.local,Engineering,Medium,8.2,True,True,False,76,69.88,High,True
+CVE-2026-10216,Deserialization Flaw in Java Microservice (Component v5.0),AST-0104,srv-exe-104.corp.local,Executive,Low,8.9,True,True,True,247,69.87,High,False
+CVE-2026-10041,Privilege Escalation in Linux Kernel Netfilter (Component v8.4),AST-0084,cld-it -084.corp.local,IT Ops,Low,8.5,True,True,True,301,69.75,High,False
+CVE-2026-10041,Privilege Escalation in Linux Kernel Netfilter (Component v8.4),AST-0024,wks-fin-024.corp.local,Finance,Low,8.5,True,True,True,301,69.75,High,False
+CVE-2026-10051,Privilege Escalation in Linux Kernel Netfilter (Component v4.1),AST-0039,srv-hr-039.corp.local,HR,Medium,7.7,True,True,False,143,69.72,High,True
+CVE-2026-10213,Authentication Bypass in VPN Gateway (Component v8.13),AST-0049,srv-eng-049.corp.local,Engineering,Medium,8.2,True,False,False,62,69.5,High,True
+CVE-2026-10213,Authentication Bypass in VPN Gateway (Component v8.13),AST-0047,cld-hr-047.corp.local,HR,Medium,8.2,True,False,False,62,69.5,High,True
+CVE-2026-10176,Deserialization Flaw in Java Microservice (Component v3.0),AST-0044,wks-mar-044.corp.local,Marketing,Low,8.2,True,True,False,331,69.37,High,True
+CVE-2026-10176,Deserialization Flaw in Java Microservice (Component v3.0),AST-0143,wks-exe-143.corp.local,Executive,Low,8.2,True,True,False,331,69.37,High,True
+CVE-2026-10265,Buffer Overflow in TLS Library (Component v7.4),AST-0108,srv-exe-108.corp.local,Executive,Critical,7.4,False,True,False,350,69.19,High,False
+CVE-2026-10265,Buffer Overflow in TLS Library (Component v7.4),AST-0186,srv-hr-186.corp.local,HR,Critical,7.4,False,True,False,350,69.19,High,False
+CVE-2026-10138,Command Injection in Network Management Agent (Component v8.2),AST-0099,wks-eng-099.corp.local,Engineering,Low,8.2,True,False,False,322,69.12,High,True
+CVE-2026-10286,Deserialization Flaw in Java Microservice (Component v4.0),AST-0127,wks-hr-127.corp.local,HR,Low,8.0,True,True,False,351,69.12,High,True
+CVE-2026-10138,Command Injection in Network Management Agent (Component v8.2),AST-0015,wks-it -015.corp.local,IT Ops,Low,8.2,True,False,False,322,69.12,High,True
+CVE-2026-10062,SQL Injection in Enterprise Web Portal (Component v5.9),AST-0191,cld-fin-191.corp.local,Finance,Low,8.0,True,True,False,347,69.01,High,True
+CVE-2026-10082,SQL Injection in Enterprise Web Portal (Component v2.1),AST-0127,wks-hr-127.corp.local,HR,Low,8.2,True,True,False,318,69.01,High,False
+CVE-2026-10062,SQL Injection in Enterprise Web Portal (Component v5.9),AST-0031,wks-eng-031.corp.local,Engineering,Low,8.0,True,True,False,347,69.01,High,True
+CVE-2026-10082,SQL Injection in Enterprise Web Portal (Component v2.1),AST-0190,wks-fin-190.corp.local,Finance,Low,8.2,True,True,False,318,69.01,High,True
+CVE-2026-10026,Deserialization Flaw in Java Microservice (Component v2.10),AST-0080,wks-fin-080.corp.local,Finance,Low,8.8,True,True,False,228,68.95,High,True
+CVE-2026-10026,Deserialization Flaw in Java Microservice (Component v2.10),AST-0106,cld-mar-106.corp.local,Marketing,Low,8.8,True,True,False,228,68.95,High,True
+CVE-2026-10026,Deserialization Flaw in Java Microservice (Component v2.10),AST-0044,wks-mar-044.corp.local,Marketing,Low,8.8,True,True,False,228,68.95,High,True
+CVE-2026-10015,Buffer Overflow in TLS Library (Component v2.3),AST-0111,db-sal-111.corp.local,Sales,Critical,7.4,False,True,False,339,68.89,High,True
+CVE-2026-10272,SQL Injection in Enterprise Web Portal (Component v2.11),AST-0114,cld-sal-114.corp.local,Sales,Low,8.6,True,True,False,248,68.69,High,True
+CVE-2026-10052,SQL Injection in Enterprise Web Portal (Component v5.6),AST-0166,wks-it -166.corp.local,IT Ops,Low,7.8,True,True,False,355,68.43,High,True
+CVE-2026-10182,SQL Injection in Enterprise Web Portal (Component v8.0),AST-0025,wks-mar-025.corp.local,Marketing,Low,8.9,True,True,False,194,68.42,High,True
+CVE-2026-10182,SQL Injection in Enterprise Web Portal (Component v8.0),AST-0029,wks-leg-029.corp.local,Legal,Low,8.9,True,True,False,194,68.42,High,True
+CVE-2026-10182,SQL Injection in Enterprise Web Portal (Component v8.0),AST-0146,wks-leg-146.corp.local,Legal,Low,8.9,True,True,False,194,68.42,High,True
+CVE-2026-10018,Command Injection in Network Management Agent (Component v2.4),AST-0159,srv-eng-159.corp.local,Engineering,Low,9.4,True,False,False,119,68.36,High,True
+CVE-2026-10018,Command Injection in Network Management Agent (Component v2.4),AST-0161,cld-sal-161.corp.local,Sales,Low,9.4,True,False,False,119,68.36,High,True
+CVE-2026-10018,Command Injection in Network Management Agent (Component v2.4),AST-0037,wks-leg-037.corp.local,Legal,Low,9.4,True,False,False,119,68.36,High,True
+CVE-2026-10018,Command Injection in Network Management Agent (Component v2.4),AST-0084,cld-it -084.corp.local,IT Ops,Low,9.4,True,False,False,119,68.36,High,True
+CVE-2026-10021,Privilege Escalation in Linux Kernel Netfilter (Component v7.11),AST-0125,wks-it -125.corp.local,IT Ops,Medium,7.7,True,True,True,93,68.35,High,False
+CVE-2026-10132,SQL Injection in Enterprise Web Portal (Component v4.10),AST-0168,wks-leg-168.corp.local,Legal,Low,8.3,True,True,False,279,68.34,High,True
+CVE-2026-10132,SQL Injection in Enterprise Web Portal (Component v4.10),AST-0060,wks-exe-060.corp.local,Executive,Low,8.3,True,True,False,279,68.34,High,True
+CVE-2026-10120,Remote Code Execution in OpenSSH (Component v4.1),AST-0043,wks-fin-043.corp.local,Finance,Low,10.0,True,True,False,26,68.21,High,True
+CVE-2026-10120,Remote Code Execution in OpenSSH (Component v4.1),AST-0159,srv-eng-159.corp.local,Engineering,Low,10.0,True,True,False,26,68.21,High,True
+CVE-2026-10120,Remote Code Execution in OpenSSH (Component v4.1),AST-0050,wks-exe-050.corp.local,Executive,Low,10.0,True,True,False,26,68.21,High,True
+CVE-2026-10135,Buffer Overflow in TLS Library (Component v3.11),AST-0074,net-exe-074.corp.local,Executive,Critical,8.5,False,True,False,153,68.19,High,True
+CVE-2026-10116,Deserialization Flaw in Java Microservice (Component v8.2),AST-0113,srv-eng-113.corp.local,Engineering,Low,8.5,True,True,False,237,67.99,High,True
+CVE-2026-10083,Authentication Bypass in VPN Gateway (Component v8.6),AST-0128,wks-eng-128.corp.local,Engineering,Low,9.2,True,False,False,132,67.92,High,True
+CVE-2026-10083,Authentication Bypass in VPN Gateway (Component v8.6),AST-0130,wks-eng-130.corp.local,Engineering,Low,9.2,True,False,False,132,67.92,High,True
+CVE-2026-10083,Authentication Bypass in VPN Gateway (Component v8.6),AST-0085,srv-it -085.corp.local,IT Ops,Low,9.2,True,False,False,132,67.92,High,True
+CVE-2026-10106,Deserialization Flaw in Java Microservice (Component v7.4),AST-0044,wks-mar-044.corp.local,Marketing,Low,8.6,True,True,True,218,67.87,High,False
+CVE-2026-10035,Buffer Overflow in TLS Library (Component v3.11),AST-0152,net-it -152.corp.local,IT Ops,Critical,8.2,False,True,True,185,67.87,High,False
+CVE-2026-10143,Authentication Bypass in VPN Gateway (Component v7.13),AST-0043,wks-fin-043.corp.local,Finance,Low,10.0,True,False,False,12,67.83,High,True
+CVE-2026-10202,SQL Injection in Enterprise Web Portal (Component v4.13),AST-0106,cld-mar-106.corp.local,Marketing,Low,8.6,True,True,False,215,67.79,High,True
+CVE-2026-10002,SQL Injection in Enterprise Web Portal (Component v2.8),AST-0187,wks-hr-187.corp.local,HR,Low,8.0,True,True,False,297,67.64,High,True
+CVE-2026-10002,SQL Injection in Enterprise Web Portal (Component v2.8),AST-0080,wks-fin-080.corp.local,Finance,Low,8.0,True,True,False,297,67.64,High,True
+CVE-2026-10140,Remote Code Execution in OpenSSH (Component v7.1),AST-0099,wks-eng-099.corp.local,Engineering,Low,10.0,True,True,False,5,67.64,High,True
+CVE-2026-10002,SQL Injection in Enterprise Web Portal (Component v2.8),AST-0161,cld-sal-161.corp.local,Sales,Low,8.0,True,True,False,297,67.64,High,True
+CVE-2026-10188,Command Injection in Network Management Agent (Component v1.9),AST-0031,wks-eng-031.corp.local,Engineering,Low,8.9,True,False,False,164,67.59,High,True
+CVE-2026-10043,Authentication Bypass in VPN Gateway (Component v7.11),AST-0085,srv-it -085.corp.local,IT Ops,Low,8.8,True,False,False,178,67.58,High,True
+CVE-2026-10043,Authentication Bypass in VPN Gateway (Component v7.11),AST-0060,wks-exe-060.corp.local,Executive,Low,8.8,True,False,False,178,67.58,High,True
+CVE-2026-10150,Remote Code Execution in OpenSSH (Component v2.10),AST-0135,wks-sal-135.corp.local,Sales,Low,9.2,True,True,False,118,67.53,High,True
+CVE-2026-10150,Remote Code Execution in OpenSSH (Component v2.10),AST-0029,wks-leg-029.corp.local,Legal,Low,9.2,True,True,False,118,67.53,High,True
+CVE-2026-10053,Authentication Bypass in VPN Gateway (Component v4.5),AST-0134,wks-mar-134.corp.local,Marketing,Low,9.7,True,False,False,43,67.48,High,True
+CVE-2026-10129,Path Traversal in Document Viewer (Component v6.9),AST-0141,srv-hr-141.corp.local,HR,Critical,7.1,False,True,False,329,67.41,High,True
+CVE-2026-10236,Deserialization Flaw in Java Microservice (Component v5.1),AST-0085,srv-it -085.corp.local,IT Ops,Low,9.4,True,True,True,81,67.32,High,False
+CVE-2026-10076,Deserialization Flaw in Java Microservice (Component v2.11),AST-0146,wks-leg-146.corp.local,Legal,Low,7.9,True,True,False,292,67.1,High,True
+CVE-2026-10114,Cross-Site Scripting in Admin Console (Component v1.6),AST-0002,srv-it -002.corp.local,IT Ops,Critical,7.0,False,True,False,327,66.96,High,True
+CVE-2026-10246,Deserialization Flaw in Java Microservice (Component v2.1),AST-0114,cld-sal-114.corp.local,Sales,Low,8.5,True,True,False,199,66.95,High,True
+CVE-2026-10193,Authentication Bypass in VPN Gateway (Component v6.3),AST-0168,wks-leg-168.corp.local,Legal,Low,9.4,True,False,False,65,66.88,High,True
+CVE-2026-10115,Buffer Overflow in TLS Library (Component v8.9),AST-0174,srv-it -174.corp.local,IT Ops,Critical,7.4,False,True,True,264,66.83,High,False
+CVE-2026-10010,Remote Code Execution in OpenSSH (Component v1.6),AST-0171,srv-hr-171.corp.local,HR,Low,9.5,True,True,False,47,66.79,High,True
+CVE-2026-10243,Authentication Bypass in VPN Gateway (Component v6.14),AST-0159,srv-eng-159.corp.local,Engineering,Low,9.2,True,False,False,90,66.77,High,True
+CVE-2026-10281,Privilege Escalation in Linux Kernel Netfilter (Component v2.13),AST-0009,wks-mar-009.corp.local,Marketing,Medium,7.7,True,True,False,35,66.76,High,True
+CVE-2026-10152,SQL Injection in Enterprise Web Portal (Component v5.12),AST-0177,wks-eng-177.corp.local,Engineering,Medium,7.7,True,True,True,35,66.76,High,False
+CVE-2026-10100,Remote Code Execution in OpenSSH (Component v3.7),AST-0199,wks-leg-199.corp.local,Legal,Low,9.6,True,True,False,16,66.34,High,True
+CVE-2026-10162,SQL Injection in Enterprise Web Portal (Component v4.10),AST-0025,wks-mar-025.corp.local,Marketing,Low,8.9,True,True,True,112,66.17,High,False
+CVE-2026-10222,SQL Injection in Enterprise Web Portal (Component v2.5),AST-0113,srv-eng-113.corp.local,Engineering,Low,8.3,True,True,False,193,65.99,High,False
+CVE-2026-10037,Information Disclosure in Cloud Metadata API (Component v3.0),AST-0074,net-exe-074.corp.local,Executive,Critical,7.0,False,True,False,288,65.89,High,True
+CVE-2026-10275,Buffer Overflow in TLS Library (Component v1.8),AST-0174,srv-it -174.corp.local,IT Ops,Critical,7.3,False,True,False,244,65.88,High,True
+CVE-2026-10221,Privilege Escalation in Linux Kernel Netfilter (Component v2.14),AST-0162,wks-fin-162.corp.local,Finance,Low,7.7,True,True,False,274,65.81,High,True
+CVE-2026-10048,Command Injection in Network Management Agent (Component v6.13),AST-0161,cld-sal-161.corp.local,Sales,Low,9.1,True,False,False,64,65.65,High,True
+CVE-2026-10085,Buffer Overflow in TLS Library (Component v6.2),AST-0115,net-it -115.corp.local,IT Ops,Critical,6.7,False,True,False,318,65.51,High,False
+CVE-2026-10085,Buffer Overflow in TLS Library (Component v6.2),AST-0152,net-it -152.corp.local,IT Ops,Critical,6.7,False,True,False,318,65.51,High,True
+CVE-2026-10085,Buffer Overflow in TLS Library (Component v6.2),AST-0126,cld-it -126.corp.local,IT Ops,Critical,6.7,False,True,False,318,65.51,High,True
+CVE-2026-10211,Privilege Escalation in Linux Kernel Netfilter (Component v1.1),AST-0007,cld-leg-007.corp.local,Legal,Medium,7.5,True,True,False,15,65.41,High,False
+CVE-2026-10211,Privilege Escalation in Linux Kernel Netfilter (Component v1.1),AST-0123,wks-hr-123.corp.local,HR,Medium,7.5,True,True,False,15,65.41,High,True
+CVE-2026-10248,Command Injection in Network Management Agent (Component v5.5),AST-0024,wks-fin-024.corp.local,Finance,Low,8.9,True,False,False,79,65.26,High,True
+CVE-2026-10248,Command Injection in Network Management Agent (Component v5.5),AST-0143,wks-exe-143.corp.local,Executive,Low,8.9,True,False,False,79,65.26,High,True
+CVE-2026-10248,Command Injection in Network Management Agent (Component v5.5),AST-0104,srv-exe-104.corp.local,Executive,Low,8.9,True,False,False,79,65.26,High,True
+CVE-2026-10006,Deserialization Flaw in Java Microservice (Component v8.6),AST-0168,wks-leg-168.corp.local,Legal,Low,8.4,True,True,False,151,65.24,High,True
+CVE-2026-10006,Deserialization Flaw in Java Microservice (Component v8.6),AST-0043,wks-fin-043.corp.local,Finance,Low,8.4,True,True,False,151,65.24,High,True
+CVE-2026-10268,Command Injection in Network Management Agent (Component v6.8),AST-0099,wks-eng-099.corp.local,Engineering,Low,8.9,True,False,False,76,65.18,High,True
+CVE-2026-10036,Deserialization Flaw in Java Microservice (Component v4.2),AST-0187,wks-hr-187.corp.local,HR,Low,8.5,True,True,False,128,65.01,High,True
+CVE-2026-10036,Deserialization Flaw in Java Microservice (Component v4.2),AST-0181,wks-mar-181.corp.local,Marketing,Low,8.5,True,True,False,128,65.01,High,True
+CVE-2026-10036,Deserialization Flaw in Java Microservice (Component v4.2),AST-0191,cld-fin-191.corp.local,Finance,Low,8.5,True,True,False,128,65.01,High,True
+CVE-2026-10131,Privilege Escalation in Linux Kernel Netfilter (Component v8.7),AST-0029,wks-leg-029.corp.local,Legal,Low,8.0,True,True,False,194,64.82,High,True
+CVE-2026-10161,Privilege Escalation in Linux Kernel Netfilter (Component v6.5),AST-0032,srv-fin-032.corp.local,Finance,Medium,7.4,True,True,False,5,64.74,High,True
+CVE-2026-10256,Deserialization Flaw in Java Microservice (Component v5.14),AST-0084,cld-it -084.corp.local,IT Ops,Low,8.1,True,True,False,172,64.61,High,True
+CVE-2026-10166,Deserialization Flaw in Java Microservice (Component v3.3),AST-0187,wks-hr-187.corp.local,HR,Low,8.9,True,True,False,55,64.61,High,True
+CVE-2026-10166,Deserialization Flaw in Java Microservice (Component v3.3),AST-0024,wks-fin-024.corp.local,Finance,Low,8.9,True,True,False,55,64.61,High,True
+CVE-2026-10166,Deserialization Flaw in Java Microservice (Component v3.3),AST-0058,wks-leg-058.corp.local,Legal,Low,8.9,True,True,False,55,64.61,High,True
+CVE-2026-10126,Deserialization Flaw in Java Microservice (Component v7.2),AST-0113,srv-eng-113.corp.local,Engineering,Low,8.5,True,True,True,111,64.54,High,False
+CVE-2026-10168,Command Injection in Network Management Agent (Component v6.2),AST-0149,wks-fin-149.corp.local,Finance,Low,8.3,True,False,False,140,64.54,High,True
+CVE-2026-10271,Privilege Escalation in Linux Kernel Netfilter (Component v2.2),AST-0155,cld-exe-155.corp.local,Executive,Low,7.6,True,True,False,238,64.42,High,True
+CVE-2026-10219,Path Traversal in Document Viewer (Component v7.0),AST-0045,wks-mar-045.corp.local,Marketing,High,8.0,False,True,False,361,64.39,High,False
+CVE-2026-10139,Path Traversal in Document Viewer (Component v6.2),AST-0186,srv-hr-186.corp.local,HR,Critical,6.6,False,True,False,288,64.29,High,False
+CVE-2026-10071,Privilege Escalation in Linux Kernel Netfilter (Component v1.3),AST-0078,wks-eng-078.corp.local,Engineering,Medium,7.2,True,True,False,11,64.1,High,True
+CVE-2026-10279,Path Traversal in Document Viewer (Component v2.10),AST-0087,cld-mar-087.corp.local,Marketing,Critical,7.1,False,True,True,206,64.04,High,False
+CVE-2026-10279,Path Traversal in Document Viewer (Component v2.10),AST-0075,net-hr-075.corp.local,HR,Critical,7.1,False,True,True,206,64.04,High,False
+CVE-2026-10255,Buffer Overflow in TLS Library (Component v6.6),AST-0045,wks-mar-045.corp.local,Marketing,High,8.0,False,True,False,348,64.03,High,False
+CVE-2026-10039,Path Traversal in Document Viewer (Component v1.11),AST-0092,cld-exe-092.corp.local,Executive,High,8.5,False,True,False,272,63.95,High,True
+CVE-2026-10096,Deserialization Flaw in Java Microservice (Component v5.2),AST-0159,srv-eng-159.corp.local,Engineering,Low,8.7,True,True,False,56,63.83,High,True
+CVE-2026-10045,Buffer Overflow in TLS Library (Component v6.3),AST-0115,net-it -115.corp.local,IT Ops,Critical,7.4,False,True,True,150,63.71,High,False
+CVE-2026-10136,Deserialization Flaw in Java Microservice (Component v2.13),AST-0190,wks-fin-190.corp.local,Finance,Low,8.8,True,True,True,30,63.52,High,False
+CVE-2026-10111,Privilege Escalation in Linux Kernel Netfilter (Component v2.11),AST-0120,wks-leg-120.corp.local,Legal,Medium,6.7,True,True,True,60,63.44,High,False
+CVE-2026-10111,Privilege Escalation in Linux Kernel Netfilter (Component v2.11),AST-0066,srv-fin-066.corp.local,Finance,Medium,6.7,True,True,True,60,63.44,High,False
+CVE-2026-10101,Privilege Escalation in Linux Kernel Netfilter (Component v8.1),AST-0135,wks-sal-135.corp.local,Sales,Low,6.8,True,True,False,319,63.44,High,True
+CVE-2026-10101,Privilege Escalation in Linux Kernel Netfilter (Component v8.1),AST-0149,wks-fin-149.corp.local,Finance,Low,6.8,True,True,False,319,63.44,High,True
+CVE-2026-10228,Command Injection in Network Management Agent (Component v8.12),AST-0037,wks-leg-037.corp.local,Legal,Low,8.7,True,False,False,38,63.34,High,True
+CVE-2026-10014,Cross-Site Scripting in Admin Console (Component v4.0),AST-0156,cld-mar-156.corp.local,Marketing,Critical,6.5,False,True,False,265,63.26,High,True
+CVE-2026-10095,Buffer Overflow in TLS Library (Component v1.11),AST-0146,wks-leg-146.corp.local,Legal,Low,8.5,True,True,False,62,63.2,High,True
+CVE-2026-10054,Cross-Site Scripting in Admin Console (Component v8.11),AST-0001,cld-exe-001.corp.local,Executive,Critical,6.4,False,True,False,276,63.16,High,True
+CVE-2026-10262,SQL Injection in Enterprise Web Portal (Component v6.1),AST-0135,wks-sal-135.corp.local,Sales,Low,8.0,True,True,True,130,63.06,High,False
+CVE-2026-10194,Cross-Site Scripting in Admin Console (Component v6.6),AST-0157,net-fin-157.corp.local,Finance,Critical,6.6,False,True,False,242,63.03,High,False
+CVE-2026-10177,Information Disclosure in Cloud Metadata API (Component v8.3),AST-0179,db-exe-179.corp.local,Executive,Critical,5.8,False,True,False,358,63.01,High,True
+CVE-2026-10099,Path Traversal in Document Viewer (Component v1.8),AST-0156,cld-mar-156.corp.local,Marketing,Critical,6.5,False,True,True,254,62.96,High,False
+CVE-2026-10025,Buffer Overflow in TLS Library (Component v4.14),AST-0150,cld-it -150.corp.local,IT Ops,Critical,7.5,False,True,True,104,62.85,High,False
+CVE-2026-10235,Buffer Overflow in TLS Library (Component v1.5),AST-0012,db-sal-012.corp.local,Sales,High,8.4,False,True,False,246,62.84,High,True
+CVE-2026-10235,Buffer Overflow in TLS Library (Component v1.5),AST-0098,srv-hr-098.corp.local,HR,High,8.4,False,True,False,246,62.84,High,True
+CVE-2026-10235,Buffer Overflow in TLS Library (Component v1.5),AST-0019,db-eng-019.corp.local,Engineering,High,8.4,False,True,False,246,62.84,High,True
+CVE-2026-10141,Privilege Escalation in Linux Kernel Netfilter (Component v7.1),AST-0128,wks-eng-128.corp.local,Engineering,Low,8.4,True,True,False,57,62.66,High,True
+CVE-2026-10125,Buffer Overflow in TLS Library (Component v2.7),AST-0156,cld-mar-156.corp.local,Marketing,Critical,7.6,False,True,False,80,62.59,High,True
+CVE-2026-10254,Cross-Site Scripting in Admin Console (Component v6.7),AST-0178,wks-leg-178.corp.local,Legal,Critical,6.9,False,True,False,182,62.59,High,True
+CVE-2026-10019,Path Traversal in Document Viewer (Component v5.14),AST-0136,net-mar-136.corp.local,Marketing,Critical,6.5,False,True,True,234,62.41,High,False
+CVE-2026-10247,Information Disclosure in Cloud Metadata API (Component v7.11),AST-0164,cld-hr-164.corp.local,HR,Critical,7.3,False,True,True,117,62.41,High,False
+CVE-2026-10069,Path Traversal in Document Viewer (Component v2.6),AST-0002,srv-it -002.corp.local,IT Ops,Critical,6.1,False,True,False,290,62.35,High,True
+CVE-2026-10049,Path Traversal in Document Viewer (Component v7.4),AST-0111,db-sal-111.corp.local,Sales,Critical,7.3,False,True,False,113,62.3,High,True
+CVE-2026-10049,Path Traversal in Document Viewer (Component v7.4),AST-0074,net-exe-074.corp.local,Executive,Critical,7.3,False,True,False,113,62.3,High,True
+CVE-2026-10051,Privilege Escalation in Linux Kernel Netfilter (Component v4.1),AST-0114,cld-sal-114.corp.local,Sales,Low,7.7,True,True,False,143,62.22,High,True
+CVE-2026-10051,Privilege Escalation in Linux Kernel Netfilter (Component v4.1),AST-0044,wks-mar-044.corp.local,Marketing,Low,7.7,True,True,False,143,62.22,High,True
+CVE-2026-10291,Privilege Escalation in Linux Kernel Netfilter (Component v5.9),AST-0050,wks-exe-050.corp.local,Executive,Low,7.7,True,True,True,138,62.08,High,False
+CVE-2026-10291,Privilege Escalation in Linux Kernel Netfilter (Component v5.9),AST-0113,srv-eng-113.corp.local,Engineering,Low,7.7,True,True,True,138,62.08,High,False
+CVE-2026-10121,Privilege Escalation in Linux Kernel Netfilter (Component v1.5),AST-0099,wks-eng-099.corp.local,Engineering,Low,7.9,True,True,False,105,61.98,High,False
+CVE-2026-10121,Privilege Escalation in Linux Kernel Netfilter (Component v1.5),AST-0080,wks-fin-080.corp.local,Finance,Low,7.9,True,True,False,105,61.98,High,True
+CVE-2026-10121,Privilege Escalation in Linux Kernel Netfilter (Component v1.5),AST-0130,wks-eng-130.corp.local,Engineering,Low,7.9,True,True,False,105,61.98,High,True
+CVE-2026-10077,Information Disclosure in Cloud Metadata API (Component v7.6),AST-0174,srv-it -174.corp.local,IT Ops,Critical,5.7,False,True,True,332,61.9,High,False
+CVE-2026-10077,Information Disclosure in Cloud Metadata API (Component v7.6),AST-0148,srv-hr-148.corp.local,HR,Critical,5.7,False,True,True,332,61.9,High,False
+CVE-2026-10097,Information Disclosure in Cloud Metadata API (Component v3.2),AST-0055,srv-sal-055.corp.local,Sales,Critical,6.2,False,True,False,255,61.79,High,True
+CVE-2026-10199,Path Traversal in Document Viewer (Component v7.8),AST-0111,db-sal-111.corp.local,Sales,Critical,6.6,False,True,False,196,61.77,High,True
+CVE-2026-10169,Path Traversal in Document Viewer (Component v6.14),AST-0002,srv-it -002.corp.local,IT Ops,Critical,5.9,False,True,False,290,61.55,High,False
+CVE-2026-10155,Buffer Overflow in TLS Library (Component v4.0),AST-0067,net-it -067.corp.local,IT Ops,High,7.9,False,True,False,269,61.47,High,False
+CVE-2026-10284,Cross-Site Scripting in Admin Console (Component v8.9),AST-0145,net-hr-145.corp.local,HR,Critical,5.5,False,True,False,343,61.4,High,True
+CVE-2026-10015,Buffer Overflow in TLS Library (Component v2.3),AST-0118,srv-sal-118.corp.local,Sales,High,7.4,False,True,False,339,61.39,High,False
+CVE-2026-10015,Buffer Overflow in TLS Library (Component v2.3),AST-0038,wks-hr-038.corp.local,HR,High,7.4,False,True,False,339,61.39,High,True
+CVE-2026-10047,Information Disclosure in Cloud Metadata API (Component v7.12),AST-0178,wks-leg-178.corp.local,Legal,Critical,6.2,False,True,False,234,61.21,High,True
+CVE-2026-10204,Cross-Site Scripting in Admin Console (Component v8.5),AST-0111,db-sal-111.corp.local,Sales,Critical,7.7,False,True,True,9,61.05,High,False
+CVE-2026-10081,Privilege Escalation in Linux Kernel Netfilter (Component v3.3),AST-0106,cld-mar-106.corp.local,Marketing,Low,6.9,True,True,True,214,60.96,High,False
+CVE-2026-10081,Privilege Escalation in Linux Kernel Netfilter (Component v3.3),AST-0060,wks-exe-060.corp.local,Executive,Low,6.9,True,True,True,214,60.96,High,False
+CVE-2026-10146,Deserialization Flaw in Java Microservice (Component v6.9),AST-0044,wks-mar-044.corp.local,Marketing,Low,8.0,True,True,False,52,60.92,High,True
+CVE-2026-10059,Path Traversal in Document Viewer (Component v6.9),AST-0006,cld-exe-006.corp.local,Executive,Critical,6.6,False,True,False,164,60.89,High,False
+CVE-2026-10105,Buffer Overflow in TLS Library (Component v2.7),AST-0091,net-leg-091.corp.local,Legal,High,7.4,False,True,True,320,60.87,High,False
+CVE-2026-10105,Buffer Overflow in TLS Library (Component v2.7),AST-0102,net-eng-102.corp.local,Engineering,High,7.4,False,True,True,320,60.87,High,False
+CVE-2026-10021,Privilege Escalation in Linux Kernel Netfilter (Component v7.11),AST-0064,wks-it -064.corp.local,IT Ops,Low,7.7,True,True,True,93,60.85,High,False
+CVE-2026-10257,Information Disclosure in Cloud Metadata API (Component v4.0),AST-0179,db-exe-179.corp.local,Executive,Critical,6.5,False,True,False,177,60.85,High,True
+CVE-2026-10012,SQL Injection in Enterprise Web Portal (Component v2.1),AST-0128,wks-eng-128.corp.local,Engineering,Low,7.9,True,True,False,64,60.85,High,False
+CVE-2026-10012,SQL Injection in Enterprise Web Portal (Component v2.1),AST-0114,cld-sal-114.corp.local,Sales,Low,7.9,True,True,False,64,60.85,High,True
+CVE-2026-10244,Cross-Site Scripting in Admin Console (Component v1.7),AST-0178,wks-leg-178.corp.local,Legal,Critical,6.6,False,True,False,161,60.81,High,True
+CVE-2026-10244,Cross-Site Scripting in Admin Console (Component v1.7),AST-0048,cld-sal-048.corp.local,Sales,Critical,6.6,False,True,False,161,60.81,High,True
+CVE-2026-10135,Buffer Overflow in TLS Library (Component v3.11),AST-0110,srv-exe-110.corp.local,Executive,High,8.5,False,True,False,153,60.69,High,True
+CVE-2026-10277,Information Disclosure in Cloud Metadata API (Component v7.9),AST-0074,net-exe-074.corp.local,Executive,Critical,6.1,False,True,False,226,60.59,High,True
+CVE-2026-10229,Path Traversal in Document Viewer (Component v7.4),AST-0006,cld-exe-006.corp.local,Executive,Critical,7.5,False,True,False,19,60.52,High,False
+CVE-2026-10229,Path Traversal in Document Viewer (Component v7.4),AST-0048,cld-sal-048.corp.local,Sales,Critical,7.5,False,True,False,19,60.52,High,True
+CVE-2026-10229,Path Traversal in Document Viewer (Component v7.4),AST-0100,db-sal-100.corp.local,Sales,Critical,7.5,False,True,False,19,60.52,High,True
+CVE-2026-10035,Buffer Overflow in TLS Library (Component v3.11),AST-0133,cld-sal-133.corp.local,Sales,High,8.2,False,True,True,185,60.37,High,False
+CVE-2026-10267,Information Disclosure in Cloud Metadata API (Component v5.5),AST-0046,db-fin-046.corp.local,Finance,Critical,6.6,False,True,False,144,60.35,High,True
+CVE-2026-10205,Buffer Overflow in TLS Library (Component v8.9),AST-0175,cld-fin-175.corp.local,Finance,High,7.1,False,True,False,345,60.35,High,True
+CVE-2026-10245,Buffer Overflow in TLS Library (Component v5.14),AST-0048,cld-sal-048.corp.local,Sales,Critical,7.4,False,True,True,23,60.23,High,False
+CVE-2026-10245,Buffer Overflow in TLS Library (Component v5.14),AST-0174,srv-it -174.corp.local,IT Ops,Critical,7.4,False,True,True,23,60.23,High,False
+CVE-2026-10245,Buffer Overflow in TLS Library (Component v5.14),AST-0100,db-sal-100.corp.local,Sales,Critical,7.4,False,True,True,23,60.23,High,False
+CVE-2026-10167,Information Disclosure in Cloud Metadata API (Component v7.13),AST-0150,cld-it -150.corp.local,IT Ops,Critical,5.6,False,True,False,283,60.15,High,True
+CVE-2026-10167,Information Disclosure in Cloud Metadata API (Component v7.13),AST-0108,srv-exe-108.corp.local,Executive,Critical,5.6,False,True,False,283,60.15,High,False
+CVE-2026-10079,Path Traversal in Document Viewer (Component v8.10),AST-0126,cld-it -126.corp.local,IT Ops,Critical,6.4,False,True,False,162,60.04,High,True
+CVE-2026-10129,Path Traversal in Document Viewer (Component v6.9),AST-0154,net-eng-154.corp.local,Engineering,High,7.1,False,True,False,329,59.91,Medium,True
+CVE-2026-10129,Path Traversal in Document Viewer (Component v6.9),AST-0053,srv-hr-053.corp.local,HR,High,7.1,False,True,False,329,59.91,Medium,True
+CVE-2026-10174,Cross-Site Scripting in Admin Console (Component v3.8),AST-0046,db-fin-046.corp.local,Finance,Critical,5.4,False,True,True,301,59.85,Medium,False
+CVE-2026-10174,Cross-Site Scripting in Admin Console (Component v3.8),AST-0048,cld-sal-048.corp.local,Sales,Critical,5.4,False,True,True,301,59.85,Medium,False
+CVE-2026-10065,Buffer Overflow in TLS Library (Component v3.1),AST-0006,cld-exe-006.corp.local,Executive,Critical,7.3,False,True,False,23,59.83,Medium,False
+CVE-2026-10065,Buffer Overflow in TLS Library (Component v3.1),AST-0082,db-sal-082.corp.local,Sales,Critical,7.3,False,True,False,23,59.83,Medium,True
+CVE-2026-10065,Buffer Overflow in TLS Library (Component v3.1),AST-0156,cld-mar-156.corp.local,Marketing,Critical,7.3,False,True,False,23,59.83,Medium,True
+CVE-2026-10159,Path Traversal in Document Viewer (Component v2.0),AST-0086,srv-mar-086.corp.local,Marketing,Critical,6.3,False,True,False,169,59.83,Medium,False
+CVE-2026-10159,Path Traversal in Document Viewer (Component v2.0),AST-0046,db-fin-046.corp.local,Finance,Critical,6.3,False,True,False,169,59.83,Medium,False
+CVE-2026-10114,Cross-Site Scripting in Admin Console (Component v1.6),AST-0070,wks-mar-070.corp.local,Marketing,High,7.0,False,True,False,327,59.46,Medium,True
+CVE-2026-10115,Buffer Overflow in TLS Library (Component v8.9),AST-0175,cld-fin-175.corp.local,Finance,High,7.4,False,True,True,264,59.33,Medium,False
+CVE-2026-10115,Buffer Overflow in TLS Library (Component v8.9),AST-0144,wks-it -144.corp.local,IT Ops,High,7.4,False,True,True,264,59.33,Medium,False
+CVE-2026-10154,Cross-Site Scripting in Admin Console (Component v3.10),AST-0111,db-sal-111.corp.local,Sales,Critical,6.0,False,True,False,190,59.21,Medium,True
+CVE-2026-10215,Buffer Overflow in TLS Library (Component v2.10),AST-0021,cld-sal-021.corp.local,Sales,High,7.5,False,True,True,237,58.99,Medium,False
+CVE-2026-10209,Path Traversal in Document Viewer (Component v3.6),AST-0145,net-hr-145.corp.local,HR,Critical,6.9,False,True,False,50,58.97,Medium,True
+CVE-2026-10209,Path Traversal in Document Viewer (Component v3.6),AST-0112,wks-eng-112.corp.local,Engineering,Critical,6.9,False,True,False,50,58.97,Medium,True
+CVE-2026-10009,Path Traversal in Document Viewer (Component v8.0),AST-0126,cld-it -126.corp.local,IT Ops,Critical,6.1,False,True,True,161,58.81,Medium,False
+CVE-2026-10007,Information Disclosure in Cloud Metadata API (Component v7.11),AST-0141,srv-hr-141.corp.local,HR,Critical,6.2,False,True,False,141,58.66,Medium,True
+CVE-2026-10149,Path Traversal in Document Viewer (Component v7.5),AST-0165,db-mar-165.corp.local,Marketing,Critical,6.7,False,True,True,67,58.64,Medium,False
+CVE-2026-10149,Path Traversal in Document Viewer (Component v7.5),AST-0111,db-sal-111.corp.local,Sales,Critical,6.7,False,True,True,67,58.64,Medium,False
+CVE-2026-10037,Information Disclosure in Cloud Metadata API (Component v3.0),AST-0131,db-sal-131.corp.local,Sales,High,7.0,False,True,False,288,58.39,Medium,True
+CVE-2026-10037,Information Disclosure in Cloud Metadata API (Component v3.0),AST-0053,srv-hr-053.corp.local,HR,High,7.0,False,True,False,288,58.39,Medium,True
+CVE-2026-10037,Information Disclosure in Cloud Metadata API (Component v3.0),AST-0170,net-fin-170.corp.local,Finance,High,7.0,False,True,False,288,58.39,Medium,True
+CVE-2026-10087,Information Disclosure in Cloud Metadata API (Component v1.9),AST-0002,srv-it -002.corp.local,IT Ops,Critical,5.9,False,True,False,169,58.23,Medium,False
+CVE-2026-10085,Buffer Overflow in TLS Library (Component v6.2),AST-0189,srv-mar-189.corp.local,Marketing,High,6.7,False,True,False,318,58.01,Medium,True
+CVE-2026-10211,Privilege Escalation in Linux Kernel Netfilter (Component v1.1),AST-0168,wks-leg-168.corp.local,Legal,Low,7.5,True,True,False,15,57.91,Medium,True
+CVE-2026-10211,Privilege Escalation in Linux Kernel Netfilter (Component v1.1),AST-0162,wks-fin-162.corp.local,Finance,Low,7.5,True,True,False,15,57.91,Medium,True
+CVE-2026-10107,Information Disclosure in Cloud Metadata API (Component v1.8),AST-0022,srv-eng-022.corp.local,Engineering,High,6.4,False,True,False,347,57.61,Medium,True
+CVE-2026-10214,Cross-Site Scripting in Admin Console (Component v2.1),AST-0055,srv-sal-055.corp.local,Sales,Critical,6.5,False,True,False,55,57.51,Medium,True
+CVE-2026-10214,Cross-Site Scripting in Admin Console (Component v2.1),AST-0059,net-fin-059.corp.local,Finance,Critical,6.5,False,True,False,55,57.51,Medium,True
+CVE-2026-10214,Cross-Site Scripting in Admin Console (Component v2.1),AST-0006,cld-exe-006.corp.local,Executive,Critical,6.5,False,True,False,55,57.51,Medium,False
+CVE-2026-10005,Buffer Overflow in TLS Library (Component v1.11),AST-0118,srv-sal-118.corp.local,Sales,High,7.6,False,True,False,167,57.48,Medium,False
+CVE-2026-10005,Buffer Overflow in TLS Library (Component v1.11),AST-0065,db-mar-065.corp.local,Marketing,High,7.6,False,True,False,167,57.48,Medium,True
+CVE-2026-10005,Buffer Overflow in TLS Library (Component v1.11),AST-0189,srv-mar-189.corp.local,Marketing,High,7.6,False,True,False,167,57.48,Medium,True
+CVE-2026-10044,Cross-Site Scripting in Admin Console (Component v3.2),AST-0003,srv-leg-003.corp.local,Legal,High,6.7,False,True,False,292,57.3,Medium,True
+CVE-2026-10161,Privilege Escalation in Linux Kernel Netfilter (Component v6.5),AST-0058,wks-leg-058.corp.local,Legal,Low,7.4,True,True,False,5,57.24,Medium,True
+CVE-2026-10219,Path Traversal in Document Viewer (Component v7.0),AST-0142,wks-sal-142.corp.local,Sales,Medium,8.0,False,True,False,361,56.89,Medium,True
+CVE-2026-10219,Path Traversal in Document Viewer (Component v7.0),AST-0013,cld-exe-013.corp.local,Executive,Medium,8.0,False,True,False,361,56.89,Medium,True
+CVE-2026-10139,Path Traversal in Document Viewer (Component v6.2),AST-0008,srv-exe-008.corp.local,Executive,High,6.6,False,True,False,288,56.79,Medium,True
+CVE-2026-10127,Information Disclosure in Cloud Metadata API (Component v8.13),AST-0157,net-fin-157.corp.local,Finance,Critical,5.8,False,True,True,124,56.6,Medium,False
+CVE-2026-10127,Information Disclosure in Cloud Metadata API (Component v8.13),AST-0179,db-exe-179.corp.local,Executive,Critical,5.8,False,True,True,124,56.6,Medium,False
+CVE-2026-10279,Path Traversal in Document Viewer (Component v2.10),AST-0061,db-hr-061.corp.local,HR,High,7.1,False,True,True,206,56.54,Medium,False
+CVE-2026-10179,Path Traversal in Document Viewer (Component v6.4),AST-0197,net-eng-197.corp.local,Engineering,Critical,6.3,False,True,True,49,56.54,Medium,False
+CVE-2026-10279,Path Traversal in Document Viewer (Component v2.10),AST-0144,wks-it -144.corp.local,IT Ops,High,7.1,False,True,True,206,56.54,Medium,False
+CVE-2026-10279,Path Traversal in Document Viewer (Component v2.10),AST-0005,wks-mar-005.corp.local,Marketing,High,7.1,False,True,True,206,56.54,Medium,False
+CVE-2026-10207,Information Disclosure in Cloud Metadata API (Component v1.6),AST-0156,cld-mar-156.corp.local,Marketing,Critical,5.1,False,True,False,223,56.51,Medium,True
+CVE-2026-10064,Cross-Site Scripting in Admin Console (Component v3.6),AST-0115,net-it -115.corp.local,IT Ops,Critical,5.3,False,True,False,191,56.43,Medium,False
+CVE-2026-10067,Information Disclosure in Cloud Metadata API (Component v2.13),AST-0186,srv-hr-186.corp.local,HR,Critical,5.7,False,True,False,125,56.22,Medium,False
+CVE-2026-10034,Cross-Site Scripting in Admin Console (Component v1.10),AST-0008,srv-exe-008.corp.local,Executive,High,6.6,False,True,False,267,56.22,Medium,False
+CVE-2026-10067,Information Disclosure in Cloud Metadata API (Component v2.13),AST-0059,net-fin-059.corp.local,Finance,Critical,5.7,False,True,False,125,56.22,Medium,False
+CVE-2026-10045,Buffer Overflow in TLS Library (Component v6.3),AST-0016,cld-exe-016.corp.local,Executive,High,7.4,False,True,True,150,56.21,Medium,False
+CVE-2026-10045,Buffer Overflow in TLS Library (Component v6.3),AST-0137,srv-it -137.corp.local,IT Ops,High,7.4,False,True,True,150,56.21,Medium,False
+CVE-2026-10299,Path Traversal in Document Viewer (Component v7.3),AST-0076,cld-exe-076.corp.local,Executive,High,6.8,False,True,False,233,56.08,Medium,True
+CVE-2026-10134,Cross-Site Scripting in Admin Console (Component v8.5),AST-0153,cld-leg-153.corp.local,Legal,High,6.8,False,True,True,226,55.89,Medium,False
+CVE-2026-10294,Cross-Site Scripting in Admin Console (Component v8.12),AST-0192,net-eng-192.corp.local,Engineering,High,6.4,False,True,False,281,55.8,Medium,True
+CVE-2026-10294,Cross-Site Scripting in Admin Console (Component v8.12),AST-0028,srv-sal-028.corp.local,Sales,High,6.4,False,True,False,281,55.8,Medium,True
+CVE-2026-10294,Cross-Site Scripting in Admin Console (Component v8.12),AST-0079,srv-hr-079.corp.local,HR,High,6.4,False,True,False,281,55.8,Medium,False
+CVE-2026-10029,Path Traversal in Document Viewer (Component v8.12),AST-0059,net-fin-059.corp.local,Finance,Critical,6.1,False,True,False,51,55.8,Medium,False
+CVE-2026-10294,Cross-Site Scripting in Admin Console (Component v8.12),AST-0170,net-fin-170.corp.local,Finance,High,6.4,False,True,False,281,55.8,Medium,True
+CVE-2026-10014,Cross-Site Scripting in Admin Console (Component v4.0),AST-0147,net-exe-147.corp.local,Executive,High,6.5,False,True,False,265,55.76,Medium,True
+CVE-2026-10014,Cross-Site Scripting in Admin Console (Component v4.0),AST-0036,wks-exe-036.corp.local,Executive,High,6.5,False,True,False,265,55.76,Medium,True
+CVE-2026-10197,Information Disclosure in Cloud Metadata API (Component v2.14),AST-0086,srv-mar-086.corp.local,Marketing,Critical,5.4,False,True,False,149,55.68,Medium,False
+CVE-2026-10137,Information Disclosure in Cloud Metadata API (Component v6.7),AST-0156,cld-mar-156.corp.local,Marketing,Critical,5.6,False,True,False,119,55.66,Medium,False
+CVE-2026-10194,Cross-Site Scripting in Admin Console (Component v6.6),AST-0003,srv-leg-003.corp.local,Legal,High,6.6,False,True,False,242,55.53,Medium,False
+CVE-2026-10194,Cross-Site Scripting in Admin Console (Component v6.6),AST-0192,net-eng-192.corp.local,Engineering,High,6.6,False,True,False,242,55.53,Medium,True
+CVE-2026-10177,Information Disclosure in Cloud Metadata API (Component v8.3),AST-0122,srv-hr-122.corp.local,HR,High,5.8,False,True,False,358,55.51,Medium,False
+CVE-2026-10055,Buffer Overflow in TLS Library (Component v2.12),AST-0167,wks-sal-167.corp.local,Sales,High,7.5,False,True,False,110,55.51,Medium,True
+CVE-2026-10187,Information Disclosure in Cloud Metadata API (Component v6.11),AST-0157,net-fin-157.corp.local,Finance,Critical,6.2,False,True,False,25,55.48,Medium,False
+CVE-2026-10099,Path Traversal in Document Viewer (Component v1.8),AST-0144,wks-it -144.corp.local,IT Ops,High,6.5,False,True,True,254,55.46,Medium,False
+CVE-2026-10145,Buffer Overflow in TLS Library (Component v5.4),AST-0019,db-eng-019.corp.local,Engineering,High,7.4,False,True,False,121,55.42,Medium,True
+CVE-2026-10145,Buffer Overflow in TLS Library (Component v5.4),AST-0092,cld-exe-092.corp.local,Executive,High,7.4,False,True,False,121,55.42,Medium,True
+CVE-2026-10195,Buffer Overflow in TLS Library (Component v6.9),AST-0098,srv-hr-098.corp.local,HR,High,7.2,False,True,False,142,55.19,Medium,True
+CVE-2026-10195,Buffer Overflow in TLS Library (Component v6.9),AST-0151,wks-mar-151.corp.local,Marketing,High,7.2,False,True,False,142,55.19,Medium,True
+CVE-2026-10269,Path Traversal in Document Viewer (Component v5.11),AST-0147,net-exe-147.corp.local,Executive,High,7.0,False,True,True,169,55.13,Medium,False
+CVE-2026-10269,Path Traversal in Document Viewer (Component v5.11),AST-0008,srv-exe-008.corp.local,Executive,High,7.0,False,True,True,169,55.13,Medium,False
+CVE-2026-10269,Path Traversal in Document Viewer (Component v5.11),AST-0019,db-eng-019.corp.local,Engineering,High,7.0,False,True,True,169,55.13,Medium,False
+CVE-2026-10285,Buffer Overflow in TLS Library (Component v5.1),AST-0192,net-eng-192.corp.local,Engineering,High,7.3,False,True,False,125,55.12,Medium,True
+CVE-2026-10285,Buffer Overflow in TLS Library (Component v5.1),AST-0003,srv-leg-003.corp.local,Legal,High,7.3,False,True,False,125,55.12,Medium,False
+CVE-2026-10247,Information Disclosure in Cloud Metadata API (Component v7.11),AST-0131,db-sal-131.corp.local,Sales,High,7.3,False,True,True,117,54.91,Medium,False
+CVE-2026-10049,Path Traversal in Document Viewer (Component v7.4),AST-0076,cld-exe-076.corp.local,Executive,High,7.3,False,True,False,113,54.8,Medium,True
+CVE-2026-10097,Information Disclosure in Cloud Metadata API (Component v3.2),AST-0045,wks-mar-045.corp.local,Marketing,High,6.2,False,True,False,255,54.29,Medium,False
+CVE-2026-10097,Information Disclosure in Cloud Metadata API (Component v3.2),AST-0110,srv-exe-110.corp.local,Executive,High,6.2,False,True,False,255,54.29,Medium,True
+CVE-2026-10004,Cross-Site Scripting in Admin Console (Component v7.7),AST-0065,db-mar-065.corp.local,Marketing,High,6.9,False,True,True,151,54.24,Medium,False
+CVE-2026-10004,Cross-Site Scripting in Admin Console (Component v7.7),AST-0124,cld-it -124.corp.local,IT Ops,High,6.9,False,True,True,151,54.24,Medium,False
+CVE-2026-10004,Cross-Site Scripting in Admin Console (Component v7.7),AST-0131,db-sal-131.corp.local,Sales,High,6.9,False,True,True,151,54.24,Medium,False
+CVE-2026-10225,Buffer Overflow in TLS Library (Component v6.13),AST-0034,wks-sal-034.corp.local,Sales,Medium,7.9,False,True,False,270,54.0,Medium,True
+CVE-2026-10155,Buffer Overflow in TLS Library (Component v4.0),AST-0063,wks-mar-063.corp.local,Marketing,Medium,7.9,False,True,False,269,53.97,Medium,True
+CVE-2026-10155,Buffer Overflow in TLS Library (Component v4.0),AST-0142,wks-sal-142.corp.local,Sales,Medium,7.9,False,True,False,269,53.97,Medium,True
+CVE-2026-10155,Buffer Overflow in TLS Library (Component v4.0),AST-0040,wks-fin-040.corp.local,Finance,Medium,7.9,False,True,False,269,53.97,Medium,True
+CVE-2026-10155,Buffer Overflow in TLS Library (Component v4.0),AST-0163,cld-it -163.corp.local,IT Ops,Medium,7.9,False,True,False,269,53.97,Medium,False
+CVE-2026-10155,Buffer Overflow in TLS Library (Component v4.0),AST-0089,wks-eng-089.corp.local,Engineering,Medium,7.9,False,True,False,269,53.97,Medium,False
+CVE-2026-10155,Buffer Overflow in TLS Library (Component v4.0),AST-0105,srv-leg-105.corp.local,Legal,Medium,7.9,False,True,False,269,53.97,Medium,True
+CVE-2026-10284,Cross-Site Scripting in Admin Console (Component v8.9),AST-0175,cld-fin-175.corp.local,Finance,High,5.5,False,True,False,343,53.9,Medium,True
+CVE-2026-10015,Buffer Overflow in TLS Library (Component v2.3),AST-0120,wks-leg-120.corp.local,Legal,Medium,7.4,False,True,False,339,53.89,Medium,True
+CVE-2026-10015,Buffer Overflow in TLS Library (Component v2.3),AST-0163,cld-it -163.corp.local,IT Ops,Medium,7.4,False,True,False,339,53.89,Medium,False
+CVE-2026-10047,Information Disclosure in Cloud Metadata API (Component v7.12),AST-0081,net-leg-081.corp.local,Legal,High,6.2,False,True,False,234,53.71,Medium,True
+CVE-2026-10047,Information Disclosure in Cloud Metadata API (Component v7.12),AST-0175,cld-fin-175.corp.local,Finance,High,6.2,False,True,False,234,53.71,Medium,True
+CVE-2026-10094,Cross-Site Scripting in Admin Console (Component v5.11),AST-0046,db-fin-046.corp.local,Finance,Critical,5.5,False,True,False,51,53.4,Medium,False
+CVE-2026-10059,Path Traversal in Document Viewer (Component v6.9),AST-0091,net-leg-091.corp.local,Legal,High,6.6,False,True,False,164,53.39,Medium,True
+CVE-2026-10105,Buffer Overflow in TLS Library (Component v2.7),AST-0083,wks-eng-083.corp.local,Engineering,Medium,7.4,False,True,True,320,53.37,Medium,False
+CVE-2026-10257,Information Disclosure in Cloud Metadata API (Component v4.0),AST-0042,wks-it -042.corp.local,IT Ops,High,6.5,False,True,False,177,53.35,Medium,True
+CVE-2026-10244,Cross-Site Scripting in Admin Console (Component v1.7),AST-0189,srv-mar-189.corp.local,Marketing,High,6.6,False,True,False,161,53.31,Medium,True
+CVE-2026-10244,Cross-Site Scripting in Admin Console (Component v1.7),AST-0077,db-leg-077.corp.local,Legal,High,6.6,False,True,False,161,53.31,Medium,True
+CVE-2026-10244,Cross-Site Scripting in Admin Console (Component v1.7),AST-0026,net-sal-026.corp.local,Sales,High,6.6,False,True,False,161,53.31,Medium,True
+CVE-2026-10184,Cross-Site Scripting in Admin Console (Component v6.9),AST-0036,wks-exe-036.corp.local,Executive,High,5.6,False,True,True,305,53.26,Medium,False
+CVE-2026-10135,Buffer Overflow in TLS Library (Component v3.11),AST-0129,srv-eng-129.corp.local,Engineering,Medium,8.5,False,True,False,153,53.19,Medium,True
+CVE-2026-10277,Information Disclosure in Cloud Metadata API (Component v7.9),AST-0003,srv-leg-003.corp.local,Legal,High,6.1,False,True,False,226,53.09,Medium,False
+CVE-2026-10035,Buffer Overflow in TLS Library (Component v3.11),AST-0120,wks-leg-120.corp.local,Legal,Medium,8.2,False,True,True,185,52.87,Medium,False
+CVE-2026-10267,Information Disclosure in Cloud Metadata API (Component v5.5),AST-0051,cld-hr-051.corp.local,HR,High,6.6,False,True,False,144,52.85,Medium,True
+CVE-2026-10205,Buffer Overflow in TLS Library (Component v8.9),AST-0198,cld-eng-198.corp.local,Engineering,Medium,7.1,False,True,False,345,52.85,Medium,False
+CVE-2026-10267,Information Disclosure in Cloud Metadata API (Component v5.5),AST-0185,srv-mar-185.corp.local,Marketing,High,6.6,False,True,False,144,52.85,Medium,True
+CVE-2026-10245,Buffer Overflow in TLS Library (Component v5.14),AST-0005,wks-mar-005.corp.local,Marketing,High,7.4,False,True,True,23,52.73,Medium,False
+CVE-2026-10245,Buffer Overflow in TLS Library (Component v5.14),AST-0098,srv-hr-098.corp.local,HR,High,7.4,False,True,True,23,52.73,Medium,False
+CVE-2026-10245,Buffer Overflow in TLS Library (Component v5.14),AST-0008,srv-exe-008.corp.local,Executive,High,7.4,False,True,True,23,52.73,Medium,False
+CVE-2026-10217,Information Disclosure in Cloud Metadata API (Component v1.5),AST-0110,srv-exe-110.corp.local,Executive,High,5.9,False,True,False,242,52.73,Medium,True
+CVE-2026-10167,Information Disclosure in Cloud Metadata API (Component v7.13),AST-0092,cld-exe-092.corp.local,Executive,High,5.6,False,True,False,283,52.65,Medium,True
+CVE-2026-10167,Information Disclosure in Cloud Metadata API (Component v7.13),AST-0098,srv-hr-098.corp.local,HR,High,5.6,False,True,False,283,52.65,Medium,True
+CVE-2026-10167,Information Disclosure in Cloud Metadata API (Component v7.13),AST-0192,net-eng-192.corp.local,Engineering,High,5.6,False,True,False,283,52.65,Medium,False
+CVE-2026-10079,Path Traversal in Document Viewer (Component v8.10),AST-0158,wks-it -158.corp.local,IT Ops,High,6.4,False,True,False,162,52.54,Medium,True
+CVE-2026-10079,Path Traversal in Document Viewer (Component v8.10),AST-0070,wks-mar-070.corp.local,Marketing,High,6.4,False,True,False,162,52.54,Medium,True
+CVE-2026-10079,Path Traversal in Document Viewer (Component v8.10),AST-0137,srv-it -137.corp.local,IT Ops,High,6.4,False,True,False,162,52.54,Medium,False
+CVE-2026-10259,Path Traversal in Document Viewer (Component v5.1),AST-0019,db-eng-019.corp.local,Engineering,High,6.6,False,True,False,129,52.43,Medium,True
+CVE-2026-10259,Path Traversal in Document Viewer (Component v5.1),AST-0021,cld-sal-021.corp.local,Sales,High,6.6,False,True,False,129,52.43,Medium,False
+CVE-2026-10259,Path Traversal in Document Viewer (Component v5.1),AST-0189,srv-mar-189.corp.local,Marketing,High,6.6,False,True,False,129,52.43,Medium,True
+CVE-2026-10129,Path Traversal in Document Viewer (Component v6.9),AST-0193,srv-exe-193.corp.local,Executive,Medium,7.1,False,True,False,329,52.41,Medium,True
+CVE-2026-10174,Cross-Site Scripting in Admin Console (Component v3.8),AST-0003,srv-leg-003.corp.local,Legal,High,5.4,False,True,True,301,52.35,Medium,False
+CVE-2026-10174,Cross-Site Scripting in Admin Console (Component v3.8),AST-0069,srv-sal-069.corp.local,Sales,High,5.4,False,True,True,301,52.35,Medium,False
+CVE-2026-10089,Path Traversal in Document Viewer (Component v3.9),AST-0012,db-sal-012.corp.local,Sales,High,6.9,False,True,False,76,52.18,Medium,True
+CVE-2026-10117,Information Disclosure in Cloud Metadata API (Component v2.13),AST-0036,wks-exe-036.corp.local,Executive,High,6.4,False,True,True,145,52.07,Medium,False
+CVE-2026-10114,Cross-Site Scripting in Admin Console (Component v1.6),AST-0105,srv-leg-105.corp.local,Legal,Medium,7.0,False,True,False,327,51.96,Medium,False
+CVE-2026-10114,Cross-Site Scripting in Admin Console (Component v1.6),AST-0117,wks-it -117.corp.local,IT Ops,Medium,7.0,False,True,False,327,51.96,Medium,True
+CVE-2026-10114,Cross-Site Scripting in Admin Console (Component v1.6),AST-0188,cld-sal-188.corp.local,Sales,Medium,7.0,False,True,False,327,51.96,Medium,True
+CVE-2026-10114,Cross-Site Scripting in Admin Console (Component v1.6),AST-0063,wks-mar-063.corp.local,Marketing,Medium,7.0,False,True,False,327,51.96,Medium,True
+CVE-2026-10115,Buffer Overflow in TLS Library (Component v8.9),AST-0010,srv-exe-010.corp.local,Executive,Medium,7.4,False,True,True,264,51.83,Medium,False
+CVE-2026-10115,Buffer Overflow in TLS Library (Component v8.9),AST-0195,wks-sal-195.corp.local,Sales,Medium,7.4,False,True,True,264,51.83,Medium,False
+CVE-2026-10115,Buffer Overflow in TLS Library (Component v8.9),AST-0117,wks-it -117.corp.local,IT Ops,Medium,7.4,False,True,True,264,51.83,Medium,False
+CVE-2026-10154,Cross-Site Scripting in Admin Console (Component v3.10),AST-0054,srv-leg-054.corp.local,Legal,High,6.0,False,True,False,190,51.71,Medium,True
+CVE-2026-10119,Path Traversal in Document Viewer (Component v5.4),AST-0147,net-exe-147.corp.local,Executive,High,6.3,False,True,True,143,51.62,Medium,False
+CVE-2026-10249,Path Traversal in Document Viewer (Component v2.12),AST-0122,srv-hr-122.corp.local,HR,High,5.9,False,True,False,200,51.58,Medium,False
+CVE-2026-10209,Path Traversal in Document Viewer (Component v3.6),AST-0092,cld-exe-092.corp.local,Executive,High,6.9,False,True,False,50,51.47,Medium,False
+CVE-2026-10209,Path Traversal in Document Viewer (Component v3.6),AST-0137,srv-it -137.corp.local,IT Ops,High,6.9,False,True,False,50,51.47,Medium,False
+CVE-2026-10209,Path Traversal in Document Viewer (Component v3.6),AST-0122,srv-hr-122.corp.local,HR,High,6.9,False,True,False,50,51.47,Medium,False
+CVE-2026-10239,Path Traversal in Document Viewer (Component v7.0),AST-0053,srv-hr-053.corp.local,HR,High,5.6,False,True,True,222,50.98,Medium,False
+CVE-2026-10037,Information Disclosure in Cloud Metadata API (Component v3.0),AST-0176,srv-hr-176.corp.local,HR,Medium,7.0,False,True,False,288,50.89,Medium,True
+CVE-2026-10037,Information Disclosure in Cloud Metadata API (Component v3.0),AST-0142,wks-sal-142.corp.local,Sales,Medium,7.0,False,True,False,288,50.89,Medium,False
+CVE-2026-10227,Information Disclosure in Cloud Metadata API (Component v7.11),AST-0005,wks-mar-005.corp.local,Marketing,High,5.4,False,True,False,245,50.81,Medium,True
+CVE-2026-10157,Information Disclosure in Cloud Metadata API (Component v1.0),AST-0169,net-leg-169.corp.local,Legal,Critical,5.1,False,True,False,14,50.78,Medium,True
+CVE-2026-10087,Information Disclosure in Cloud Metadata API (Component v1.9),AST-0076,cld-exe-076.corp.local,Executive,High,5.9,False,True,False,169,50.73,Medium,False
+CVE-2026-10087,Information Disclosure in Cloud Metadata API (Component v1.9),AST-0103,srv-exe-103.corp.local,Executive,High,5.9,False,True,False,169,50.73,Medium,True
+CVE-2026-10085,Buffer Overflow in TLS Library (Component v6.2),AST-0023,srv-mar-023.corp.local,Marketing,Medium,6.7,False,True,False,318,50.51,Medium,True
+CVE-2026-10075,Buffer Overflow in TLS Library (Component v5.13),AST-0063,wks-mar-063.corp.local,Marketing,Medium,7.5,False,True,False,193,50.29,Medium,True
+CVE-2026-10075,Buffer Overflow in TLS Library (Component v5.13),AST-0195,wks-sal-195.corp.local,Sales,Medium,7.5,False,True,False,193,50.29,Medium,True
+CVE-2026-10287,Information Disclosure in Cloud Metadata API (Component v2.13),AST-0137,srv-it -137.corp.local,IT Ops,High,5.8,False,True,True,164,50.19,Medium,False
+CVE-2026-10107,Information Disclosure in Cloud Metadata API (Component v1.8),AST-0078,wks-eng-078.corp.local,Engineering,Medium,6.4,False,True,False,347,50.11,Medium,True
+CVE-2026-10214,Cross-Site Scripting in Admin Console (Component v2.1),AST-0118,srv-sal-118.corp.local,Sales,High,6.5,False,True,False,55,50.01,Medium,False
+CVE-2026-10214,Cross-Site Scripting in Admin Console (Component v2.1),AST-0103,srv-exe-103.corp.local,Executive,High,6.5,False,True,False,55,50.01,Medium,True
+CVE-2026-10214,Cross-Site Scripting in Admin Console (Component v2.1),AST-0008,srv-exe-008.corp.local,Executive,High,6.5,False,True,False,55,50.01,Medium,False
+CVE-2026-10005,Buffer Overflow in TLS Library (Component v1.11),AST-0142,wks-sal-142.corp.local,Sales,Medium,7.6,False,True,False,167,49.98,Medium,False
+CVE-2026-10005,Buffer Overflow in TLS Library (Component v1.11),AST-0119,srv-mar-119.corp.local,Marketing,Medium,7.6,False,True,False,167,49.98,Medium,True
+CVE-2026-10005,Buffer Overflow in TLS Library (Component v1.11),AST-0004,wks-sal-004.corp.local,Sales,Medium,7.6,False,True,False,167,49.98,Medium,True
+CVE-2026-10164,Cross-Site Scripting in Admin Console (Component v6.14),AST-0154,net-eng-154.corp.local,Engineering,High,6.6,False,True,False,38,49.94,Medium,True
+CVE-2026-10164,Cross-Site Scripting in Admin Console (Component v6.14),AST-0008,srv-exe-008.corp.local,Executive,High,6.6,False,True,False,38,49.94,Medium,False
+CVE-2026-10164,Cross-Site Scripting in Admin Console (Component v6.14),AST-0067,net-it -067.corp.local,IT Ops,High,6.6,False,True,False,38,49.94,Medium,False
+CVE-2026-10165,Buffer Overflow in TLS Library (Component v6.5),AST-0198,cld-eng-198.corp.local,Engineering,Medium,7.5,False,True,False,176,49.82,Medium,False
+CVE-2026-10109,Path Traversal in Document Viewer (Component v6.3),AST-0192,net-eng-192.corp.local,Engineering,High,5.6,False,True,True,175,49.69,Medium,False
+CVE-2026-10219,Path Traversal in Document Viewer (Component v7.0),AST-0015,wks-it -015.corp.local,IT Ops,Low,8.0,False,True,False,361,49.39,Medium,False
+CVE-2026-10139,Path Traversal in Document Viewer (Component v6.2),AST-0163,cld-it -163.corp.local,IT Ops,Medium,6.6,False,True,False,288,49.29,Medium,False
+CVE-2026-10189,Path Traversal in Document Viewer (Component v3.6),AST-0153,cld-leg-153.corp.local,Legal,High,6.6,False,True,False,14,49.28,Medium,True
+CVE-2026-10127,Information Disclosure in Cloud Metadata API (Component v8.13),AST-0036,wks-exe-036.corp.local,Executive,High,5.8,False,True,True,124,49.1,Medium,False
+CVE-2026-10175,Buffer Overflow in TLS Library (Component v8.10),AST-0121,wks-leg-121.corp.local,Legal,Medium,7.5,False,True,True,148,49.05,Medium,False
+CVE-2026-10175,Buffer Overflow in TLS Library (Component v8.10),AST-0078,wks-eng-078.corp.local,Engineering,Medium,7.5,False,True,True,148,49.05,Medium,False
+CVE-2026-10279,Path Traversal in Document Viewer (Component v2.10),AST-0033,srv-fin-033.corp.local,Finance,Medium,7.1,False,True,True,206,49.04,Medium,False
+CVE-2026-10255,Buffer Overflow in TLS Library (Component v6.6),AST-0139,srv-fin-139.corp.local,Finance,Low,8.0,False,True,False,348,49.03,Medium,True
+CVE-2026-10064,Cross-Site Scripting in Admin Console (Component v3.6),AST-0005,wks-mar-005.corp.local,Marketing,High,5.3,False,True,False,191,48.93,Medium,True
+CVE-2026-10027,Information Disclosure in Cloud Metadata API (Component v8.2),AST-0023,srv-mar-023.corp.local,Marketing,Medium,6.9,False,True,False,230,48.9,Medium,True
+CVE-2026-10034,Cross-Site Scripting in Admin Console (Component v1.10),AST-0078,wks-eng-078.corp.local,Engineering,Medium,6.6,False,True,False,267,48.72,Medium,True
+CVE-2026-10067,Information Disclosure in Cloud Metadata API (Component v2.13),AST-0153,cld-leg-153.corp.local,Legal,High,5.7,False,True,False,125,48.72,Medium,True
+CVE-2026-10045,Buffer Overflow in TLS Library (Component v6.3),AST-0034,wks-sal-034.corp.local,Sales,Medium,7.4,False,True,True,150,48.71,Medium,False
+CVE-2026-10045,Buffer Overflow in TLS Library (Component v6.3),AST-0138,cld-eng-138.corp.local,Engineering,Medium,7.4,False,True,True,150,48.71,Medium,False
+CVE-2026-10299,Path Traversal in Document Viewer (Component v7.3),AST-0176,srv-hr-176.corp.local,HR,Medium,6.8,False,True,False,233,48.58,Medium,True
+CVE-2026-10299,Path Traversal in Document Viewer (Component v7.3),AST-0056,wks-fin-056.corp.local,Finance,Medium,6.8,False,True,False,233,48.58,Medium,False
+CVE-2026-10147,Information Disclosure in Cloud Metadata API (Component v3.6),AST-0014,cld-leg-014.corp.local,Legal,High,5.3,False,True,False,173,48.44,Medium,True
+CVE-2026-10024,Cross-Site Scripting in Admin Console (Component v8.13),AST-0140,wks-fin-140.corp.local,Finance,Medium,7.0,False,True,True,197,48.4,Medium,False
+CVE-2026-10024,Cross-Site Scripting in Admin Console (Component v8.13),AST-0138,cld-eng-138.corp.local,Engineering,Medium,7.0,False,True,True,197,48.4,Medium,False
+CVE-2026-10024,Cross-Site Scripting in Admin Console (Component v8.13),AST-0047,cld-hr-047.corp.local,HR,Medium,7.0,False,True,True,197,48.4,Medium,False
+CVE-2026-10029,Path Traversal in Document Viewer (Component v8.12),AST-0073,wks-mar-073.corp.local,Marketing,High,6.1,False,True,False,51,48.3,Medium,True
+CVE-2026-10029,Path Traversal in Document Viewer (Component v8.12),AST-0079,srv-hr-079.corp.local,HR,High,6.1,False,True,False,51,48.3,Medium,False
+CVE-2026-10014,Cross-Site Scripting in Admin Console (Component v4.0),AST-0040,wks-fin-040.corp.local,Finance,Medium,6.5,False,True,False,265,48.26,Medium,True
+CVE-2026-10197,Information Disclosure in Cloud Metadata API (Component v2.14),AST-0014,cld-leg-014.corp.local,Legal,High,5.4,False,True,False,149,48.18,Medium,True
+CVE-2026-10197,Information Disclosure in Cloud Metadata API (Component v2.14),AST-0012,db-sal-012.corp.local,Sales,High,5.4,False,True,False,149,48.18,Medium,True
+CVE-2026-10137,Information Disclosure in Cloud Metadata API (Component v6.7),AST-0124,cld-it -124.corp.local,IT Ops,High,5.6,False,True,False,119,48.16,Medium,True
+CVE-2026-10054,Cross-Site Scripting in Admin Console (Component v8.11),AST-0083,wks-eng-083.corp.local,Engineering,Medium,6.4,False,True,False,276,48.16,Medium,False
+CVE-2026-10054,Cross-Site Scripting in Admin Console (Component v8.11),AST-0013,cld-exe-013.corp.local,Executive,Medium,6.4,False,True,False,276,48.16,Medium,True
+CVE-2026-10194,Cross-Site Scripting in Admin Console (Component v6.6),AST-0172,wks-mar-172.corp.local,Marketing,Medium,6.6,False,True,False,242,48.03,Medium,True
+CVE-2026-10177,Information Disclosure in Cloud Metadata API (Component v8.3),AST-0004,wks-sal-004.corp.local,Sales,Medium,5.8,False,True,False,358,48.01,Medium,True
+CVE-2026-10177,Information Disclosure in Cloud Metadata API (Component v8.3),AST-0020,wks-sal-020.corp.local,Sales,Medium,5.8,False,True,False,358,48.01,Medium,True
+CVE-2026-10177,Information Disclosure in Cloud Metadata API (Component v8.3),AST-0010,srv-exe-010.corp.local,Executive,Medium,5.8,False,True,False,358,48.01,Medium,True
+CVE-2026-10055,Buffer Overflow in TLS Library (Component v2.12),AST-0034,wks-sal-034.corp.local,Sales,Medium,7.5,False,True,False,110,48.01,Medium,True
+CVE-2026-10055,Buffer Overflow in TLS Library (Component v2.12),AST-0117,wks-it -117.corp.local,IT Ops,Medium,7.5,False,True,False,110,48.01,Medium,True
+CVE-2026-10177,Information Disclosure in Cloud Metadata API (Component v8.3),AST-0119,srv-mar-119.corp.local,Marketing,Medium,5.8,False,True,False,358,48.01,Medium,True
+CVE-2026-10099,Path Traversal in Document Viewer (Component v1.8),AST-0018,srv-hr-018.corp.local,HR,Medium,6.5,False,True,True,254,47.96,Medium,False
+CVE-2026-10235,Buffer Overflow in TLS Library (Component v1.5),AST-0031,wks-eng-031.corp.local,Engineering,Low,8.4,False,True,False,246,47.84,Medium,True
+CVE-2026-10195,Buffer Overflow in TLS Library (Component v6.9),AST-0121,wks-leg-121.corp.local,Legal,Medium,7.2,False,True,False,142,47.69,Medium,True
+CVE-2026-10084,Cross-Site Scripting in Admin Console (Component v6.9),AST-0131,db-sal-131.corp.local,Sales,High,5.9,False,True,False,58,47.69,Medium,False
+CVE-2026-10269,Path Traversal in Document Viewer (Component v5.11),AST-0020,wks-sal-020.corp.local,Sales,Medium,7.0,False,True,True,169,47.63,Medium,False
+CVE-2026-10254,Cross-Site Scripting in Admin Console (Component v6.7),AST-0182,srv-hr-182.corp.local,HR,Medium,6.9,False,True,False,182,47.59,Medium,True
+CVE-2026-10254,Cross-Site Scripting in Admin Console (Component v6.7),AST-0090,cld-mar-090.corp.local,Marketing,Medium,6.9,False,True,False,182,47.59,Medium,True
+CVE-2026-10254,Cross-Site Scripting in Admin Console (Component v6.7),AST-0138,cld-eng-138.corp.local,Engineering,Medium,6.9,False,True,False,182,47.59,Medium,True
+CVE-2026-10125,Buffer Overflow in TLS Library (Component v2.7),AST-0142,wks-sal-142.corp.local,Sales,Medium,7.6,False,True,False,80,47.59,Medium,False
+CVE-2026-10125,Buffer Overflow in TLS Library (Component v2.7),AST-0017,wks-it -017.corp.local,IT Ops,Medium,7.6,False,True,False,80,47.59,Medium,True
+CVE-2026-10144,Cross-Site Scripting in Admin Console (Component v4.5),AST-0073,wks-mar-073.corp.local,Marketing,High,5.4,False,True,False,124,47.5,Medium,False
+CVE-2026-10069,Path Traversal in Document Viewer (Component v2.6),AST-0004,wks-sal-004.corp.local,Sales,Medium,6.1,False,True,False,290,47.35,Medium,True
+CVE-2026-10049,Path Traversal in Document Viewer (Component v7.4),AST-0180,wks-hr-180.corp.local,HR,Medium,7.3,False,True,False,113,47.3,Medium,True
+CVE-2026-10004,Cross-Site Scripting in Admin Console (Component v7.7),AST-0040,wks-fin-040.corp.local,Finance,Medium,6.9,False,True,True,151,46.74,Medium,False
+CVE-2026-10265,Buffer Overflow in TLS Library (Component v7.4),AST-0166,wks-it -166.corp.local,IT Ops,Low,7.4,False,True,False,350,46.69,Medium,True
+CVE-2026-10284,Cross-Site Scripting in Admin Console (Component v8.9),AST-0062,wks-mar-062.corp.local,Marketing,Medium,5.5,False,True,False,343,46.4,Medium,True
+CVE-2026-10015,Buffer Overflow in TLS Library (Component v2.3),AST-0060,wks-exe-060.corp.local,Executive,Low,7.4,False,True,False,339,46.39,Medium,True
+CVE-2026-10015,Buffer Overflow in TLS Library (Component v2.3),AST-0072,wks-mar-072.corp.local,Marketing,Low,7.4,False,True,False,339,46.39,Medium,True
+CVE-2026-10204,Cross-Site Scripting in Admin Console (Component v8.5),AST-0123,wks-hr-123.corp.local,HR,Medium,7.7,False,True,True,9,46.05,Medium,False
+CVE-2026-10204,Cross-Site Scripting in Admin Console (Component v8.5),AST-0119,srv-mar-119.corp.local,Marketing,Medium,7.7,False,True,True,9,46.05,Medium,False
+CVE-2026-10204,Cross-Site Scripting in Admin Console (Component v8.5),AST-0040,wks-fin-040.corp.local,Finance,Medium,7.7,False,True,True,9,46.05,Medium,False
+CVE-2026-10204,Cross-Site Scripting in Admin Console (Component v8.5),AST-0163,cld-it -163.corp.local,IT Ops,Medium,7.7,False,True,True,9,46.05,Medium,False
+CVE-2026-10094,Cross-Site Scripting in Admin Console (Component v5.11),AST-0008,srv-exe-008.corp.local,Executive,High,5.5,False,True,False,51,45.9,Medium,False
+CVE-2026-10094,Cross-Site Scripting in Admin Console (Component v5.11),AST-0144,wks-it -144.corp.local,IT Ops,High,5.5,False,True,False,51,45.9,Medium,True
+CVE-2026-10105,Buffer Overflow in TLS Library (Component v2.7),AST-0161,cld-sal-161.corp.local,Sales,Low,7.4,False,True,True,320,45.87,Medium,False
+CVE-2026-10105,Buffer Overflow in TLS Library (Component v2.7),AST-0143,wks-exe-143.corp.local,Executive,Low,7.4,False,True,True,320,45.87,Medium,False
+CVE-2026-10105,Buffer Overflow in TLS Library (Component v2.7),AST-0107,wks-mar-107.corp.local,Marketing,Low,7.4,False,True,True,320,45.87,Medium,False
+CVE-2026-10257,Information Disclosure in Cloud Metadata API (Component v4.0),AST-0198,cld-eng-198.corp.local,Engineering,Medium,6.5,False,True,False,177,45.85,Medium,False
+CVE-2026-10244,Cross-Site Scripting in Admin Console (Component v1.7),AST-0121,wks-leg-121.corp.local,Legal,Medium,6.6,False,True,False,161,45.81,Medium,True
+CVE-2026-10244,Cross-Site Scripting in Admin Console (Component v1.7),AST-0182,srv-hr-182.corp.local,HR,Medium,6.6,False,True,False,161,45.81,Medium,True
+CVE-2026-10184,Cross-Site Scripting in Admin Console (Component v6.9),AST-0062,wks-mar-062.corp.local,Marketing,Medium,5.6,False,True,True,305,45.76,Medium,False
+CVE-2026-10184,Cross-Site Scripting in Admin Console (Component v6.9),AST-0011,wks-fin-011.corp.local,Finance,Medium,5.6,False,True,True,305,45.76,Medium,False
+CVE-2026-10135,Buffer Overflow in TLS Library (Component v3.11),AST-0031,wks-eng-031.corp.local,Engineering,Low,8.5,False,True,False,153,45.69,Medium,True
+CVE-2026-10295,Buffer Overflow in TLS Library (Component v3.7),AST-0057,wks-mar-057.corp.local,Marketing,Low,7.6,False,True,False,281,45.6,Medium,True
+CVE-2026-10277,Information Disclosure in Cloud Metadata API (Component v7.9),AST-0071,srv-sal-071.corp.local,Sales,Medium,6.1,False,True,False,226,45.59,Medium,True
+CVE-2026-10277,Information Disclosure in Cloud Metadata API (Component v7.9),AST-0120,wks-leg-120.corp.local,Legal,Medium,6.1,False,True,False,226,45.59,Medium,True
+CVE-2026-10277,Information Disclosure in Cloud Metadata API (Component v7.9),AST-0196,wks-fin-196.corp.local,Finance,Medium,6.1,False,True,False,226,45.59,Medium,True
+CVE-2026-10057,Information Disclosure in Cloud Metadata API (Component v6.2),AST-0056,wks-fin-056.corp.local,Finance,Medium,6.3,False,True,False,193,45.49,Medium,False
+CVE-2026-10057,Information Disclosure in Cloud Metadata API (Component v6.2),AST-0004,wks-sal-004.corp.local,Sales,Medium,6.3,False,True,False,193,45.49,Medium,False
+CVE-2026-10274,Cross-Site Scripting in Admin Console (Component v6.9),AST-0110,srv-exe-110.corp.local,Executive,High,5.7,False,True,False,5,45.44,Medium,True
+CVE-2026-10035,Buffer Overflow in TLS Library (Component v3.11),AST-0050,wks-exe-050.corp.local,Executive,Low,8.2,False,True,True,185,45.37,Medium,False
+CVE-2026-10205,Buffer Overflow in TLS Library (Component v8.9),AST-0127,wks-hr-127.corp.local,HR,Low,7.1,False,True,False,345,45.35,Medium,False
+CVE-2026-10205,Buffer Overflow in TLS Library (Component v8.9),AST-0149,wks-fin-149.corp.local,Finance,Low,7.1,False,True,False,345,45.35,Medium,True
+CVE-2026-10205,Buffer Overflow in TLS Library (Component v8.9),AST-0107,wks-mar-107.corp.local,Marketing,Low,7.1,False,True,False,345,45.35,Medium,True
+CVE-2026-10267,Information Disclosure in Cloud Metadata API (Component v5.5),AST-0177,wks-eng-177.corp.local,Engineering,Medium,6.6,False,True,False,144,45.35,Medium,True
+CVE-2026-10267,Information Disclosure in Cloud Metadata API (Component v5.5),AST-0125,wks-it -125.corp.local,IT Ops,Medium,6.6,False,True,False,144,45.35,Medium,True
+CVE-2026-10205,Buffer Overflow in TLS Library (Component v8.9),AST-0064,wks-it -064.corp.local,IT Ops,Low,7.1,False,True,False,345,45.35,Medium,True
+CVE-2026-10217,Information Disclosure in Cloud Metadata API (Component v1.5),AST-0049,srv-eng-049.corp.local,Engineering,Medium,5.9,False,True,False,242,45.23,Medium,False
+CVE-2026-10217,Information Disclosure in Cloud Metadata API (Component v1.5),AST-0089,wks-eng-089.corp.local,Engineering,Medium,5.9,False,True,False,242,45.23,Medium,False
+CVE-2026-10217,Information Disclosure in Cloud Metadata API (Component v1.5),AST-0195,wks-sal-195.corp.local,Sales,Medium,5.9,False,True,False,242,45.23,Medium,True
+CVE-2026-10237,Information Disclosure in Cloud Metadata API (Component v3.6),AST-0056,wks-fin-056.corp.local,Finance,Medium,6.3,False,True,True,183,45.21,Medium,False
+CVE-2026-10167,Information Disclosure in Cloud Metadata API (Component v7.13),AST-0033,srv-fin-033.corp.local,Finance,Medium,5.6,False,True,False,283,45.15,Medium,True
+CVE-2026-10017,Information Disclosure in Cloud Metadata API (Component v4.13),AST-0140,wks-fin-140.corp.local,Finance,Medium,5.1,False,True,False,355,45.13,Medium,True
+CVE-2026-10079,Path Traversal in Document Viewer (Component v8.10),AST-0089,wks-eng-089.corp.local,Engineering,Medium,6.4,False,True,False,162,45.04,Medium,False
+CVE-2026-10079,Path Traversal in Document Viewer (Component v8.10),AST-0039,srv-hr-039.corp.local,HR,Medium,6.4,False,True,False,162,45.04,Medium,True
+CVE-2026-10129,Path Traversal in Document Viewer (Component v6.9),AST-0080,wks-fin-080.corp.local,Finance,Low,7.1,False,True,False,329,44.91,Medium,True
+CVE-2026-10129,Path Traversal in Document Viewer (Component v6.9),AST-0085,srv-it -085.corp.local,IT Ops,Low,7.1,False,True,False,329,44.91,Medium,True
+CVE-2026-10174,Cross-Site Scripting in Admin Console (Component v3.8),AST-0117,wks-it -117.corp.local,IT Ops,Medium,5.4,False,True,True,301,44.85,Medium,False
+CVE-2026-10065,Buffer Overflow in TLS Library (Component v3.1),AST-0078,wks-eng-078.corp.local,Engineering,Medium,7.3,False,True,False,23,44.83,Medium,False
+CVE-2026-10159,Path Traversal in Document Viewer (Component v2.0),AST-0119,srv-mar-119.corp.local,Marketing,Medium,6.3,False,True,False,169,44.83,Medium,False
+CVE-2026-10159,Path Traversal in Document Viewer (Component v2.0),AST-0140,wks-fin-140.corp.local,Finance,Medium,6.3,False,True,False,169,44.83,Medium,True
+CVE-2026-10159,Path Traversal in Document Viewer (Component v2.0),AST-0007,cld-leg-007.corp.local,Legal,Medium,6.3,False,True,False,169,44.83,Medium,False
+CVE-2026-10089,Path Traversal in Document Viewer (Component v3.9),AST-0039,srv-hr-039.corp.local,HR,Medium,6.9,False,True,False,76,44.68,Medium,True
+CVE-2026-10114,Cross-Site Scripting in Admin Console (Component v1.6),AST-0187,wks-hr-187.corp.local,HR,Low,7.0,False,True,False,327,44.46,Medium,True
+CVE-2026-10264,Cross-Site Scripting in Admin Console (Component v1.0),AST-0032,srv-fin-032.corp.local,Finance,Medium,5.9,False,True,False,210,44.35,Medium,False
+CVE-2026-10154,Cross-Site Scripting in Admin Console (Component v3.10),AST-0040,wks-fin-040.corp.local,Finance,Medium,6.0,False,True,False,190,44.21,Medium,True
+CVE-2026-10154,Cross-Site Scripting in Admin Console (Component v3.10),AST-0195,wks-sal-195.corp.local,Sales,Medium,6.0,False,True,False,190,44.21,Medium,False
+CVE-2026-10119,Path Traversal in Document Viewer (Component v5.4),AST-0027,cld-hr-027.corp.local,HR,Medium,6.3,False,True,True,143,44.12,Medium,False
+CVE-2026-10249,Path Traversal in Document Viewer (Component v2.12),AST-0047,cld-hr-047.corp.local,HR,Medium,5.9,False,True,False,200,44.08,Medium,True
+CVE-2026-10249,Path Traversal in Document Viewer (Component v2.12),AST-0177,wks-eng-177.corp.local,Engineering,Medium,5.9,False,True,False,200,44.08,Medium,True
+CVE-2026-10209,Path Traversal in Document Viewer (Component v3.6),AST-0089,wks-eng-089.corp.local,Engineering,Medium,6.9,False,True,False,50,43.97,Medium,False
+CVE-2026-10007,Information Disclosure in Cloud Metadata API (Component v7.11),AST-0195,wks-sal-195.corp.local,Sales,Medium,6.2,False,True,False,141,43.66,Medium,False
+CVE-2026-10007,Information Disclosure in Cloud Metadata API (Component v7.11),AST-0041,srv-it -041.corp.local,IT Ops,Medium,6.2,False,True,False,141,43.66,Medium,True
+CVE-2026-10007,Information Disclosure in Cloud Metadata API (Component v7.11),AST-0047,cld-hr-047.corp.local,HR,Medium,6.2,False,True,False,141,43.66,Medium,True
+CVE-2026-10275,Buffer Overflow in TLS Library (Component v1.8),AST-0107,wks-mar-107.corp.local,Marketing,Low,7.3,False,True,False,244,43.38,Medium,True
+CVE-2026-10227,Information Disclosure in Cloud Metadata API (Component v7.11),AST-0063,wks-mar-063.corp.local,Marketing,Medium,5.4,False,True,False,245,43.31,Medium,False
+CVE-2026-10075,Buffer Overflow in TLS Library (Component v5.13),AST-0194,wks-exe-194.corp.local,Executive,Low,7.5,False,True,False,193,42.79,Medium,True
+CVE-2026-10287,Information Disclosure in Cloud Metadata API (Component v2.13),AST-0083,wks-eng-083.corp.local,Engineering,Medium,5.8,False,True,True,164,42.69,Medium,False
+CVE-2026-10107,Information Disclosure in Cloud Metadata API (Component v1.8),AST-0184,srv-exe-184.corp.local,Executive,Low,6.4,False,True,False,347,42.61,Medium,True
+CVE-2026-10107,Information Disclosure in Cloud Metadata API (Component v1.8),AST-0084,cld-it -084.corp.local,IT Ops,Low,6.4,False,True,False,347,42.61,Medium,True
+CVE-2026-10107,Information Disclosure in Cloud Metadata API (Component v1.8),AST-0146,wks-leg-146.corp.local,Legal,Low,6.4,False,True,False,347,42.61,Medium,True
+CVE-2026-10107,Information Disclosure in Cloud Metadata API (Component v1.8),AST-0159,srv-eng-159.corp.local,Engineering,Low,6.4,False,True,False,347,42.61,Medium,True
+CVE-2026-10214,Cross-Site Scripting in Admin Console (Component v2.1),AST-0096,wks-mar-096.corp.local,Marketing,Medium,6.5,False,True,False,55,42.51,Medium,True
+CVE-2026-10005,Buffer Overflow in TLS Library (Component v1.11),AST-0171,srv-hr-171.corp.local,HR,Low,7.6,False,True,False,167,42.48,Medium,True
+CVE-2026-10044,Cross-Site Scripting in Admin Console (Component v3.2),AST-0114,cld-sal-114.corp.local,Sales,Low,6.7,False,True,False,292,42.3,Medium,False
+CVE-2026-10109,Path Traversal in Document Viewer (Component v6.3),AST-0032,srv-fin-032.corp.local,Finance,Medium,5.6,False,True,True,175,42.19,Medium,False
+CVE-2026-10139,Path Traversal in Document Viewer (Component v6.2),AST-0072,wks-mar-072.corp.local,Marketing,Low,6.6,False,True,False,288,41.79,Medium,True
+CVE-2026-10139,Path Traversal in Document Viewer (Component v6.2),AST-0085,srv-it -085.corp.local,IT Ops,Low,6.6,False,True,False,288,41.79,Medium,True
+CVE-2026-10139,Path Traversal in Document Viewer (Component v6.2),AST-0025,wks-mar-025.corp.local,Marketing,Low,6.6,False,True,False,288,41.79,Medium,True
+CVE-2026-10179,Path Traversal in Document Viewer (Component v6.4),AST-0032,srv-fin-032.corp.local,Finance,Medium,6.3,False,True,True,49,41.54,Medium,False
+CVE-2026-10179,Path Traversal in Document Viewer (Component v6.4),AST-0138,cld-eng-138.corp.local,Engineering,Medium,6.3,False,True,True,49,41.54,Medium,False
+CVE-2026-10179,Path Traversal in Document Viewer (Component v6.4),AST-0017,wks-it -017.corp.local,IT Ops,Medium,6.3,False,True,True,49,41.54,Medium,False
+CVE-2026-10279,Path Traversal in Document Viewer (Component v2.10),AST-0199,wks-leg-199.corp.local,Legal,Low,7.1,False,True,True,206,41.54,Medium,False
+CVE-2026-10207,Information Disclosure in Cloud Metadata API (Component v1.6),AST-0032,srv-fin-032.corp.local,Finance,Medium,5.1,False,True,False,223,41.51,Medium,False
+CVE-2026-10064,Cross-Site Scripting in Admin Console (Component v3.6),AST-0129,srv-eng-129.corp.local,Engineering,Medium,5.3,False,True,False,191,41.43,Medium,True
+CVE-2026-10064,Cross-Site Scripting in Admin Console (Component v3.6),AST-0101,wks-it -101.corp.local,IT Ops,Medium,5.3,False,True,False,191,41.43,Medium,True
+CVE-2026-10034,Cross-Site Scripting in Admin Console (Component v1.10),AST-0094,wks-it -094.corp.local,IT Ops,Low,6.6,False,True,False,267,41.22,Medium,True
+CVE-2026-10034,Cross-Site Scripting in Admin Console (Component v1.10),AST-0099,wks-eng-099.corp.local,Engineering,Low,6.6,False,True,False,267,41.22,Medium,False
+CVE-2026-10034,Cross-Site Scripting in Admin Console (Component v1.10),AST-0031,wks-eng-031.corp.local,Engineering,Low,6.6,False,True,False,267,41.22,Medium,False
+CVE-2026-10034,Cross-Site Scripting in Admin Console (Component v1.10),AST-0015,wks-it -015.corp.local,IT Ops,Low,6.6,False,True,False,267,41.22,Medium,False
+CVE-2026-10034,Cross-Site Scripting in Admin Console (Component v1.10),AST-0155,cld-exe-155.corp.local,Executive,Low,6.6,False,True,False,267,41.22,Medium,True
+CVE-2026-10067,Information Disclosure in Cloud Metadata API (Component v2.13),AST-0013,cld-exe-013.corp.local,Executive,Medium,5.7,False,True,False,125,41.22,Medium,False
+CVE-2026-10045,Buffer Overflow in TLS Library (Component v6.3),AST-0043,wks-fin-043.corp.local,Finance,Low,7.4,False,True,True,150,41.21,Medium,False
+CVE-2026-10045,Buffer Overflow in TLS Library (Component v6.3),AST-0057,wks-mar-057.corp.local,Marketing,Low,7.4,False,True,True,150,41.21,Medium,False
+CVE-2026-10289,Path Traversal in Document Viewer (Component v4.2),AST-0129,srv-eng-129.corp.local,Engineering,Medium,6.3,False,True,False,35,41.16,Medium,True
+CVE-2026-10299,Path Traversal in Document Viewer (Component v7.3),AST-0181,wks-mar-181.corp.local,Marketing,Low,6.8,False,True,False,233,41.08,Medium,True
+CVE-2026-10299,Path Traversal in Document Viewer (Component v7.3),AST-0025,wks-mar-025.corp.local,Marketing,Low,6.8,False,True,False,233,41.08,Medium,True
+CVE-2026-10134,Cross-Site Scripting in Admin Console (Component v8.5),AST-0114,cld-sal-114.corp.local,Sales,Low,6.8,False,True,True,226,40.89,Medium,False
+CVE-2026-10134,Cross-Site Scripting in Admin Console (Component v8.5),AST-0130,wks-eng-130.corp.local,Engineering,Low,6.8,False,True,True,226,40.89,Medium,False
+CVE-2026-10029,Path Traversal in Document Viewer (Component v8.12),AST-0142,wks-sal-142.corp.local,Sales,Medium,6.1,False,True,False,51,40.8,Medium,False
+CVE-2026-10294,Cross-Site Scripting in Admin Console (Component v8.12),AST-0190,wks-fin-190.corp.local,Finance,Low,6.4,False,True,False,281,40.8,Medium,True
+CVE-2026-10054,Cross-Site Scripting in Admin Console (Component v8.11),AST-0109,cld-leg-109.corp.local,Legal,Low,6.4,False,True,False,276,40.66,Medium,True
+CVE-2026-10194,Cross-Site Scripting in Admin Console (Component v6.6),AST-0171,srv-hr-171.corp.local,HR,Low,6.6,False,True,False,242,40.53,Medium,True
+CVE-2026-10055,Buffer Overflow in TLS Library (Component v2.12),AST-0104,srv-exe-104.corp.local,Executive,Low,7.5,False,True,False,110,40.51,Medium,True
+CVE-2026-10177,Information Disclosure in Cloud Metadata API (Component v8.3),AST-0139,srv-fin-139.corp.local,Finance,Low,5.8,False,True,False,358,40.51,Medium,True
+CVE-2026-10055,Buffer Overflow in TLS Library (Component v2.12),AST-0134,wks-mar-134.corp.local,Marketing,Low,7.5,False,True,False,110,40.51,Medium,False
+CVE-2026-10187,Information Disclosure in Cloud Metadata API (Component v6.11),AST-0062,wks-mar-062.corp.local,Marketing,Medium,6.2,False,True,False,25,40.48,Medium,True
+CVE-2026-10145,Buffer Overflow in TLS Library (Component v5.4),AST-0058,wks-leg-058.corp.local,Legal,Low,7.4,False,True,False,121,40.42,Medium,True
+CVE-2026-10025,Buffer Overflow in TLS Library (Component v4.14),AST-0114,cld-sal-114.corp.local,Sales,Low,7.5,False,True,True,104,40.35,Medium,False
+CVE-2026-10084,Cross-Site Scripting in Admin Console (Component v6.9),AST-0007,cld-leg-007.corp.local,Legal,Medium,5.9,False,True,False,58,40.19,Medium,False
+CVE-2026-10269,Path Traversal in Document Viewer (Component v5.11),AST-0194,wks-exe-194.corp.local,Executive,Low,7.0,False,True,True,169,40.13,Medium,False
+CVE-2026-10269,Path Traversal in Document Viewer (Component v5.11),AST-0031,wks-eng-031.corp.local,Engineering,Low,7.0,False,True,True,169,40.13,Medium,False
+CVE-2026-10285,Buffer Overflow in TLS Library (Component v5.1),AST-0107,wks-mar-107.corp.local,Marketing,Low,7.3,False,True,False,125,40.12,Medium,True
+CVE-2026-10254,Cross-Site Scripting in Admin Console (Component v6.7),AST-0139,srv-fin-139.corp.local,Finance,Low,6.9,False,True,False,182,40.09,Medium,True
+CVE-2026-10254,Cross-Site Scripting in Admin Console (Component v6.7),AST-0037,wks-leg-037.corp.local,Legal,Low,6.9,False,True,False,182,40.09,Medium,True
+CVE-2026-10254,Cross-Site Scripting in Admin Console (Component v6.7),AST-0106,cld-mar-106.corp.local,Marketing,Low,6.9,False,True,False,182,40.09,Medium,True
+CVE-2026-10104,Cross-Site Scripting in Admin Console (Component v7.12),AST-0114,cld-sal-114.corp.local,Sales,Low,7.1,False,True,False,147,39.93,Low,False
+CVE-2026-10104,Cross-Site Scripting in Admin Console (Component v7.12),AST-0171,srv-hr-171.corp.local,HR,Low,7.1,False,True,False,147,39.93,Low,True
+CVE-2026-10019,Path Traversal in Document Viewer (Component v5.14),AST-0057,wks-mar-057.corp.local,Marketing,Low,6.5,False,True,True,234,39.91,Low,False
+CVE-2026-10019,Path Traversal in Document Viewer (Component v5.14),AST-0068,srv-it -068.corp.local,IT Ops,Low,6.5,False,True,True,234,39.91,Low,False
+CVE-2026-10069,Path Traversal in Document Viewer (Component v2.6),AST-0183,wks-hr-183.corp.local,HR,Low,6.1,False,True,False,290,39.85,Low,True
+CVE-2026-10077,Information Disclosure in Cloud Metadata API (Component v7.6),AST-0135,wks-sal-135.corp.local,Sales,Low,5.7,False,True,True,332,39.4,Low,False
+CVE-2026-10199,Path Traversal in Document Viewer (Component v7.8),AST-0181,wks-mar-181.corp.local,Marketing,Low,6.6,False,True,False,196,39.27,Low,True
+CVE-2026-10004,Cross-Site Scripting in Admin Console (Component v7.7),AST-0114,cld-sal-114.corp.local,Sales,Low,6.9,False,True,True,151,39.24,Low,False
+CVE-2026-10004,Cross-Site Scripting in Admin Console (Component v7.7),AST-0058,wks-leg-058.corp.local,Legal,Low,6.9,False,True,True,151,39.24,Low,False
+CVE-2026-10185,Buffer Overflow in TLS Library (Component v7.11),AST-0080,wks-fin-080.corp.local,Finance,Low,7.1,False,True,False,112,38.97,Low,True
+CVE-2026-10284,Cross-Site Scripting in Admin Console (Component v8.9),AST-0149,wks-fin-149.corp.local,Finance,Low,5.5,False,True,False,343,38.9,Low,True
+CVE-2026-10284,Cross-Site Scripting in Admin Console (Component v8.9),AST-0181,wks-mar-181.corp.local,Marketing,Low,5.5,False,True,False,343,38.9,Low,True
+CVE-2026-10047,Information Disclosure in Cloud Metadata API (Component v7.12),AST-0162,wks-fin-162.corp.local,Finance,Low,6.2,False,True,False,234,38.71,Low,True
+CVE-2026-10047,Information Disclosure in Cloud Metadata API (Component v7.12),AST-0146,wks-leg-146.corp.local,Legal,Low,6.2,False,True,False,234,38.71,Low,True
+CVE-2026-10204,Cross-Site Scripting in Admin Console (Component v8.5),AST-0194,wks-exe-194.corp.local,Executive,Low,7.7,False,True,True,9,38.55,Low,False
+CVE-2026-10204,Cross-Site Scripting in Admin Console (Component v8.5),AST-0184,srv-exe-184.corp.local,Executive,Low,7.7,False,True,True,9,38.55,Low,False
+CVE-2026-10094,Cross-Site Scripting in Admin Console (Component v5.11),AST-0093,wks-exe-093.corp.local,Executive,Medium,5.5,False,True,False,51,38.4,Low,True
+CVE-2026-10257,Information Disclosure in Cloud Metadata API (Component v4.0),AST-0104,srv-exe-104.corp.local,Executive,Low,6.5,False,True,False,177,38.35,Low,True
+CVE-2026-10257,Information Disclosure in Cloud Metadata API (Component v4.0),AST-0037,wks-leg-037.corp.local,Legal,Low,6.5,False,True,False,177,38.35,Low,True
+CVE-2026-10257,Information Disclosure in Cloud Metadata API (Component v4.0),AST-0128,wks-eng-128.corp.local,Engineering,Low,6.5,False,True,False,177,38.35,Low,False
+CVE-2026-10184,Cross-Site Scripting in Admin Console (Component v6.9),AST-0128,wks-eng-128.corp.local,Engineering,Low,5.6,False,True,True,305,38.26,Low,False
+CVE-2026-10234,Cross-Site Scripting in Admin Console (Component v8.0),AST-0181,wks-mar-181.corp.local,Marketing,Low,6.9,False,True,True,107,38.03,Low,False
+CVE-2026-10229,Path Traversal in Document Viewer (Component v7.4),AST-0085,srv-it -085.corp.local,IT Ops,Low,7.5,False,True,False,19,38.02,Low,True
+CVE-2026-10274,Cross-Site Scripting in Admin Console (Component v6.9),AST-0023,srv-mar-023.corp.local,Marketing,Medium,5.7,False,True,False,5,37.94,Low,False
+CVE-2026-10274,Cross-Site Scripting in Admin Console (Component v6.9),AST-0196,wks-fin-196.corp.local,Finance,Medium,5.7,False,True,False,5,37.94,Low,True
+CVE-2026-10217,Information Disclosure in Cloud Metadata API (Component v1.5),AST-0128,wks-eng-128.corp.local,Engineering,Low,5.9,False,True,False,242,37.73,Low,False
+CVE-2026-10217,Information Disclosure in Cloud Metadata API (Component v1.5),AST-0135,wks-sal-135.corp.local,Sales,Low,5.9,False,True,False,242,37.73,Low,True
+CVE-2026-10017,Information Disclosure in Cloud Metadata API (Component v4.13),AST-0084,cld-it -084.corp.local,IT Ops,Low,5.1,False,True,False,355,37.63,Low,False
+CVE-2026-10017,Information Disclosure in Cloud Metadata API (Component v4.13),AST-0155,cld-exe-155.corp.local,Executive,Low,5.1,False,True,False,355,37.63,Low,True
+CVE-2026-10079,Path Traversal in Document Viewer (Component v8.10),AST-0162,wks-fin-162.corp.local,Finance,Low,6.4,False,True,False,162,37.54,Low,False
+CVE-2026-10259,Path Traversal in Document Viewer (Component v5.1),AST-0106,cld-mar-106.corp.local,Marketing,Low,6.6,False,True,False,129,37.43,Low,True
+CVE-2026-10159,Path Traversal in Document Viewer (Component v2.0),AST-0187,wks-hr-187.corp.local,HR,Low,6.3,False,True,False,169,37.33,Low,True
+CVE-2026-10065,Buffer Overflow in TLS Library (Component v3.1),AST-0057,wks-mar-057.corp.local,Marketing,Low,7.3,False,True,False,23,37.33,Low,True
+CVE-2026-10159,Path Traversal in Document Viewer (Component v2.0),AST-0029,wks-leg-029.corp.local,Legal,Low,6.3,False,True,False,169,37.33,Low,False
+CVE-2026-10065,Buffer Overflow in TLS Library (Component v3.1),AST-0031,wks-eng-031.corp.local,Engineering,Low,7.3,False,True,False,23,37.33,Low,False
+CVE-2026-10249,Path Traversal in Document Viewer (Component v2.12),AST-0025,wks-mar-025.corp.local,Marketing,Low,5.9,False,True,False,200,36.58,Low,False
+CVE-2026-10249,Path Traversal in Document Viewer (Component v2.12),AST-0166,wks-it -166.corp.local,IT Ops,Low,5.9,False,True,False,200,36.58,Low,True
+CVE-2026-10209,Path Traversal in Document Viewer (Component v3.6),AST-0037,wks-leg-037.corp.local,Legal,Low,6.9,False,True,False,50,36.47,Low,True
+CVE-2026-10009,Path Traversal in Document Viewer (Component v8.0),AST-0109,cld-leg-109.corp.local,Legal,Low,6.1,False,True,True,161,36.31,Low,False
+CVE-2026-10074,Cross-Site Scripting in Admin Console (Component v1.2),AST-0149,wks-fin-149.corp.local,Finance,Low,6.9,False,True,True,42,36.25,Low,False
+CVE-2026-10007,Information Disclosure in Cloud Metadata API (Component v7.11),AST-0134,wks-mar-134.corp.local,Marketing,Low,6.2,False,True,False,141,36.16,Low,False
+CVE-2026-10007,Information Disclosure in Cloud Metadata API (Component v7.11),AST-0060,wks-exe-060.corp.local,Executive,Low,6.2,False,True,False,141,36.16,Low,True
+CVE-2026-10149,Path Traversal in Document Viewer (Component v7.5),AST-0171,srv-hr-171.corp.local,HR,Low,6.7,False,True,True,67,36.14,Low,False
+CVE-2026-10149,Path Traversal in Document Viewer (Component v7.5),AST-0183,wks-hr-183.corp.local,HR,Low,6.7,False,True,True,67,36.14,Low,False
+CVE-2026-10239,Path Traversal in Document Viewer (Component v7.0),AST-0128,wks-eng-128.corp.local,Engineering,Low,5.6,False,True,True,222,35.98,Low,False
+CVE-2026-10227,Information Disclosure in Cloud Metadata API (Component v7.11),AST-0128,wks-eng-128.corp.local,Engineering,Low,5.4,False,True,False,245,35.81,Low,False
+CVE-2026-10157,Information Disclosure in Cloud Metadata API (Component v1.0),AST-0052,srv-fin-052.corp.local,Finance,Medium,5.1,False,True,False,14,35.78,Low,True
+CVE-2026-10287,Information Disclosure in Cloud Metadata API (Component v2.13),AST-0162,wks-fin-162.corp.local,Finance,Low,5.8,False,True,True,164,35.19,Low,False
+CVE-2026-10297,Information Disclosure in Cloud Metadata API (Component v2.0),AST-0015,wks-it -015.corp.local,IT Ops,Low,5.6,False,True,True,191,35.13,Low,False
+CVE-2026-10164,Cross-Site Scripting in Admin Console (Component v6.14),AST-0114,cld-sal-114.corp.local,Sales,Low,6.6,False,True,False,38,34.94,Low,False
+CVE-2026-10109,Path Traversal in Document Viewer (Component v6.3),AST-0114,cld-sal-114.corp.local,Sales,Low,5.6,False,True,True,175,34.69,Low,False
+CVE-2026-10124,Cross-Site Scripting in Admin Console (Component v7.11),AST-0142,wks-sal-142.corp.local,Sales,Medium,4.7,False,True,False,19,34.32,Low,False
+CVE-2026-10179,Path Traversal in Document Viewer (Component v6.4),AST-0044,wks-mar-044.corp.local,Marketing,Low,6.3,False,True,True,49,34.04,Low,False
+CVE-2026-10179,Path Traversal in Document Viewer (Component v6.4),AST-0107,wks-mar-107.corp.local,Marketing,Low,6.3,False,True,True,49,34.04,Low,False
+CVE-2026-10064,Cross-Site Scripting in Admin Console (Component v3.6),AST-0044,wks-mar-044.corp.local,Marketing,Low,5.3,False,True,False,191,33.93,Low,True
+CVE-2026-10289,Path Traversal in Document Viewer (Component v4.2),AST-0114,cld-sal-114.corp.local,Sales,Low,6.3,False,True,False,35,33.66,Low,False
+CVE-2026-10029,Path Traversal in Document Viewer (Component v8.12),AST-0134,wks-mar-134.corp.local,Marketing,Low,6.1,False,True,False,51,33.3,Low,False
+CVE-2026-10029,Path Traversal in Document Viewer (Component v8.12),AST-0068,srv-it -068.corp.local,IT Ops,Low,6.1,False,True,False,51,33.3,Low,True
+CVE-2026-10029,Path Traversal in Document Viewer (Component v8.12),AST-0194,wks-exe-194.corp.local,Executive,Low,6.1,False,True,False,51,33.3,Low,True
+CVE-2026-10197,Information Disclosure in Cloud Metadata API (Component v2.14),AST-0194,wks-exe-194.corp.local,Executive,Low,5.4,False,True,False,149,33.18,Low,True
+CVE-2026-10197,Information Disclosure in Cloud Metadata API (Component v2.14),AST-0104,srv-exe-104.corp.local,Executive,Low,5.4,False,True,False,149,33.18,Low,False
+CVE-2026-10137,Information Disclosure in Cloud Metadata API (Component v6.7),AST-0107,wks-mar-107.corp.local,Marketing,Low,5.6,False,True,False,119,33.16,Low,True
+CVE-2026-10084,Cross-Site Scripting in Admin Console (Component v6.9),AST-0190,wks-fin-190.corp.local,Finance,Low,5.9,False,True,False,58,32.69,Low,True
+CVE-2026-10084,Cross-Site Scripting in Admin Console (Component v6.9),AST-0044,wks-mar-044.corp.local,Marketing,Low,5.9,False,True,False,58,32.69,Low,False
+CVE-2026-10084,Cross-Site Scripting in Admin Console (Component v6.9),AST-0149,wks-fin-149.corp.local,Finance,Low,5.9,False,True,False,58,32.69,Low,False
+CVE-2026-10094,Cross-Site Scripting in Admin Console (Component v5.11),AST-0072,wks-mar-072.corp.local,Marketing,Low,5.5,False,True,False,51,30.9,Low,True
+CVE-2026-10094,Cross-Site Scripting in Admin Console (Component v5.11),AST-0025,wks-mar-025.corp.local,Marketing,Low,5.5,False,True,False,51,30.9,Low,False
+CVE-2026-10094,Cross-Site Scripting in Admin Console (Component v5.11),AST-0155,cld-exe-155.corp.local,Executive,Low,5.5,False,True,False,51,30.9,Low,True
+CVE-2026-10274,Cross-Site Scripting in Admin Console (Component v6.9),AST-0029,wks-leg-029.corp.local,Legal,Low,5.7,False,True,False,5,30.44,Low,False
+CVE-2026-10224,Cross-Site Scripting in Admin Console (Component v2.8),AST-0029,wks-leg-029.corp.local,Legal,Low,5.7,False,True,True,5,30.44,Low,False
+CVE-2026-10157,Information Disclosure in Cloud Metadata API (Component v1.0),AST-0094,wks-it -094.corp.local,IT Ops,Low,5.1,False,True,False,14,28.28,Low,True
+CVE-2026-10157,Information Disclosure in Cloud Metadata API (Component v1.0),AST-0068,srv-it -068.corp.local,IT Ops,Low,5.1,False,True,False,14,28.28,Low,True
+CVE-2026-10157,Information Disclosure in Cloud Metadata API (Component v1.0),AST-0029,wks-leg-029.corp.local,Legal,Low,5.1,False,True,False,14,28.28,Low,False
+CVE-2026-10157,Information Disclosure in Cloud Metadata API (Component v1.0),AST-0190,wks-fin-190.corp.local,Finance,Low,5.1,False,True,False,14,28.28,Low,True
+CVE-2026-10157,Information Disclosure in Cloud Metadata API (Component v1.0),AST-0139,srv-fin-139.corp.local,Finance,Low,5.1,False,True,False,14,28.28,Low,True

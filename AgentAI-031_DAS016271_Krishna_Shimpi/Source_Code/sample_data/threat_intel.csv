@@ -1,0 +1,501 @@
+ioc_id,type,value,source,confidence,threat_actor,first_seen
+IOC-0001,IP,185.220.81.214,MISP Community,93,Unknown,2026-09-11
+IOC-0002,IP,185.220.64.165,AlienVault OTX,77,Unknown,2026-09-25
+IOC-0003,IP,185.220.175.124,AlienVault OTX,74,Lazarus,2026-10-03
+IOC-0004,IP,185.220.48.174,AlienVault OTX,83,FIN7,2026-09-20
+IOC-0005,IP,185.220.116.36,MISP Community,89,FIN7,2026-09-26
+IOC-0006,IP,185.220.138.133,Abuse.ch,79,APT29,2026-10-01
+IOC-0007,IP,185.220.174.156,Abuse.ch,76,WizardSpider,2026-10-05
+IOC-0008,IP,185.220.193.28,AlienVault OTX,80,Lazarus,2026-10-14
+IOC-0009,IP,185.220.85.116,Abuse.ch,91,TA505,2026-10-06
+IOC-0010,IP,185.220.2.96,MISP Community,72,WizardSpider,2026-11-19
+IOC-0011,IP,185.220.37.6,MISP Community,91,FIN7,2026-11-01
+IOC-0012,IP,185.220.217.107,AlienVault OTX,68,TA505,2026-11-10
+IOC-0013,IP,185.220.211.239,AlienVault OTX,99,WizardSpider,2026-10-06
+IOC-0014,IP,185.220.63.194,Abuse.ch,91,TA505,2026-11-24
+IOC-0015,IP,185.220.127.160,Recorded Future,99,Unknown,2026-10-01
+IOC-0016,IP,185.220.187.11,MISP Community,98,LockBit,2026-10-10
+IOC-0017,IP,185.220.136.38,Abuse.ch,68,Unknown,2026-11-15
+IOC-0018,IP,185.220.49.5,MISP Community,68,TA505,2026-09-15
+IOC-0019,IP,185.220.130.82,MISP Community,70,Unknown,2026-09-09
+IOC-0020,IP,185.220.74.121,AlienVault OTX,72,APT29,2026-09-10
+IOC-0021,IP,185.220.184.240,Abuse.ch,92,LockBit,2026-12-01
+IOC-0022,IP,185.220.12.23,MISP Community,65,Unknown,2026-10-25
+IOC-0023,IP,185.220.185.128,Recorded Future,99,Lazarus,2026-12-01
+IOC-0024,IP,185.220.223.128,Recorded Future,70,LockBit,2026-11-09
+IOC-0025,IP,185.220.33.71,Recorded Future,95,FIN7,2026-10-14
+IOC-0026,IP,185.220.84.135,Recorded Future,72,Lazarus,2026-11-25
+IOC-0027,IP,185.220.179.77,AlienVault OTX,79,FIN7,2026-09-25
+IOC-0028,IP,185.220.143.51,CrowdStrike Intel,81,Lazarus,2026-11-08
+IOC-0029,IP,185.220.129.171,Abuse.ch,82,FIN7,2026-10-10
+IOC-0030,IP,185.220.102.89,CrowdStrike Intel,81,LockBit,2026-10-04
+IOC-0031,IP,185.220.166.92,Recorded Future,66,WizardSpider,2026-09-17
+IOC-0032,IP,185.220.68.55,Recorded Future,80,FIN7,2026-09-12
+IOC-0033,IP,185.220.188.10,MISP Community,84,APT29,2026-10-26
+IOC-0034,IP,185.220.241.61,CrowdStrike Intel,77,APT29,2026-11-05
+IOC-0035,IP,185.220.76.205,Recorded Future,72,WizardSpider,2026-11-25
+IOC-0036,IP,185.220.39.180,CrowdStrike Intel,88,Unknown,2026-10-14
+IOC-0037,IP,185.220.124.87,AlienVault OTX,68,LockBit,2026-10-23
+IOC-0038,IP,185.220.209.135,AlienVault OTX,80,WizardSpider,2026-11-14
+IOC-0039,IP,185.220.88.4,Recorded Future,86,Lazarus,2026-09-15
+IOC-0040,IP,185.220.66.11,AlienVault OTX,91,Lazarus,2026-11-28
+IOC-0041,IP,185.220.85.70,AlienVault OTX,77,Lazarus,2026-11-18
+IOC-0042,IP,185.220.70.49,Abuse.ch,79,FIN7,2026-11-25
+IOC-0043,IP,185.220.248.86,Abuse.ch,76,APT29,2026-10-08
+IOC-0044,IP,185.220.153.7,Abuse.ch,75,TA505,2026-09-28
+IOC-0045,IP,185.220.152.251,Recorded Future,66,LockBit,2026-10-08
+IOC-0046,IP,185.220.203.135,Abuse.ch,66,TA505,2026-11-27
+IOC-0047,IP,185.220.18.194,Recorded Future,81,Unknown,2026-11-10
+IOC-0048,IP,185.220.43.110,CrowdStrike Intel,89,TA505,2026-09-19
+IOC-0049,IP,185.220.194.79,Recorded Future,82,APT29,2026-09-14
+IOC-0050,IP,185.220.235.252,CrowdStrike Intel,66,APT29,2026-10-16
+IOC-0051,IP,185.220.70.167,AlienVault OTX,88,TA505,2026-09-20
+IOC-0052,IP,185.220.188.203,CrowdStrike Intel,83,TA505,2026-11-16
+IOC-0053,IP,185.220.89.25,Abuse.ch,99,FIN7,2026-11-11
+IOC-0054,IP,185.220.216.11,MISP Community,81,Lazarus,2026-11-04
+IOC-0055,IP,185.220.246.100,MISP Community,66,Unknown,2026-11-20
+IOC-0056,IP,185.220.47.69,Recorded Future,97,FIN7,2026-11-21
+IOC-0057,IP,185.220.192.83,MISP Community,66,FIN7,2026-11-10
+IOC-0058,IP,185.220.119.66,MISP Community,66,Lazarus,2026-10-10
+IOC-0059,IP,185.220.194.90,MISP Community,84,FIN7,2026-10-30
+IOC-0060,IP,185.220.123.209,Abuse.ch,88,Unknown,2026-11-30
+IOC-0061,IP,185.220.2.199,Recorded Future,85,TA505,2026-10-21
+IOC-0062,IP,185.220.43.36,MISP Community,84,Lazarus,2026-11-26
+IOC-0063,IP,185.220.58.208,MISP Community,76,Lazarus,2026-10-04
+IOC-0064,IP,185.220.43.236,AlienVault OTX,77,LockBit,2026-11-27
+IOC-0065,IP,185.220.97.183,AlienVault OTX,76,WizardSpider,2026-10-01
+IOC-0066,IP,185.220.46.207,AlienVault OTX,82,LockBit,2026-09-10
+IOC-0067,IP,185.220.75.66,CrowdStrike Intel,78,APT29,2026-09-14
+IOC-0068,IP,185.220.102.238,Recorded Future,74,Lazarus,2026-10-01
+IOC-0069,IP,185.220.66.82,MISP Community,76,TA505,2026-09-19
+IOC-0070,IP,185.220.125.112,AlienVault OTX,89,APT29,2026-10-19
+IOC-0071,IP,185.220.183.253,MISP Community,76,Unknown,2026-11-12
+IOC-0072,IP,185.220.66.123,Recorded Future,97,APT29,2026-11-13
+IOC-0073,IP,185.220.228.29,Recorded Future,87,Unknown,2026-10-28
+IOC-0074,IP,185.220.88.80,Abuse.ch,88,LockBit,2026-10-06
+IOC-0075,IP,185.220.187.106,AlienVault OTX,84,Unknown,2026-10-05
+IOC-0076,IP,185.220.218.65,CrowdStrike Intel,86,APT29,2026-10-19
+IOC-0077,IP,185.220.150.10,CrowdStrike Intel,68,FIN7,2026-09-18
+IOC-0078,IP,185.220.149.166,AlienVault OTX,92,Unknown,2026-10-16
+IOC-0079,IP,185.220.225.190,Recorded Future,82,APT29,2026-10-13
+IOC-0080,IP,185.220.216.82,Abuse.ch,95,LockBit,2026-11-27
+IOC-0081,IP,185.220.119.76,AlienVault OTX,81,FIN7,2026-11-19
+IOC-0082,IP,185.220.138.65,Abuse.ch,71,Lazarus,2026-11-04
+IOC-0083,IP,185.220.177.67,CrowdStrike Intel,76,FIN7,2026-10-05
+IOC-0084,IP,185.220.62.88,MISP Community,99,TA505,2026-11-06
+IOC-0085,IP,185.220.5.96,MISP Community,74,Unknown,2026-10-03
+IOC-0086,IP,185.220.76.133,Recorded Future,96,TA505,2026-09-19
+IOC-0087,IP,185.220.89.15,MISP Community,99,WizardSpider,2026-11-08
+IOC-0088,IP,185.220.137.250,MISP Community,65,APT29,2026-11-16
+IOC-0089,IP,185.220.113.143,AlienVault OTX,89,TA505,2026-09-11
+IOC-0090,IP,185.220.8.129,CrowdStrike Intel,94,Unknown,2026-09-15
+IOC-0091,IP,185.220.152.160,CrowdStrike Intel,80,TA505,2026-11-26
+IOC-0092,IP,185.220.150.214,Recorded Future,66,APT29,2026-10-23
+IOC-0093,IP,185.220.26.141,Abuse.ch,70,Unknown,2026-11-08
+IOC-0094,IP,185.220.190.165,MISP Community,65,Lazarus,2026-10-20
+IOC-0095,IP,185.220.227.86,CrowdStrike Intel,75,Lazarus,2026-11-07
+IOC-0096,IP,185.220.175.24,Recorded Future,89,TA505,2026-10-21
+IOC-0097,IP,185.220.22.51,Abuse.ch,71,Unknown,2026-10-02
+IOC-0098,IP,185.220.42.180,CrowdStrike Intel,72,FIN7,2026-10-28
+IOC-0099,IP,185.220.154.76,AlienVault OTX,67,TA505,2026-11-06
+IOC-0100,IP,185.220.157.11,AlienVault OTX,98,TA505,2026-11-24
+IOC-0101,IP,45.155.250.241,CrowdStrike Intel,72,LockBit,2026-10-05
+IOC-0102,IP,45.155.61.123,MISP Community,68,FIN7,2026-11-22
+IOC-0103,IP,45.155.199.132,MISP Community,75,WizardSpider,2026-10-26
+IOC-0104,IP,45.155.161.228,Recorded Future,93,APT29,2026-10-31
+IOC-0105,IP,45.155.100.98,AlienVault OTX,91,FIN7,2026-09-09
+IOC-0106,IP,45.155.38.73,AlienVault OTX,68,TA505,2026-10-02
+IOC-0107,IP,45.155.209.126,Recorded Future,94,APT29,2026-10-31
+IOC-0108,IP,45.155.242.17,MISP Community,91,APT29,2026-09-11
+IOC-0109,IP,45.155.75.67,Recorded Future,76,Lazarus,2026-10-12
+IOC-0110,IP,45.155.31.51,MISP Community,79,LockBit,2026-09-20
+IOC-0111,IP,45.155.211.147,Abuse.ch,75,TA505,2026-09-22
+IOC-0112,IP,45.155.78.36,MISP Community,68,WizardSpider,2026-11-10
+IOC-0113,IP,45.155.54.220,Abuse.ch,84,LockBit,2026-11-18
+IOC-0114,IP,45.155.166.18,AlienVault OTX,89,APT29,2026-10-06
+IOC-0115,IP,45.155.131.185,Abuse.ch,65,TA505,2026-11-28
+IOC-0116,IP,45.155.1.17,Recorded Future,89,TA505,2026-12-02
+IOC-0117,IP,45.155.20.23,AlienVault OTX,96,APT29,2026-10-04
+IOC-0118,IP,45.155.138.216,Abuse.ch,81,LockBit,2026-11-10
+IOC-0119,IP,45.155.195.108,CrowdStrike Intel,96,LockBit,2026-10-03
+IOC-0120,IP,45.155.8.127,Recorded Future,79,Lazarus,2026-11-23
+IOC-0121,IP,45.155.145.211,AlienVault OTX,75,LockBit,2026-11-28
+IOC-0122,IP,45.155.25.225,CrowdStrike Intel,97,WizardSpider,2026-09-18
+IOC-0123,IP,45.155.194.67,MISP Community,67,FIN7,2026-11-18
+IOC-0124,IP,45.155.89.132,MISP Community,79,FIN7,2026-10-01
+IOC-0125,IP,45.155.177.78,Abuse.ch,95,FIN7,2026-11-13
+IOC-0126,IP,45.155.11.38,Recorded Future,72,WizardSpider,2026-11-16
+IOC-0127,IP,45.155.146.34,CrowdStrike Intel,98,TA505,2026-10-17
+IOC-0128,IP,45.155.25.61,AlienVault OTX,84,APT29,2026-10-16
+IOC-0129,IP,45.155.29.12,CrowdStrike Intel,71,Unknown,2026-10-04
+IOC-0130,IP,45.155.69.12,CrowdStrike Intel,68,APT29,2026-10-07
+IOC-0131,IP,45.155.215.150,CrowdStrike Intel,94,FIN7,2026-10-08
+IOC-0132,IP,45.155.142.3,MISP Community,71,Unknown,2026-10-05
+IOC-0133,IP,45.155.246.66,AlienVault OTX,82,APT29,2026-10-12
+IOC-0134,IP,45.155.99.141,MISP Community,72,TA505,2026-10-31
+IOC-0135,IP,45.155.176.191,Recorded Future,78,TA505,2026-10-18
+IOC-0136,IP,45.155.52.63,MISP Community,91,FIN7,2026-10-23
+IOC-0137,IP,45.155.221.84,Recorded Future,83,WizardSpider,2026-10-24
+IOC-0138,IP,45.155.230.247,MISP Community,71,LockBit,2026-10-21
+IOC-0139,IP,45.155.233.124,AlienVault OTX,78,Lazarus,2026-10-08
+IOC-0140,IP,45.155.248.134,AlienVault OTX,94,Unknown,2026-09-20
+IOC-0141,IP,45.155.194.32,AlienVault OTX,91,TA505,2026-09-17
+IOC-0142,IP,45.155.212.25,Recorded Future,97,TA505,2026-09-22
+IOC-0143,IP,45.155.27.18,CrowdStrike Intel,94,WizardSpider,2026-09-13
+IOC-0144,IP,45.155.67.192,Recorded Future,96,TA505,2026-09-14
+IOC-0145,IP,45.155.223.149,Abuse.ch,97,WizardSpider,2026-10-18
+IOC-0146,IP,45.155.49.243,MISP Community,71,WizardSpider,2026-09-14
+IOC-0147,IP,45.155.105.111,CrowdStrike Intel,78,Unknown,2026-11-05
+IOC-0148,IP,45.155.127.41,Abuse.ch,89,LockBit,2026-09-09
+IOC-0149,IP,45.155.86.122,MISP Community,67,APT29,2026-11-19
+IOC-0150,IP,45.155.122.103,MISP Community,91,WizardSpider,2026-11-20
+IOC-0151,IP,45.155.88.167,CrowdStrike Intel,71,WizardSpider,2026-10-31
+IOC-0152,IP,45.155.73.200,CrowdStrike Intel,98,LockBit,2026-11-15
+IOC-0153,IP,45.155.7.154,AlienVault OTX,68,Lazarus,2026-11-14
+IOC-0154,IP,45.155.214.134,Recorded Future,84,WizardSpider,2026-11-30
+IOC-0155,IP,45.155.84.23,MISP Community,71,Lazarus,2026-10-12
+IOC-0156,IP,45.155.4.186,Recorded Future,78,WizardSpider,2026-11-24
+IOC-0157,IP,45.155.244.150,Abuse.ch,90,LockBit,2026-10-04
+IOC-0158,IP,45.155.212.219,CrowdStrike Intel,77,LockBit,2026-09-12
+IOC-0159,IP,45.155.67.94,AlienVault OTX,92,Lazarus,2026-10-07
+IOC-0160,IP,45.155.96.49,Abuse.ch,97,Unknown,2026-09-22
+IOC-0161,IP,45.155.97.128,Abuse.ch,98,APT29,2026-12-01
+IOC-0162,IP,45.155.58.86,Recorded Future,94,FIN7,2026-09-12
+IOC-0163,IP,45.155.212.196,Recorded Future,85,APT29,2026-11-16
+IOC-0164,IP,45.155.234.154,Recorded Future,71,FIN7,2026-11-24
+IOC-0165,IP,45.155.49.13,Recorded Future,97,Unknown,2026-11-30
+IOC-0166,IP,45.155.165.133,MISP Community,87,Lazarus,2026-12-02
+IOC-0167,IP,45.155.189.208,MISP Community,71,APT29,2026-11-05
+IOC-0168,IP,45.155.159.173,Recorded Future,82,TA505,2026-11-13
+IOC-0169,IP,45.155.182.71,AlienVault OTX,85,Unknown,2026-11-19
+IOC-0170,IP,45.155.167.238,MISP Community,92,WizardSpider,2026-09-13
+IOC-0171,IP,45.155.223.118,MISP Community,95,APT29,2026-11-06
+IOC-0172,IP,45.155.65.25,Abuse.ch,76,TA505,2026-11-07
+IOC-0173,IP,45.155.92.37,Abuse.ch,97,LockBit,2026-09-10
+IOC-0174,IP,45.155.252.55,AlienVault OTX,78,LockBit,2026-10-08
+IOC-0175,IP,45.155.205.94,CrowdStrike Intel,75,Unknown,2026-11-13
+IOC-0176,IP,45.155.110.39,Recorded Future,66,Unknown,2026-11-29
+IOC-0177,IP,45.155.240.210,CrowdStrike Intel,83,WizardSpider,2026-09-30
+IOC-0178,IP,45.155.156.162,CrowdStrike Intel,83,APT29,2026-10-22
+IOC-0179,IP,45.155.9.243,MISP Community,71,TA505,2026-11-25
+IOC-0180,IP,45.155.37.96,AlienVault OTX,93,LockBit,2026-10-07
+IOC-0181,IP,45.155.81.129,MISP Community,83,FIN7,2026-09-09
+IOC-0182,IP,45.155.211.64,MISP Community,96,FIN7,2026-09-20
+IOC-0183,IP,45.155.12.246,AlienVault OTX,86,FIN7,2026-10-16
+IOC-0184,IP,45.155.238.75,MISP Community,73,LockBit,2026-10-25
+IOC-0185,IP,45.155.28.163,Recorded Future,76,Lazarus,2026-11-12
+IOC-0186,IP,45.155.139.176,AlienVault OTX,73,Lazarus,2026-12-02
+IOC-0187,IP,45.155.65.118,AlienVault OTX,93,WizardSpider,2026-11-22
+IOC-0188,IP,45.155.156.172,CrowdStrike Intel,73,LockBit,2026-09-18
+IOC-0189,IP,45.155.172.153,Abuse.ch,81,APT29,2026-10-06
+IOC-0190,IP,45.155.184.26,CrowdStrike Intel,67,Unknown,2026-10-17
+IOC-0191,IP,198.51.100.2,AlienVault OTX,88,LockBit,2026-10-11
+IOC-0192,IP,198.51.100.3,CrowdStrike Intel,81,TA505,2026-11-02
+IOC-0193,IP,198.51.100.4,MISP Community,70,WizardSpider,2026-10-10
+IOC-0194,IP,198.51.100.5,CrowdStrike Intel,93,Unknown,2026-10-01
+IOC-0195,IP,198.51.100.6,AlienVault OTX,69,Unknown,2026-11-26
+IOC-0196,IP,198.51.100.7,AlienVault OTX,75,TA505,2026-10-11
+IOC-0197,IP,198.51.100.8,AlienVault OTX,90,Lazarus,2026-10-09
+IOC-0198,IP,198.51.100.9,AlienVault OTX,86,LockBit,2026-10-08
+IOC-0199,IP,198.51.100.10,Abuse.ch,72,Lazarus,2026-11-21
+IOC-0200,IP,198.51.100.11,MISP Community,68,FIN7,2026-09-26
+IOC-0201,domain,evil-c2-sync.com,CrowdStrike Intel,87,Unknown,2026-11-20
+IOC-0202,domain,update-auth-portal.net,CrowdStrike Intel,95,APT29,2026-11-14
+IOC-0203,domain,cdn-payloads.org,Abuse.ch,90,Unknown,2026-11-17
+IOC-0204,domain,secure-login-verify.co,AlienVault OTX,77,FIN7,2026-10-21
+IOC-0205,domain,exfil-dropzone.ru,Recorded Future,84,Unknown,2026-11-27
+IOC-0206,domain,invoice-doc-share.xyz,MISP Community,94,WizardSpider,2026-10-16
+IOC-0207,domain,cloud-backup-mirror.top,MISP Community,89,TA505,2026-10-23
+IOC-0208,domain,darkrelay-node.info,AlienVault OTX,68,Lazarus,2026-10-20
+IOC-0209,domain,bad-node-209.malicious-infra.net,CrowdStrike Intel,93,Lazarus,2026-10-18
+IOC-0210,domain,bad-node-210.malicious-infra.net,CrowdStrike Intel,66,FIN7,2026-11-14
+IOC-0211,domain,bad-node-211.malicious-infra.net,Recorded Future,97,TA505,2026-10-04
+IOC-0212,domain,bad-node-212.malicious-infra.net,MISP Community,75,TA505,2026-10-23
+IOC-0213,domain,bad-node-213.malicious-infra.net,Abuse.ch,69,LockBit,2026-09-16
+IOC-0214,domain,bad-node-214.malicious-infra.net,AlienVault OTX,78,Unknown,2026-10-04
+IOC-0215,domain,bad-node-215.malicious-infra.net,Recorded Future,96,Unknown,2026-10-26
+IOC-0216,domain,bad-node-216.malicious-infra.net,Recorded Future,96,Unknown,2026-10-08
+IOC-0217,domain,bad-node-217.malicious-infra.net,Abuse.ch,85,Unknown,2026-10-08
+IOC-0218,domain,bad-node-218.malicious-infra.net,MISP Community,70,FIN7,2026-11-24
+IOC-0219,domain,bad-node-219.malicious-infra.net,MISP Community,77,FIN7,2026-11-08
+IOC-0220,domain,bad-node-220.malicious-infra.net,Abuse.ch,88,Lazarus,2026-09-14
+IOC-0221,domain,bad-node-221.malicious-infra.net,AlienVault OTX,85,LockBit,2026-12-02
+IOC-0222,domain,bad-node-222.malicious-infra.net,Recorded Future,84,WizardSpider,2026-11-18
+IOC-0223,domain,bad-node-223.malicious-infra.net,MISP Community,71,LockBit,2026-11-07
+IOC-0224,domain,bad-node-224.malicious-infra.net,MISP Community,86,Lazarus,2026-09-29
+IOC-0225,domain,bad-node-225.malicious-infra.net,Recorded Future,78,Lazarus,2026-09-30
+IOC-0226,domain,bad-node-226.malicious-infra.net,CrowdStrike Intel,93,TA505,2026-11-08
+IOC-0227,domain,bad-node-227.malicious-infra.net,MISP Community,75,Unknown,2026-12-02
+IOC-0228,domain,bad-node-228.malicious-infra.net,Abuse.ch,93,Unknown,2026-10-01
+IOC-0229,domain,bad-node-229.malicious-infra.net,CrowdStrike Intel,97,TA505,2026-10-07
+IOC-0230,domain,bad-node-230.malicious-infra.net,CrowdStrike Intel,70,TA505,2026-09-09
+IOC-0231,domain,bad-node-231.malicious-infra.net,Recorded Future,71,FIN7,2026-09-14
+IOC-0232,domain,bad-node-232.malicious-infra.net,Recorded Future,78,TA505,2026-09-28
+IOC-0233,domain,bad-node-233.malicious-infra.net,MISP Community,96,Unknown,2026-09-14
+IOC-0234,domain,bad-node-234.malicious-infra.net,Abuse.ch,79,LockBit,2026-09-26
+IOC-0235,domain,bad-node-235.malicious-infra.net,AlienVault OTX,91,Lazarus,2026-10-24
+IOC-0236,domain,bad-node-236.malicious-infra.net,Recorded Future,89,FIN7,2026-10-05
+IOC-0237,domain,bad-node-237.malicious-infra.net,Abuse.ch,84,Lazarus,2026-11-25
+IOC-0238,domain,bad-node-238.malicious-infra.net,MISP Community,84,TA505,2026-09-24
+IOC-0239,domain,bad-node-239.malicious-infra.net,Recorded Future,86,APT29,2026-10-12
+IOC-0240,domain,bad-node-240.malicious-infra.net,MISP Community,78,LockBit,2026-11-10
+IOC-0241,domain,bad-node-241.malicious-infra.net,CrowdStrike Intel,84,LockBit,2026-10-04
+IOC-0242,domain,bad-node-242.malicious-infra.net,Abuse.ch,82,LockBit,2026-10-03
+IOC-0243,domain,bad-node-243.malicious-infra.net,MISP Community,72,LockBit,2026-10-05
+IOC-0244,domain,bad-node-244.malicious-infra.net,MISP Community,92,TA505,2026-09-19
+IOC-0245,domain,bad-node-245.malicious-infra.net,CrowdStrike Intel,67,FIN7,2026-11-07
+IOC-0246,domain,bad-node-246.malicious-infra.net,Recorded Future,85,TA505,2026-11-03
+IOC-0247,domain,bad-node-247.malicious-infra.net,AlienVault OTX,68,WizardSpider,2026-10-02
+IOC-0248,domain,bad-node-248.malicious-infra.net,Abuse.ch,92,TA505,2026-11-04
+IOC-0249,domain,bad-node-249.malicious-infra.net,Abuse.ch,90,WizardSpider,2026-10-09
+IOC-0250,domain,bad-node-250.malicious-infra.net,Abuse.ch,82,LockBit,2026-09-23
+IOC-0251,domain,bad-node-251.malicious-infra.net,Recorded Future,78,FIN7,2026-09-23
+IOC-0252,domain,bad-node-252.malicious-infra.net,Recorded Future,73,Unknown,2026-09-14
+IOC-0253,domain,bad-node-253.malicious-infra.net,Recorded Future,71,Lazarus,2026-10-21
+IOC-0254,domain,bad-node-254.malicious-infra.net,Recorded Future,84,APT29,2026-11-16
+IOC-0255,domain,bad-node-255.malicious-infra.net,Abuse.ch,97,Unknown,2026-11-28
+IOC-0256,domain,bad-node-256.malicious-infra.net,CrowdStrike Intel,88,LockBit,2026-11-20
+IOC-0257,domain,bad-node-257.malicious-infra.net,Abuse.ch,90,TA505,2026-09-11
+IOC-0258,domain,bad-node-258.malicious-infra.net,CrowdStrike Intel,65,LockBit,2026-10-26
+IOC-0259,domain,bad-node-259.malicious-infra.net,Recorded Future,75,Lazarus,2026-10-22
+IOC-0260,domain,bad-node-260.malicious-infra.net,AlienVault OTX,84,WizardSpider,2026-10-08
+IOC-0261,domain,bad-node-261.malicious-infra.net,Recorded Future,67,Lazarus,2026-11-16
+IOC-0262,domain,bad-node-262.malicious-infra.net,Abuse.ch,93,APT29,2026-10-04
+IOC-0263,domain,bad-node-263.malicious-infra.net,Recorded Future,98,Lazarus,2026-09-11
+IOC-0264,domain,bad-node-264.malicious-infra.net,MISP Community,83,Unknown,2026-10-07
+IOC-0265,domain,bad-node-265.malicious-infra.net,AlienVault OTX,79,LockBit,2026-10-13
+IOC-0266,domain,bad-node-266.malicious-infra.net,MISP Community,97,TA505,2026-10-22
+IOC-0267,domain,bad-node-267.malicious-infra.net,Abuse.ch,88,FIN7,2026-09-30
+IOC-0268,domain,bad-node-268.malicious-infra.net,AlienVault OTX,73,TA505,2026-10-15
+IOC-0269,domain,bad-node-269.malicious-infra.net,CrowdStrike Intel,75,APT29,2026-11-19
+IOC-0270,domain,bad-node-270.malicious-infra.net,Abuse.ch,83,Unknown,2026-09-22
+IOC-0271,domain,bad-node-271.malicious-infra.net,AlienVault OTX,89,FIN7,2026-11-24
+IOC-0272,domain,bad-node-272.malicious-infra.net,MISP Community,66,FIN7,2026-09-25
+IOC-0273,domain,bad-node-273.malicious-infra.net,Abuse.ch,85,LockBit,2026-10-25
+IOC-0274,domain,bad-node-274.malicious-infra.net,AlienVault OTX,66,LockBit,2026-11-15
+IOC-0275,domain,bad-node-275.malicious-infra.net,CrowdStrike Intel,68,WizardSpider,2026-09-30
+IOC-0276,domain,bad-node-276.malicious-infra.net,AlienVault OTX,75,TA505,2026-12-02
+IOC-0277,domain,bad-node-277.malicious-infra.net,AlienVault OTX,72,TA505,2026-10-24
+IOC-0278,domain,bad-node-278.malicious-infra.net,Abuse.ch,81,TA505,2026-11-21
+IOC-0279,domain,bad-node-279.malicious-infra.net,Abuse.ch,92,Lazarus,2026-09-24
+IOC-0280,domain,bad-node-280.malicious-infra.net,MISP Community,99,APT29,2026-11-13
+IOC-0281,domain,bad-node-281.malicious-infra.net,Abuse.ch,66,TA505,2026-11-28
+IOC-0282,domain,bad-node-282.malicious-infra.net,Recorded Future,68,APT29,2026-10-24
+IOC-0283,domain,bad-node-283.malicious-infra.net,Recorded Future,79,TA505,2026-10-27
+IOC-0284,domain,bad-node-284.malicious-infra.net,Recorded Future,82,WizardSpider,2026-11-25
+IOC-0285,domain,bad-node-285.malicious-infra.net,CrowdStrike Intel,84,LockBit,2026-10-23
+IOC-0286,domain,bad-node-286.malicious-infra.net,CrowdStrike Intel,91,Unknown,2026-10-16
+IOC-0287,domain,bad-node-287.malicious-infra.net,AlienVault OTX,85,FIN7,2026-10-31
+IOC-0288,domain,bad-node-288.malicious-infra.net,AlienVault OTX,85,Unknown,2026-09-11
+IOC-0289,domain,bad-node-289.malicious-infra.net,MISP Community,68,WizardSpider,2026-10-21
+IOC-0290,domain,bad-node-290.malicious-infra.net,Recorded Future,93,Unknown,2026-09-13
+IOC-0291,domain,bad-node-291.malicious-infra.net,AlienVault OTX,75,TA505,2026-10-03
+IOC-0292,domain,bad-node-292.malicious-infra.net,Recorded Future,70,APT29,2026-09-27
+IOC-0293,domain,bad-node-293.malicious-infra.net,CrowdStrike Intel,86,FIN7,2026-09-27
+IOC-0294,domain,bad-node-294.malicious-infra.net,CrowdStrike Intel,84,LockBit,2026-11-03
+IOC-0295,domain,bad-node-295.malicious-infra.net,Abuse.ch,83,APT29,2026-09-17
+IOC-0296,domain,bad-node-296.malicious-infra.net,AlienVault OTX,92,APT29,2026-10-19
+IOC-0297,domain,bad-node-297.malicious-infra.net,CrowdStrike Intel,72,FIN7,2026-09-16
+IOC-0298,domain,bad-node-298.malicious-infra.net,Abuse.ch,91,WizardSpider,2026-10-05
+IOC-0299,domain,bad-node-299.malicious-infra.net,CrowdStrike Intel,89,LockBit,2026-09-29
+IOC-0300,domain,bad-node-300.malicious-infra.net,Recorded Future,80,FIN7,2026-10-28
+IOC-0301,domain,bad-node-301.malicious-infra.net,Recorded Future,89,APT29,2026-10-24
+IOC-0302,domain,bad-node-302.malicious-infra.net,CrowdStrike Intel,72,Unknown,2026-10-18
+IOC-0303,domain,bad-node-303.malicious-infra.net,Recorded Future,67,WizardSpider,2026-11-16
+IOC-0304,domain,bad-node-304.malicious-infra.net,CrowdStrike Intel,94,FIN7,2026-10-23
+IOC-0305,domain,bad-node-305.malicious-infra.net,CrowdStrike Intel,91,TA505,2026-10-24
+IOC-0306,domain,bad-node-306.malicious-infra.net,Recorded Future,65,LockBit,2026-10-07
+IOC-0307,domain,bad-node-307.malicious-infra.net,AlienVault OTX,80,WizardSpider,2026-10-30
+IOC-0308,domain,bad-node-308.malicious-infra.net,AlienVault OTX,74,Lazarus,2026-10-30
+IOC-0309,domain,bad-node-309.malicious-infra.net,Abuse.ch,85,TA505,2026-11-02
+IOC-0310,domain,bad-node-310.malicious-infra.net,AlienVault OTX,96,Lazarus,2026-11-15
+IOC-0311,domain,bad-node-311.malicious-infra.net,AlienVault OTX,72,Unknown,2026-09-10
+IOC-0312,domain,bad-node-312.malicious-infra.net,CrowdStrike Intel,79,APT29,2026-09-26
+IOC-0313,domain,bad-node-313.malicious-infra.net,AlienVault OTX,81,LockBit,2026-10-16
+IOC-0314,domain,bad-node-314.malicious-infra.net,Abuse.ch,91,WizardSpider,2026-10-23
+IOC-0315,domain,bad-node-315.malicious-infra.net,MISP Community,68,Unknown,2026-09-30
+IOC-0316,domain,bad-node-316.malicious-infra.net,Abuse.ch,88,WizardSpider,2026-11-12
+IOC-0317,domain,bad-node-317.malicious-infra.net,AlienVault OTX,95,Unknown,2026-10-30
+IOC-0318,domain,bad-node-318.malicious-infra.net,Recorded Future,97,TA505,2026-11-30
+IOC-0319,domain,bad-node-319.malicious-infra.net,MISP Community,73,Lazarus,2026-09-13
+IOC-0320,domain,bad-node-320.malicious-infra.net,Recorded Future,83,TA505,2026-11-18
+IOC-0321,hash,23d7873dca5afa7485903c6687c3c359e3911cb696464d658c4f7af63b07f6a8,Abuse.ch,83,APT29,2026-09-27
+IOC-0322,hash,66d1d6a84e30c9e70063e1e314265880123158457853607f61b232ef99a98fb1,Recorded Future,79,Lazarus,2026-10-12
+IOC-0323,hash,d996166e426f76aa4f906e699bd2882a1752d34de04bcf80d21a90294a69755b,MISP Community,85,Lazarus,2026-10-22
+IOC-0324,hash,e9beeac7b5b1e3a02fd32df2a4b6258c0faee21c327ec835b28053ae2cafe1b9,Abuse.ch,97,LockBit,2026-09-18
+IOC-0325,hash,55d429f2473a424ee86d3aab3b9e29d4b1b931b370f8e2399ced24e8d907da23,Recorded Future,91,APT29,2026-11-20
+IOC-0326,hash,9da9734b116ca98151cc445e7c7b84ebcf319563665b9719256264dd09a67c61,Abuse.ch,78,Lazarus,2026-10-10
+IOC-0327,hash,2f2bb9e0429ae63eac776b3f275aaec33e71da0c99d77932d38439c7232e5517,MISP Community,87,Lazarus,2026-11-25
+IOC-0328,hash,2b17508f1d8b1d0ea50919c433313a4cdc85e377b8ce6d2e2d6f27e041569422,Recorded Future,72,Lazarus,2026-11-27
+IOC-0329,hash,0fbc4a0a95ba720f44a46b9a077a22cac4f4a2e5c5c703a348429bbf163e81b0,CrowdStrike Intel,82,TA505,2026-10-02
+IOC-0330,hash,9d901c0604927f114d6a0b1b2d42502945c1627501d0ce74cf1ff20b191b3113,AlienVault OTX,93,WizardSpider,2026-10-24
+IOC-0331,hash,4faa2b8f7a502db5b0089ec4d7d200f1fb2d22944390387b3ac64891929e8c4e,Recorded Future,90,WizardSpider,2026-11-17
+IOC-0332,hash,8ed6103131f1a52bfcf9a2db4590d415d48c0c4b32ccfa734a57273128518202,Recorded Future,73,Lazarus,2026-10-17
+IOC-0333,hash,35b5aef9bec421e8454c9e471f8864f7a04c11c44930012b4107d51373fc5f52,Recorded Future,75,WizardSpider,2026-11-27
+IOC-0334,hash,2abb9b8d276825f1aa70041123da0a260126759bb987370f5cf7d7202f7574df,CrowdStrike Intel,76,APT29,2026-09-16
+IOC-0335,hash,e03079511ece88c964713bd111c450f6cb2c893de61de8931f74b0137525589e,Abuse.ch,96,LockBit,2026-11-16
+IOC-0336,hash,35bd5231b87adc29ec56e081e005374598e79a2ad52549d925b59b5a62570e80,Recorded Future,65,Lazarus,2026-11-21
+IOC-0337,hash,58b690ae874f042d7ea8838af8ff8724e26b3fa03bded1b11b7ad18d787e0edd,MISP Community,77,Lazarus,2026-10-14
+IOC-0338,hash,e8b1caf288807493691cb01d4d754a165258a1debe6db928ef73b128f5757099,Abuse.ch,91,Lazarus,2026-10-05
+IOC-0339,hash,00e51e250abc45fd0bd8a0002fac4f3e001c477c5064bc1c196474cfd787c876,MISP Community,89,LockBit,2026-10-10
+IOC-0340,hash,cd6e2e49475b1de98b3b3a4bc39749f0fd89529d3bbc566de6f9609afb09b76c,CrowdStrike Intel,81,Lazarus,2026-10-30
+IOC-0341,hash,8f9b1f3f7eece9d218cc889dd196c8f6a1e26df770f00702ab4c93b9c2345eb8,Recorded Future,80,Lazarus,2026-10-24
+IOC-0342,hash,25a767ff213d7da84528440cf78e89688b981ee24f5ccd079d342cf234e74596,Recorded Future,79,Lazarus,2026-09-20
+IOC-0343,hash,bb210caca69b6eecf617bc647c053c71407f9dbe4f37a44208f37ec082339343,CrowdStrike Intel,78,FIN7,2026-10-09
+IOC-0344,hash,890ee99b7552d54f8934b72d6a58ce3aea2331cf89c679409d134c88a4b01da2,AlienVault OTX,88,TA505,2026-10-16
+IOC-0345,hash,4536436dc4f3e483c5d182e6ae8033ee7e3a63465352f619e5d9b405ecce55e9,Abuse.ch,95,APT29,2026-10-04
+IOC-0346,hash,0b02f6b712c1955f9956a03991c83cf644907006be1369fa8012a53ad7ebbd2c,Recorded Future,85,TA505,2026-11-29
+IOC-0347,hash,eded6b6cce972a98ad26bdccdf939b1c8e3e79a9e2bf347bfcc7a3730dc8011b,Abuse.ch,95,Unknown,2026-09-26
+IOC-0348,hash,c493d1b8c72ca75574440e322f756153c06cd8353a4aaf5f6aad7c577b91cc1f,AlienVault OTX,82,TA505,2026-11-04
+IOC-0349,hash,4e6358be3f82e59b03a500d2181a8a7ca6042043148240027aca9e4ce9d2e930,MISP Community,75,FIN7,2026-11-09
+IOC-0350,hash,f6142acdac6a18808b584425cea99769c6974417baf0cc645ada8a190fe85bab,Abuse.ch,67,Lazarus,2026-10-22
+IOC-0351,hash,8684f5d679436c27ab6107c0ea053f85490429a725d321d19fa6302f20d65b8e,CrowdStrike Intel,95,LockBit,2026-10-18
+IOC-0352,hash,4f309f1dde6482da78b8def9b406d28362bccb38158a1d7e88bd2807dd468624,MISP Community,97,LockBit,2026-10-13
+IOC-0353,hash,6ac673dd254e135838bd121ea8c938b09714754a67c151e2d359d23e53b1ded4,MISP Community,76,Unknown,2026-09-18
+IOC-0354,hash,afcb11093f2fa10655822bf4e55167a23612af92f8b391a3e0a2a7fa51970933,Abuse.ch,72,APT29,2026-09-09
+IOC-0355,hash,63271f7fef86b1d50330a1d7b522ab45fd63489217c2623944f23e806948a4c7,AlienVault OTX,76,TA505,2026-11-29
+IOC-0356,hash,e3f3656ebc4f6aba97ae6825ca38c106a5dd860de78cb2aec784a354551b7f2a,MISP Community,82,LockBit,2026-09-24
+IOC-0357,hash,ad5d244f166c7fbbc279312ca4bbdee2c66a96f210d66a6902e725544b1478ee,MISP Community,65,WizardSpider,2026-10-04
+IOC-0358,hash,21a271bc9d62233539295a8e749a78745ea1fb0b9e78559dec985c54d95df587,Recorded Future,84,TA505,2026-11-07
+IOC-0359,hash,9e666f9208c78c8eabca06282850181dcb2ca608c0068764001bc616f3785777,MISP Community,66,APT29,2026-11-09
+IOC-0360,hash,6e01a733a8a48d562a03b0f668a7ef3b4f44bc28598feaae2bc2eb577efca1e2,AlienVault OTX,98,LockBit,2026-09-23
+IOC-0361,hash,316bf89de4f8e11ea2e1a31cd1190bec33a087b3cb35174189121a513f4a7240,Abuse.ch,82,Lazarus,2026-11-11
+IOC-0362,hash,d39db9e2f864bfb07b6cb18276cd78aaacfd27788b647d40f39c454222780da1,AlienVault OTX,84,LockBit,2026-11-19
+IOC-0363,hash,8fe49fbe648deab8567d8c0c8f772cbd13e086fde49bf0f529c20ee2eef39fe9,AlienVault OTX,74,APT29,2026-09-25
+IOC-0364,hash,31c98c663729f84bd74b2f55b0326825cf0a08ec34cd40797edc0dc69de809a0,Abuse.ch,96,LockBit,2026-11-17
+IOC-0365,hash,500b6d3ef1af51e70da140f0c89ce201a9138b5ffc7eb87d82f1ba907e3bdf85,MISP Community,86,TA505,2026-11-07
+IOC-0366,hash,b3c8eaeffb9167c972b604e16812f9326bb3be30f8c543371d8e8482db29831c,MISP Community,73,WizardSpider,2026-10-01
+IOC-0367,hash,0587927c52dcaccb8094c7e98e765ec275a0bb32a4fcf8f040a844a289335946,AlienVault OTX,84,APT29,2026-10-25
+IOC-0368,hash,2340f4cecd15b909cd63445470452eae81e7a67748b02d9f9aea5835a2a940bd,MISP Community,87,FIN7,2026-11-10
+IOC-0369,hash,553fa2d2925affe31ee40a10e71a58e3ad6f77eadcb36d945c21c4c8f8dd3fb1,Abuse.ch,65,FIN7,2026-09-09
+IOC-0370,hash,f7073d1c70a7c9c70276c6d36c15c9c8def19134a6d49cf3b186fced6b080bfa,Abuse.ch,99,LockBit,2026-11-19
+IOC-0371,hash,aca59ad788110a6db215e0206fa72584bf342b74317a307a542bdc8b605baff3,Abuse.ch,95,TA505,2026-09-09
+IOC-0372,hash,129afc30a8e9841ed2b56dd34de1d791aaacfdbfaa8c186e1a2ed3d7fb03632f,MISP Community,72,Lazarus,2026-11-21
+IOC-0373,hash,e506795eaf5a5bb5fde3b11f2d641ab7c584927887a843afcaee81a94dd57324,Abuse.ch,70,LockBit,2026-10-10
+IOC-0374,hash,9584baf0d51b22f383100760549fbe33c4d73d8c72a1a6cd6e11f9724ade6721,MISP Community,68,FIN7,2026-10-16
+IOC-0375,hash,acf56db4a274f0d40aa20162b1cdbff05c5bcf5504476dcb07b36bcd666a6627,MISP Community,96,TA505,2026-09-29
+IOC-0376,hash,7ff7c5e542d4d18672157c73496e7913d56908526728b4f9c1c5bc4409c6256e,Abuse.ch,87,Lazarus,2026-09-19
+IOC-0377,hash,ee6bca20524a93037c54813087996de1e3380537de3876af61ee58d87ed827a4,CrowdStrike Intel,67,LockBit,2026-10-24
+IOC-0378,hash,b38b0a46a007f0c17671c4ca84afee396ffd25bb522a77d0c4ef8532f377ad8c,MISP Community,70,Lazarus,2026-10-27
+IOC-0379,hash,60577dfb16b97669283ad86fa60033b8f8e85b747a6bf646d2f6dcce29140a9b,Abuse.ch,88,TA505,2026-09-23
+IOC-0380,hash,e160d1d20e76a4b64604921a62bc035b1c52d12f87aa9084c81e44ecdae19463,MISP Community,97,WizardSpider,2026-09-26
+IOC-0381,hash,56838b39b848c39a56e592e9c955bd2dd11bd6af53f47784ab3703f89ebcb7a4,AlienVault OTX,95,Unknown,2026-11-23
+IOC-0382,hash,2bf95e813a73c13706efd51d5b1a9e16f6a2b49ea735d3a75b548cdaac447aa2,Abuse.ch,95,TA505,2026-11-14
+IOC-0383,hash,fa836d6039afe88c097ccaab934b93efa3f36d8315ab32b21793335005059099,CrowdStrike Intel,93,APT29,2026-10-27
+IOC-0384,hash,25bde9660783cc4e1ec3a4c234359a833e41705d4b75a953e2f7f599538a4ca2,AlienVault OTX,87,LockBit,2026-11-27
+IOC-0385,hash,acaadbd6339813fbc314d8c779f69e5d8e7a5a59c665b98010dd10c849335ec3,Recorded Future,98,TA505,2026-10-26
+IOC-0386,hash,23322586632f93cdf2afc3e678c18d8408b8f98082b2e4623e48f90564386465,MISP Community,97,LockBit,2026-09-28
+IOC-0387,hash,9f93677215ebd2696650de168cf6bed4d60cd5751f080bea9dfd39d4a0e9bd37,AlienVault OTX,93,FIN7,2026-11-20
+IOC-0388,hash,98ad5269cc5e110e29dcf068b9841648c890a713ce8f24e2a3575df88030d35d,CrowdStrike Intel,66,LockBit,2026-11-08
+IOC-0389,hash,85be455d1ec79ec40a21f7a3115065894714ff7f82d69a4b854b31e5abdabdf0,AlienVault OTX,96,APT29,2026-11-11
+IOC-0390,hash,339008f87a86903a501d50b87e59b93ab12a1e1fa745bc38f4b2d24752a0f05e,AlienVault OTX,91,APT29,2026-09-22
+IOC-0391,hash,e7d32fce5697369054117158d16167c7e2005313fc0e3656cb9ab261b7a942f4,Abuse.ch,96,Lazarus,2026-09-18
+IOC-0392,hash,f7da086381bd17a0640c7c9ef956d683fa5962ded540b5ed2e277fae9ddd66fc,MISP Community,97,TA505,2026-11-25
+IOC-0393,hash,b29bcf54ff26f3c12c98d489b5a78d6afcf94fa354d1b819cb85205a0f94f2f4,MISP Community,99,Lazarus,2026-10-11
+IOC-0394,hash,f54ab526801e06c571cadd505282e94ec7259c4b4372654c5bba4d34d5b09db9,Abuse.ch,78,APT29,2026-11-20
+IOC-0395,hash,bbcb2ac37e6c8aaace4ea956a54d6a01d2ce7e6f366c0d05927fd0991a8a44bb,Abuse.ch,85,TA505,2026-09-22
+IOC-0396,hash,33cbecf3430ca133674e3876df07169644455b108a4396b2186b8522c38de41c,Abuse.ch,85,Lazarus,2026-11-06
+IOC-0397,hash,bb47502f7205f6f7cc00ee2aef4dae290507ca565b418d730fc2126c2d0b4f74,Recorded Future,79,FIN7,2026-09-29
+IOC-0398,hash,b8a710098be2fe98220a6321aaa101cb405c2c72e8a15aa19fc3ea02e31789af,AlienVault OTX,68,APT29,2026-11-12
+IOC-0399,hash,65e50e4eced2a6ab85eae3d57d54ef443084d2a8917a5d850276dc2971a817b5,AlienVault OTX,72,Unknown,2026-10-09
+IOC-0400,hash,92737299a743367a04dee4232fecb57dd8d56d6c743975b01fa8096908940fb9,CrowdStrike Intel,69,LockBit,2026-11-13
+IOC-0401,hash,e4f155923a4ed4855a424e45a142eec39ad2b39e02d0a85dd5021f9a3dbc7b86,Abuse.ch,98,TA505,2026-10-29
+IOC-0402,hash,bb7f391497f9669c4990e93aae062987f8614e7e88681079864b907bc4ea7ad3,MISP Community,67,TA505,2026-09-21
+IOC-0403,hash,f9f1a7448a29e0e95b9c10a436b2f621d16a841b7029261cac0649d3c9d1f642,Recorded Future,69,LockBit,2026-12-01
+IOC-0404,hash,b93554f3becc22cbb680482203fbf49e5abdf99da5a8389e92f94c65dd85d2b9,MISP Community,94,APT29,2026-11-20
+IOC-0405,hash,c1a3fc1e4811388d2b04219ead905d01d1fca816ce7dc0998ce85ffaa1638d3f,AlienVault OTX,99,APT29,2026-09-20
+IOC-0406,hash,bc5141aefccecaf56e44249e2acec27fe9fa1e263b0adc4e5a8102ef6f0f30c6,CrowdStrike Intel,76,TA505,2026-10-03
+IOC-0407,hash,315932b76300a13e5b5ed7a6f5d9a5dbdc2ed3f85350bba85bd16fdf272d831b,Recorded Future,98,TA505,2026-11-17
+IOC-0408,hash,ccf7cd1b5221ec1aa89e8a96e6c9acb9985bebcd515cd8c1aa8b789c34635556,CrowdStrike Intel,75,TA505,2026-10-21
+IOC-0409,hash,7b1275727ab3588c6ae4d55a9831ede8e71346f594a9271ebfe3b1fcafdd10f4,AlienVault OTX,86,TA505,2026-10-15
+IOC-0410,hash,d9a878e479904abbfa955d7b12339a849172121789720bf434337cbf57606472,Recorded Future,98,APT29,2026-11-11
+IOC-0411,hash,1fd9588d80bc412d78f03d80b2ccd74e8a2994c2bf918884a489aceccd3487b0,CrowdStrike Intel,93,FIN7,2026-09-20
+IOC-0412,hash,48728dbdae301fa3d49314380396aafd3ba9c26de074208a85cae53787d0863a,MISP Community,67,APT29,2026-11-16
+IOC-0413,hash,6a54d012f724fb331c24599c4660b87f2fa3ac55d20ae8284d959aa590668ff7,AlienVault OTX,81,WizardSpider,2026-11-02
+IOC-0414,hash,af7ef916c9ed1d5d8711998280279afd6c1d6cfbe02a81b0f27d8bbf7f8eb2ae,Recorded Future,68,Unknown,2026-09-19
+IOC-0415,hash,c2b19e3265074140ef5e7e24b3d667c0ccdfc876d6915468b6280dc34050e2a9,Recorded Future,68,Unknown,2026-09-29
+IOC-0416,hash,bae642e6d5fd47c304925e1060021c18baa5e11d132019a1f1ac8713d50ba101,CrowdStrike Intel,69,WizardSpider,2026-09-13
+IOC-0417,hash,2fb561080a6288b38d4db6ef3f0205e99186743f861c76a28d7030852a25f135,Abuse.ch,98,APT29,2026-10-22
+IOC-0418,hash,f801145a4b4445d34fa3d227b3c2c17a49ba6cb5bedbcc4b35e4d6318780404e,CrowdStrike Intel,65,LockBit,2026-09-21
+IOC-0419,hash,e5394edaa9b7f50baf6686c6c63f8b95f5f600f86c9aa31b0b24b9c90d32e387,AlienVault OTX,68,FIN7,2026-11-13
+IOC-0420,hash,7c92f7ff0867487242da6614e02d807b56a9e342a85b638667e3490298a1d724,MISP Community,81,LockBit,2026-09-28
+IOC-0421,hash,7ef7fdd3751196da1d79fa02602c22814faf59362d2376554e9efad1f7b31e72,AlienVault OTX,80,WizardSpider,2026-11-03
+IOC-0422,hash,b75d212c7020d71399d0106ba3aa3b606cb4c671fd38c83f455e8beedeffa21c,Recorded Future,97,WizardSpider,2026-10-05
+IOC-0423,hash,c46fd3e7d8925bd11b7d150bd25d0fe22b08185be7a9f336bd419952ddb94613,MISP Community,67,Unknown,2026-10-17
+IOC-0424,hash,4877dbd64685729b8dfe1e5764eaff6b87bbec9e1c66c4e7556f18d7952ae862,Recorded Future,96,FIN7,2026-11-28
+IOC-0425,hash,a633681b7e404f5bd4a354ae44d78b2d5a6c923e8422ef63628af532691c7c72,MISP Community,83,TA505,2026-09-10
+IOC-0426,hash,e2531018231baf137a23606c867f88e217531e9b1598ba6c41e0413627e2e697,AlienVault OTX,85,Unknown,2026-10-05
+IOC-0427,hash,89a618d5dd39b7beadcdd3023b870a5c1404e7744afbb71bc81be32b5bb4086d,Abuse.ch,95,TA505,2026-10-09
+IOC-0428,hash,9fcdc609cfa99100ec467365bc17fdcb0fbee40a704f54aa5d925d10a7472539,Recorded Future,67,FIN7,2026-11-05
+IOC-0429,hash,498eec30ef40a9e9cc02c23c3207abeac3541f3750e3152f34400831446f4bc0,MISP Community,82,Lazarus,2026-10-21
+IOC-0430,hash,71f908eb4e232eb8a41df0080bf44d531de1c2266db29ea32775118f97ebb9c8,CrowdStrike Intel,91,Unknown,2026-10-31
+IOC-0431,hash,4b08ea49563937fc6f0f5df99b3257b4900fdd58a4bb664cffc5c3e4611680d1,Abuse.ch,78,Lazarus,2026-12-02
+IOC-0432,hash,db119d1381407b6468212fb2462df3049c543006903efa89536baa90aea93c74,AlienVault OTX,97,WizardSpider,2026-10-20
+IOC-0433,hash,5c06a0bd93b5ba110140fe24ba9faa8848e629cf8c4665be52dde4bbccf713ed,Abuse.ch,73,FIN7,2026-09-09
+IOC-0434,hash,a876aa0256fea0179a2e790d83550fce587797c03eed5704b5717b98e3497f01,MISP Community,96,LockBit,2026-10-08
+IOC-0435,hash,62689962229de41a0a6dab6d8a57d6066612560650442c19ac88cd3c719f20e9,CrowdStrike Intel,78,FIN7,2026-09-27
+IOC-0436,hash,492540c0f1515918c71b20640c9e77d15c4e46e3f0499efaa5ca0d577d460519,MISP Community,96,Unknown,2026-11-23
+IOC-0437,hash,0886d608358b461699409a1817abbc3d55c51ba92a388cf318f2765a47d60e4c,MISP Community,68,Unknown,2026-11-12
+IOC-0438,hash,a6dcc2a41511b863ca93110f5afe5770c958b0adb91bc79914cf46e2403a5fee,CrowdStrike Intel,82,Unknown,2026-11-09
+IOC-0439,hash,1b2549c19316936f5fd59b765205c325933153de5115784548b07aa98a695715,Abuse.ch,79,LockBit,2026-09-21
+IOC-0440,hash,f0e5baf1f1ea761cbebfe6b4c97a4975f1c33211de90d98f65c8bbd517ad4bdc,Recorded Future,88,FIN7,2026-11-16
+IOC-0441,hash,6b399a6b1bcee50a14b99c2c96788532548e140fb36bf94baa0b0ee9a1d44bf7,MISP Community,75,WizardSpider,2026-10-22
+IOC-0442,hash,f6ccdbebfbdef9bf61ea6b0744f8253e4552c966a1e938d289c9bce5b3df48d0,Recorded Future,95,Lazarus,2026-11-07
+IOC-0443,hash,cc0baf0f946cf5fa39c01090e214ce48cc2ddb86ed8b6b1e89380eb7dc104098,AlienVault OTX,97,Unknown,2026-10-24
+IOC-0444,hash,906bb3df868080088f8fc5e791384914a9fec0934371828a21cb4e3e1a036173,Recorded Future,99,Unknown,2026-09-17
+IOC-0445,hash,26556874ff5385f602165de2f94672d01420662ceb8f560b1ac394683c67d37f,AlienVault OTX,74,Unknown,2026-10-12
+IOC-0446,hash,cc4d6ce3fabc2b3412f567b98d7cea04974513c0d5c4d9d0c450faf92572ef99,CrowdStrike Intel,67,LockBit,2026-11-07
+IOC-0447,hash,cc9e967be34ac6a04f9d34ffe5c7dd64f76ae2f6047a92734bc2965b3c61cd9b,Abuse.ch,77,TA505,2026-09-21
+IOC-0448,hash,5b49381b0fd9ec2b6ddf7322f957296c0e065ba3787028482b3ad52051effe95,Abuse.ch,94,LockBit,2026-10-16
+IOC-0449,hash,6b553106f4a5429a5874b8176c4f926e4bcb1555e08fe9f69800e25998fcfaf9,Recorded Future,95,APT29,2026-10-25
+IOC-0450,hash,ebebe433437328c28ab1b035d3cff413c3a5c99cf58ad75df9147bad07bf2e03,CrowdStrike Intel,99,WizardSpider,2026-11-19
+IOC-0451,hash,98884d59a890576eeb50ce7de830c820f55a5ea54d9e50e3db3c165a897b2b01,AlienVault OTX,91,APT29,2026-11-09
+IOC-0452,hash,2e2e5cf159d225342dc28aafaa019e6a37ca1ee758c701ccc226368416b95492,Recorded Future,65,Unknown,2026-11-18
+IOC-0453,hash,07a530b076fedb852f6624a6931e654a96ee3af702ae2874ae3055b805b79452,AlienVault OTX,86,Lazarus,2026-09-15
+IOC-0454,hash,9fb917e6db42045a97bcbe5d6221f2dc7eee740dd81d48a211ff66658596af31,AlienVault OTX,73,TA505,2026-10-23
+IOC-0455,hash,68c27073e430233bedfe76a59f3ce85425b838c00fb9e983cc4bb1299a5d731e,MISP Community,72,APT29,2026-11-08
+IOC-0456,hash,218324b72b72bf8249feed9abba2e066f175136e6ebddbb2b0baca55975783a5,MISP Community,68,WizardSpider,2026-10-01
+IOC-0457,hash,bf488b9cd15a8729b09e9f50a302ec4952fd55d766780774565e884e082c640c,Abuse.ch,94,APT29,2026-10-12
+IOC-0458,hash,72202f7f4c110eabe5b88a70189b9357f8ab5fadb90929b840ab7bc80d7ae590,AlienVault OTX,83,FIN7,2026-11-23
+IOC-0459,hash,07e243139cbcb6e2b1c136b045bf985d12347fa63a4f78e4784041a05e9aa4a3,CrowdStrike Intel,95,Unknown,2026-11-02
+IOC-0460,hash,04859d4eee14110714fee0aa2e6f1a2f913500ef8ea0b0d524ad92ec68f6029f,CrowdStrike Intel,76,LockBit,2026-11-10
+IOC-0461,hash,059eed0c39fea48b86690f1f08696e0fbc2165ce6c0b1a6646dc548a2bfd855b,AlienVault OTX,88,APT29,2026-10-17
+IOC-0462,hash,f6502f8ef06d789bfea951b0b7cf897510be059bbb147156f5fbbdd368f0733c,CrowdStrike Intel,99,TA505,2026-09-26
+IOC-0463,hash,2268c62feabe7297cc756aa88f42ce965708448f3e8f6faa978dc0bdb75aa565,AlienVault OTX,67,FIN7,2026-09-12
+IOC-0464,hash,86f3634945ad3139f208f8ea06c832a7955a065cb64334c0083dcc77639d4096,Recorded Future,98,FIN7,2026-11-15
+IOC-0465,hash,e154e952cad725931d868b07410788c79dae3cb908da049c7dc43e9de60e9180,Abuse.ch,80,LockBit,2026-10-03
+IOC-0466,hash,d5bfb4a47a40db164ffb7031c1af4ae6736da38b1c3468e346df7beda8f35b08,AlienVault OTX,93,FIN7,2026-11-20
+IOC-0467,hash,da2b03ee0614f3ace5b713ba8cb54ff0c2d9bb94c885085a5fa7ba99e5649f93,CrowdStrike Intel,80,Lazarus,2026-11-26
+IOC-0468,hash,6c922f7a516b5975444b5b45ee64b179a10418e4730b48ad29e704cc5343bd0b,CrowdStrike Intel,95,APT29,2026-11-11
+IOC-0469,hash,b2e71bb740e2d9abd0f0f4d178f10a0c0f8f247015bb10a5c4534b7a187e61b2,Abuse.ch,92,WizardSpider,2026-11-25
+IOC-0470,hash,7921cfd455b9cf6a8f5369fd0825ff22b66deecfbe80de469aa6ddf91d1342b7,AlienVault OTX,72,WizardSpider,2026-09-27
+IOC-0471,cidr,192.0.2.0/27,Abuse.ch,67,LockBit,2026-11-15
+IOC-0472,cidr,192.0.2.32/27,AlienVault OTX,92,Lazarus,2026-11-14
+IOC-0473,cidr,192.0.2.64/27,CrowdStrike Intel,66,FIN7,2026-09-30
+IOC-0474,cidr,192.0.2.96/27,Abuse.ch,92,Lazarus,2026-09-20
+IOC-0475,cidr,192.0.2.128/27,Abuse.ch,68,WizardSpider,2026-09-12
+IOC-0476,cidr,192.0.2.160/27,AlienVault OTX,90,FIN7,2026-11-30
+IOC-0477,cidr,192.0.2.192/27,CrowdStrike Intel,72,LockBit,2026-09-15
+IOC-0478,cidr,192.0.2.224/27,MISP Community,69,Lazarus,2026-10-22
+IOC-0479,cidr,192.0.2.0/27,Recorded Future,65,FIN7,2026-11-10
+IOC-0480,cidr,192.0.2.32/27,Abuse.ch,80,Unknown,2026-11-22
+IOC-0481,cidr,192.0.2.64/27,CrowdStrike Intel,89,WizardSpider,2026-11-30
+IOC-0482,cidr,192.0.2.96/27,Recorded Future,66,APT29,2026-10-03
+IOC-0483,cidr,192.0.2.128/27,Recorded Future,93,WizardSpider,2026-10-30
+IOC-0484,cidr,192.0.2.160/27,Abuse.ch,79,Lazarus,2026-10-10
+IOC-0485,cidr,192.0.2.192/27,AlienVault OTX,76,Unknown,2026-10-14
+IOC-0486,cidr,192.0.2.224/27,AlienVault OTX,75,Lazarus,2026-11-08
+IOC-0487,cidr,192.0.2.0/27,CrowdStrike Intel,96,WizardSpider,2026-10-02
+IOC-0488,cidr,192.0.2.32/27,AlienVault OTX,70,TA505,2026-10-20
+IOC-0489,cidr,192.0.2.64/27,MISP Community,85,TA505,2026-11-05
+IOC-0490,cidr,192.0.2.96/27,AlienVault OTX,78,APT29,2026-11-17
+IOC-0491,cidr,192.0.2.128/27,CrowdStrike Intel,72,Lazarus,2026-10-11
+IOC-0492,cidr,192.0.2.160/27,MISP Community,89,APT29,2026-10-20
+IOC-0493,cidr,192.0.2.192/27,CrowdStrike Intel,88,Unknown,2026-09-30
+IOC-0494,cidr,192.0.2.224/27,Recorded Future,82,Unknown,2026-11-17
+IOC-0495,cidr,192.0.2.0/27,Recorded Future,78,LockBit,2026-10-14
+IOC-0496,cidr,192.0.2.32/27,Abuse.ch,70,Unknown,2026-11-06
+IOC-0497,cidr,192.0.2.64/27,Recorded Future,78,Unknown,2026-10-17
+IOC-0498,cidr,192.0.2.96/27,CrowdStrike Intel,91,Lazarus,2026-10-30
+IOC-0499,cidr,192.0.2.128/27,Recorded Future,88,Unknown,2026-11-17
+IOC-0500,cidr,192.0.2.160/27,CrowdStrike Intel,81,Unknown,2026-11-19

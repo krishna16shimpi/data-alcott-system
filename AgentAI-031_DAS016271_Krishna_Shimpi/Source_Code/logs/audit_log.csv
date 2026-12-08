@@ -1,0 +1,4 @@
+timestamp,actor,role,action,target_id,details
+2026-12-08T17:49:52Z,system,Admin,PIPELINE_RUN,full_pipeline,"Processed 100465 events, 36 incidents"
+2026-12-08T17:50:54Z,system,Admin,PIPELINE_RUN,full_pipeline,"Processed 100465 events, 96 incidents"
+2026-12-08T17:51:32Z,system,Admin,PIPELINE_RUN,full_pipeline,"Processed 100465 events, 96 incidents"
